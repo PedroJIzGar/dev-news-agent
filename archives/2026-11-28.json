@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-28",
+  "generatedAt": "2026-11-28T15:58:38.037Z",
+  "totalArticles": 1,
+  "summary": {
+    "highPriority": 1,
+    "mediumPriority": 0,
+    "lowPriority": 0,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "pCloud Password Manager es víctima de un ciberataque exponiendo direcciones de correo electrónico y sufriendo intentos de inicio de sesión",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "El gestor de contraseñas pCloud Pass sufrió un ciberataque donde se expusieron correos electrónicos de un número reducido de usuarios y se registraron intentos de acceso desde dispositivos desconocidos.",
+      "whyItMatters": "Este incidente subraya la importancia de la seguridad en las herramientas que manejan información sensible como las contraseñas. Los desarrolladores deben estar al tanto de las vulnerabilidades en servicios de terceros y cómo estas pueden afectar a los usuarios finales.",
+      "recommendedAction": "Revisar las configuraciones de seguridad de tus cuentas, especialmente aquellas que utilizan gestores de contraseñas. Considera la implementación de autenticación de dos factores (2FA) siempre que sea posible y mantente informado sobre las brechas de seguridad que afecten a servicios que utilizas."
+    }
+  ]
+}

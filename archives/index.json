@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-11-27T17:16:08.409Z",
+  "generatedAt": "2026-11-28T15:58:38.045Z",
   "availableDates": [
+    "2026-11-28",
     "2026-11-27",
     "2026-11-26",
     "2026-11-25",
@@ -159,13 +160,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 156,
-    "totalArticles": 1832,
-    "highPriority": 961,
+    "totalReports": 157,
+    "totalArticles": 1833,
+    "highPriority": 962,
     "mediumPriority": 665,
     "lowPriority": 206,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-11-27",
+    "latestReportDate": "2026-11-28",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -176,7 +177,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 429
+        "count": 430
       },
       {
         "name": "AI for Developers",
@@ -194,7 +195,7 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1388
+        "count": 1389
       },
       {
         "name": "Stack Overflow Blog",
@@ -215,12 +216,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-20",
-      "high": 4,
-      "medium": 3,
-      "low": 8
-    },
     {
       "date": "2026-11-22",
       "high": 8,
@@ -256,9 +251,50 @@
       "high": 5,
       "medium": 3,
       "low": 1
+    },
+    {
+      "date": "2026-11-28",
+      "high": 1,
+      "medium": 0,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-11-28",
+      "generatedAt": "2026-11-28T15:58:38.037Z",
+      "totalArticles": 1,
+      "highPriority": 1,
+      "mediumPriority": 0,
+      "lowPriority": 0,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "pCloud Password Manager es víctima de un ciberataque exponiendo direcciones de correo electrónico y sufriendo intentos de inicio de sesión",
+          "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "El gestor de contraseñas pCloud Pass sufrió un ciberataque donde se expusieron correos electrónicos de un número reducido de usuarios y se registraron intentos de acceso desde dispositivos desconocidos.",
+          "whyItMatters": "Este incidente subraya la importancia de la seguridad en las herramientas que manejan información sensible como las contraseñas. Los desarrolladores deben estar al tanto de las vulnerabilidades en servicios de terceros y cómo estas pueden afectar a los usuarios finales.",
+          "recommendedAction": "Revisar las configuraciones de seguridad de tus cuentas, especialmente aquellas que utilizan gestores de contraseñas. Considera la implementación de autenticación de dos factores (2FA) siempre que sea posible y mantente informado sobre las brechas de seguridad que afecten a servicios que utilizas."
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "generatedAt": "2026-11-27T17:16:08.398Z",
