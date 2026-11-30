@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-11-28T15:58:38.045Z",
+  "generatedAt": "2026-11-30T19:58:33.428Z",
   "availableDates": [
+    "2026-11-30",
     "2026-11-28",
     "2026-11-27",
     "2026-11-26",
@@ -160,20 +161,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 157,
-    "totalArticles": 1833,
-    "highPriority": 962,
-    "mediumPriority": 665,
-    "lowPriority": 206,
+    "totalReports": 158,
+    "totalArticles": 1846,
+    "highPriority": 968,
+    "mediumPriority": 671,
+    "lowPriority": 207,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-11-28",
+    "latestReportDate": "2026-11-30",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 826
+        "count": 836
       },
       {
         "name": "Seguridad",
@@ -181,7 +182,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 138
+        "count": 140
       },
       {
         "name": "IA para Desarrolladores",
@@ -195,7 +196,7 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1389
+        "count": 1398
       },
       {
         "name": "Stack Overflow Blog",
@@ -203,11 +204,11 @@
       },
       {
         "name": "Spring Blog",
-        "count": 121
+        "count": 123
       },
       {
         "name": "GitHub Blog",
-        "count": 115
+        "count": 117
       },
       {
         "name": "Krebs on Security",
@@ -216,12 +217,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-22",
-      "high": 8,
-      "medium": 6,
-      "low": 1
-    },
     {
       "date": "2026-11-23",
       "high": 7,
@@ -257,9 +252,88 @@
       "high": 1,
       "medium": 0,
       "low": 0
+    },
+    {
+      "date": "2026-11-30",
+      "high": 6,
+      "medium": 6,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-11-30",
+      "generatedAt": "2026-11-30T19:58:33.415Z",
+      "totalArticles": 13,
+      "highPriority": 6,
+      "mediumPriority": 6,
+      "lowPriority": 1,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 10
+        },
+        {
+          "name": "AI for Developers",
+          "count": 2
+        },
+        {
+          "name": "Java/Spring",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 9
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 2
+        },
+        {
+          "name": "Spring Blog",
+          "count": 2
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+          "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "source": "GitHub Blog",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "GitHub está implementando un canal privado para reportar vulnerabilidades, lo que está cambiando la forma en que se maneja la seguridad en el código abierto. Los investigadores están utilizando este sistema a una escala sin precedentes.",
+          "whyItMatters": "Es fundamental para los desarrolladores entender cómo funcionan estos mecanismos de reporte de seguridad, especialmente si trabajan con proyectos de código abierto en GitHub. Permite una respuesta más rápida y organizada a las vulnerabilidades.",
+          "recommendedAction": "Revisar la documentación de GitHub sobre el reporte privado de vulnerabilidades y considerar su implementación o uso en sus propios proyectos."
+        },
+        {
+          "title": "From ChatMemory to the Session API in Spring AI 2.1",
+          "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+          "source": "Spring Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 9,
+          "summary": "Spring AI 2.1 introduce cambios significativos en el manejo de la memoria de chat, migrando de ChatMemory a la Session API. Esto mejora la gestión de las conversaciones en aplicaciones basadas en IA.",
+          "whyItMatters": "Para desarrolladores que usan Spring Boot y están integrando IA, comprender estas actualizaciones en Spring AI es crucial para construir aplicaciones más robustas y eficientes que gestionen el contexto de las conversaciones de manera efectiva.",
+          "recommendedAction": "Actualizar a Spring AI 2.1 y adaptar el código para utilizar la nueva Session API, revisando la documentación oficial para entender las mejores prácticas."
+        },
+        {
+          "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+          "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "source": "GitHub Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 8,
+          "summary": "GitHub Copilot está mejorando su funcionalidad de revisión de código mediante el uso de múltiples agentes de IA para detectar más errores con menos ruido, optimizando el proceso de desarrollo.",
+          "whyItMatters": "GitHub Copilot se está volviendo una herramienta indispensable para muchos desarrolladores. Entender cómo funciona su revisión de código asistida por IA puede ayudar a aprovecharla al máximo para mejorar la calidad del código.",
+          "recommendedAction": "Explorar las nuevas capacidades de revisión de código de GitHub Copilot y experimentar con ellas en sus proyectos para identificar errores de manera más eficiente."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "generatedAt": "2026-11-28T15:58:38.037Z",

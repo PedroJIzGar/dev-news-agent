@@ -1,0 +1,183 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30T19:58:33.415Z",
+  "totalArticles": 13,
+  "summary": {
+    "highPriority": 6,
+    "mediumPriority": 6,
+    "lowPriority": 1,
+    "topCategories": [
+      {
+        "name": "Security",
+        "count": 10
+      },
+      {
+        "name": "AI for Developers",
+        "count": 2
+      },
+      {
+        "name": "Java/Spring",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 9
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 2
+      },
+      {
+        "name": "Spring Blog",
+        "count": 2
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "GitHub está implementando un canal privado para reportar vulnerabilidades, lo que está cambiando la forma en que se maneja la seguridad en el código abierto. Los investigadores están utilizando este sistema a una escala sin precedentes.",
+      "whyItMatters": "Es fundamental para los desarrolladores entender cómo funcionan estos mecanismos de reporte de seguridad, especialmente si trabajan con proyectos de código abierto en GitHub. Permite una respuesta más rápida y organizada a las vulnerabilidades.",
+      "recommendedAction": "Revisar la documentación de GitHub sobre el reporte privado de vulnerabilidades y considerar su implementación o uso en sus propios proyectos."
+    },
+    {
+      "title": "From ChatMemory to the Session API in Spring AI 2.1",
+      "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+      "source": "Spring Blog",
+      "category": "AI for Developers",
+      "priority": "high",
+      "score": 9,
+      "summary": "Spring AI 2.1 introduce cambios significativos en el manejo de la memoria de chat, migrando de ChatMemory a la Session API. Esto mejora la gestión de las conversaciones en aplicaciones basadas en IA.",
+      "whyItMatters": "Para desarrolladores que usan Spring Boot y están integrando IA, comprender estas actualizaciones en Spring AI es crucial para construir aplicaciones más robustas y eficientes que gestionen el contexto de las conversaciones de manera efectiva.",
+      "recommendedAction": "Actualizar a Spring AI 2.1 y adaptar el código para utilizar la nueva Session API, revisando la documentación oficial para entender las mejores prácticas."
+    },
+    {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "category": "AI for Developers",
+      "priority": "high",
+      "score": 8,
+      "summary": "GitHub Copilot está mejorando su funcionalidad de revisión de código mediante el uso de múltiples agentes de IA para detectar más errores con menos ruido, optimizando el proceso de desarrollo.",
+      "whyItMatters": "GitHub Copilot se está volviendo una herramienta indispensable para muchos desarrolladores. Entender cómo funciona su revisión de código asistida por IA puede ayudar a aprovecharla al máximo para mejorar la calidad del código.",
+      "recommendedAction": "Explorar las nuevas capacidades de revisión de código de GitHub Copilot y experimentar con ellas en sus proyectos para identificar errores de manera más eficiente."
+    },
+    {
+      "title": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "url": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 5,
+      "summary": "ThreatBook ha descontinuado la versión de código abierto de CyberStrikeAI, una herramienta de IA para pruebas de penetración, debido a que los atacantes la usaron para automatizar ataques. El código ha sido retirado de plataformas como GitHub.",
+      "whyItMatters": "Este incidente subraya los riesgos asociados con las herramientas de seguridad de código abierto, especialmente aquellas con capacidades de IA. Muestra cómo la tecnología puede ser mal utilizada y la importancia de la supervisión.",
+      "recommendedAction": "Estar al tanto de las herramientas de seguridad de código abierto que se descontinúan o se retiran y evaluar cuidadosamente su uso y las implicaciones de seguridad."
+    },
+    {
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "url": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Se ha descubierto una nueva técnica llamada Weight2Shell que permite ocultar 'backdoors' en modelos de IA. Estos 'backdoors' se activan solo en hardware específico, haciendo que el mismo modelo se comporte de forma diferente en distintas máquinas.",
+      "whyItMatters": "Esta técnica representa una nueva amenaza para la seguridad en el ámbito de la IA, donde la integridad de los modelos es fundamental. Puede ser explotada para ataques dirigidos y difíciles de detectar.",
+      "recommendedAction": "Investigar más sobre la técnica Weight2Shell y considerar medidas de seguridad adicionales al implementar modelos de IA, especialmente en entornos sensibles o distribuidos."
+    },
+    {
+      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "url": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una falla crítica en la implementación TLS del cliente Erlang/OTP (CVE-2026-124286) permite a los atacantes suplantar servidores legítimos e interceptar tráfico cifrado, con una puntuación CVSS de 9.1.",
+      "whyItMatters": "Esta vulnerabilidad afecta a sistemas que utilizan Erlang/OTP para comunicaciones seguras. La capacidad de suplantar servidores e interceptar tráfico es un riesgo grave para la confidencialidad e integridad de los datos.",
+      "recommendedAction": "Verificar si sus sistemas utilizan Erlang/OTP para TLS y aplicar las actualizaciones de seguridad tan pronto como estén disponibles. Evaluar el impacto potencial en la infraestructura."
+    },
+    {
+      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una vulnerabilidad crítica en RabbitMQ (GHSA-cfvg-5q96-8mhm) permite a cualquier persona con acceso al puerto de gestión obtener tokens de acceso privilegiados sin necesidad de credenciales, si se utiliza el login OAuth2 del plugin de gestión.",
+      "whyItMatters": "RabbitMQ es un broker de mensajes ampliamente utilizado. Esta falla, especialmente en despliegues que usan OAuth2 para la gestión, podría permitir accesos no autorizados y comprometer la seguridad del sistema de mensajería.",
+      "recommendedAction": "Actualizar RabbitMQ a las versiones 4.4.1 o 4.3.8 y revisar la configuración de seguridad de OAuth2 en el plugin de gestión. Auditar los accesos recientes al puerto de gestión."
+    },
+    {
+      "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 7,
+      "summary": "Una falla crítica en RubyGems.org permitía a cualquier publicador de gemas inyectar expresiones regulares controladas por el atacante en los metadatos de una gema subida. Esto, combinado con un bug de Ruby, podía llevar a ejecución remota de código.",
+      "whyItMatters": "Compromete la integridad del registro de paquetes de Ruby, un componente vital para el ecosistema Ruby. Los desarrolladores que dependen de gemas deben ser conscientes de esta vulnerabilidad y sus implicaciones.",
+      "recommendedAction": "Asegurarse de que se utilicen las versiones parcheadas de Ruby y las gemas afectadas. Estar atento a nuevas directrices de seguridad de RubyGems.org."
+    },
+    {
+      "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "url": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 4,
+      "summary": "Un malware bancario para Android, llamado Godfather Tech, se disfraza de 182 bancos y plataformas de cripto. Utiliza IA para identificar a las víctimas con más fondos, según CloudSEK.",
+      "whyItMatters": "Muestra cómo la IA se está integrando en ataques de malware para hacerlos más efectivos y dirigidos. Es un recordatorio de la creciente sofisticación de las amenazas móviles.",
+      "recommendedAction": "Ser extremadamente cauteloso con las aplicaciones bancarias y de criptomonedas en dispositivos Android. Mantener el sistema operativo y las aplicaciones actualizadas y utilizar software de seguridad confiable."
+    },
+    {
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "low",
+      "score": 2,
+      "summary": "Una botnet llamada GreedyRat secuestra cajas de TV Android y vende su ancho de banda a través de aplicaciones legítimas de compartición. Los atacantes monetizan el acceso a internet de las víctimas.",
+      "whyItMatters": "Aunque no afecta directamente a los desarrolladores de software, ilustra una táctica de abuso de recursos de red que se aprovecha de dispositivos IoT menos seguros.",
+      "recommendedAction": "Considerar la seguridad de los dispositivos de IoT en la red doméstica y corporativa, y estar al tanto de los riesgos asociados con la instalación de aplicaciones de fuentes no confiables."
+    },
+    {
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 4,
+      "summary": "Recopilación semanal de noticias de seguridad que incluye brechas como la de 1Password, ataques a iPhones, exploits en Drupal y debates sobre puertas traseras de cifrado.",
+      "whyItMatters": "Proporciona una visión general rápida de las amenazas de seguridad más importantes de la semana, ayudando a mantenerse informado sobre el panorama general de riesgos.",
+      "recommendedAction": "Leer resúmenes semanales de noticias de seguridad para estar al tanto de las últimas amenazas y vulnerabilidades relevantes para el desarrollo y la infraestructura tecnológica."
+    },
+    {
+      "title": "This Week in Spring - December 1st, 2026 ",
+      "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+      "source": "Spring Blog",
+      "category": "Java/Spring",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Un resumen semanal de las últimas noticias, actualizaciones y contribuciones al ecosistema de Spring, cubriendo diversos proyectos y mejoras.",
+      "whyItMatters": "Es una fuente directa de información para mantenerse al día con las novedades del framework Spring, crucial para desarrolladores que trabajan con Spring Boot.",
+      "recommendedAction": "Consultar regularmente el blog de Spring para estar al tanto de las últimas actualizaciones y tendencias en el ecosistema Spring."
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 3,
+      "summary": "Una brecha en easyDNS expuso claves de AWS de clientes y hashes de contraseñas de correo. Se reportó el uso indebido de las claves expuestas poco después del incidente.",
+      "whyItMatters": "Este incidente destaca la importancia de la gestión segura de claves de acceso a la nube (AWS) y la protección de credenciales de servicios asociados. Los desarrolladores deben prestar atención a cómo se almacenan y protegen estas claves.",
+      "recommendedAction": "Revisar las políticas de seguridad para el manejo de claves de acceso a la nube y considerar el uso de herramientas de gestión de secretos. Auditar el uso de claves de AWS si se utilizan servicios similares."
+    }
+  ]
+}
