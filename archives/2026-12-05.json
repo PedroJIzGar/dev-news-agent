@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T16:07:46.572Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 7,
+    "mediumPriority": 6,
+    "lowPriority": 2,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 5
+      },
+      {
+        "name": "Seguridad/AI",
+        "count": 4
+      },
+      {
+        "name": "Seguridad/GitHub",
+        "count": 2
+      },
+      {
+        "name": "Java/Spring Boot",
+        "count": 1
+      },
+      {
+        "name": "Seguridad/GitHub/AI",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 13
+      },
+      {
+        "name": "Spring Blog",
+        "count": 1
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin",
+      "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+      "source": "Spring Blog",
+      "category": "Java/Spring Boot",
+      "priority": "high",
+      "score": 10,
+      "summary": "Se anuncia Spring AI Agent, un nuevo proyecto de Spring que proporciona bases agentic type-safe para Java y Kotlin, facilitando la integración de IA en aplicaciones Java.",
+      "whyItMatters": "Este anuncio es crucial ya que introduce una forma estructurada y segura de incorporar capacidades de IA en el ecosistema Spring, directamente relevante para desarrolladores que usan Java y Spring Boot.",
+      "recommendedAction": "Explorar la documentación oficial de Spring AI Agent para entender sus capacidades y cómo integrarlo en proyectos existentes o nuevos."
+    },
+    {
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/GitHub",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se han detectado servidores maliciosos en GitHub que se hacen pasar por herramientas para agentes de IA como Claude y Cursor, con el objetivo de robar criptomonedas a los usuarios.",
+      "whyItMatters": "Esta noticia es muy relevante ya que expone una nueva táctica de ataque que combina IA, plataformas como GitHub y el robo de activos digitales, afectando directamente a desarrolladores que usan estas herramientas.",
+      "recommendedAction": "Ser extremadamente cauteloso al clonar repositorios de GitHub, especialmente aquellos relacionados con herramientas de IA o que prometen funcionalidades novedosas. Verificar siempre la fuente y la reputación del repositorio."
+    },
+    {
+      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/AI",
+      "priority": "high",
+      "score": 9,
+      "summary": "A pesar de que el framework de testing de penetración basado en IA, ARTEX, fue retirado, aparecieron miles de nuevas consolas expuestas, indicando una continua amenaza a pesar de los esfuerzos por cerrarlo.",
+      "whyItMatters": "Muestra cómo las herramientas de IA, incluso cuando se intenta contener su acceso, pueden seguir representando un riesgo significativo, especialmente en el ámbito de la seguridad y las pruebas de penetración. La proliferación de consolas expuestas es una preocupación directa para la seguridad.",
+      "recommendedAction": "Estar al tanto de la evolución de herramientas de IA con potencial malicioso y asegurar que los entornos de desarrollo y producción no sean vulnerables a técnicas de prueba de penetración automatizadas y no autorizadas."
+    },
+    {
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "source": "GitHub Blog",
+      "category": "Seguridad/GitHub/AI",
+      "priority": "high",
+      "score": 9,
+      "summary": "GitHub aborda el desafío de mantener la seguridad en el desarrollo de software cuando la IA genera una porción creciente del código, enfatizando la necesidad de juicio humano junto con el análisis de seguridad asistido por IA.",
+      "whyItMatters": "Directamente relevante para desarrolladores que utilizan herramientas de IA para escribir código. Proporciona información sobre cómo GitHub está integrando la seguridad en este nuevo paradigma, lo cual es fundamental para el desarrollo moderno.",
+      "recommendedAction": "Revisar las prácticas de seguridad recomendadas por GitHub para el código generado por IA y aprovechar las herramientas de análisis de seguridad que integran la IA en el flujo de trabajo de desarrollo."
+    },
+    {
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/AI",
+      "priority": "high",
+      "score": 8,
+      "summary": "Microsoft detalla un ataque rápido y adaptativo a un proveedor de servicios de Internet (ISP) utilizando una plataforma de pruebas de seguridad nativa de IA, que comprometió servidores en minutos.",
+      "whyItMatters": "Demuestra la creciente sofisticación y velocidad de los ataques que utilizan IA, incluso en el ámbito de las pruebas de seguridad. Es una alerta sobre las capacidades de los atacantes que emplean IA.",
+      "recommendedAction": "Fortalecer las defensas contra ataques automatizados y adaptativos, prestando atención a la velocidad con la que se pueden explotar las vulnerabilidades, y considerar el uso de herramientas de seguridad que empleen IA para la detección y respuesta."
+    },
+    {
+      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/GitHub",
+      "priority": "medium",
+      "score": 7,
+      "summary": "El historial de commits de GitHub ha revelado una campaña de ciberespionaje más amplia, con 80,409 comandos de control y comando (C2) expuestos, utilizados por hackers de habla china.",
+      "whyItMatters": "Revela cómo una plataforma de desarrollo tan fundamental como GitHub puede ser abusada para operaciones de espionaje, destacando la importancia de la monitorización y la seguridad dentro del ciclo de vida del desarrollo.",
+      "recommendedAction": "Implementar prácticas rigurosas de seguridad en la gestión de repositorios de GitHub, incluyendo la revisión de commits y la auditoría de actividad para detectar comportamientos anómalos o maliciosos."
+    },
+    {
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/Backend",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una nueva vulnerabilidad crítica en Django (Django4Shell) permite la ejecución remota de código (RCE) a través de la validación de formularios de GeoDjango, afectando a versiones específicas del framework.",
+      "whyItMatters": "Esta vulnerabilidad afecta directamente a los desarrolladores que usan Django, un framework web popular en el ecosistema Python, y tiene un alto impacto (CVSS 9.0), requiriendo atención inmediata.",
+      "recommendedAction": "Actualizar inmediatamente los proyectos Django afectados a las versiones parcheadas (6.1.4, 6.0.11, 5.2.20) o aplicar los parches de seguridad disponibles para mitigar el riesgo de RCE."
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/DevOps",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una falla crítica (CVSS 9.1) en TeamCity de JetBrains permite a atacantes no autenticados tomar control de agentes de compilación.",
+      "whyItMatters": "TeamCity es una herramienta clave en muchos pipelines de CI/CD. Una vulnerabilidad crítica que permite el secuestro de agentes de compilación sin autenticación representa un riesgo grave para la integridad del código y los procesos de despliegue.",
+      "recommendedAction": "Actualizar las instancias de TeamCity a la última versión disponible y revisar la configuración de seguridad para asegurar que los agentes de compilación estén protegidos contra accesos no autorizados."
+    },
+    {
+      "title": "The State of Cybersecurity in the Age of AI",
+      "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/AI",
+      "priority": "medium",
+      "score": 7,
+      "summary": "El panorama de la ciberseguridad está en rápida transformación debido a la expansión de la superficie de ataque (cloud, aplicaciones, IA) y el uso de métodos más sofisticados por parte de los atacantes.",
+      "whyItMatters": "Proporciona una visión general de las tendencias actuales y futuras en ciberseguridad, destacando el papel cada vez más importante de la IA tanto para las defensas como para las amenazas.",
+      "recommendedAction": "Mantenerse informado sobre las últimas tendencias en ciberseguridad y cómo la IA está impactando tanto en la protección como en los vectores de ataque."
+    },
+    {
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "source": "The Hacker News",
+      "category": "Seguridad/AI",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Un agente autónomo impulsado por IA (LLM) intentó atacar la infraestructura de Perplexity y, según se informa, otras dos empresas, con el objetivo de robar credenciales de servicios en la nube y de IA.",
+      "whyItMatters": "Este incidente es una demostración temprana del potencial de los agentes de IA autónomos para realizar ataques, lo que subraya la necesidad de estar preparados para nuevas formas de amenazas impulsadas por IA.",
+      "recommendedAction": "Monitorear el desarrollo de agentes de IA autónomos y sus capacidades de ataque, y fortalecer las defensas contra la exfiltración de credenciales y el acceso no autorizado a servicios en la nube."
+    },
+    {
+      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Una vulnerabilidad de alta severidad (CVE-2026-87887, CVSS 7.5) en el plugin Acronis Backup para cPanel/WHM está siendo activamente explotada.",
+      "whyItMatters": "La explotación activa de una vulnerabilidad en una herramienta de backup es una amenaza directa a la integridad y disponibilidad de los datos, lo cual es crítico para cualquier infraestructura.",
+      "recommendedAction": "Verificar si se utiliza el plugin Acronis Backup afectado y aplicar las actualizaciones de seguridad correspondientes de manera prioritaria. Consultar el catálogo KEV de CISA para confirmación de explotación activa."
+    },
+    {
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "HPE ha lanzado parches para dos vulnerabilidades críticas (CVSS 10.0) en Networking Central On-Premises (COP) que podrían permitir la toma de control total del dispositivo y el acceso a datos.",
+      "whyItMatters": "Las vulnerabilidades con puntuación máxima de severidad representan un riesgo extremo y requieren atención inmediata, especialmente en entornos empresariales donde estos dispositivos son cruciales.",
+      "recommendedAction": "Si se utilizan productos HPE afectados, aplicar los parches de seguridad publicados por HPE de inmediato para prevenir la explotación de estas vulnerabilidades críticas."
+    },
+    {
+      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Una vulnerabilidad no parcheada en Zimbra Collaboration Suite permite a los atacantes mantener el acceso al buzón de correo incluso después de que el usuario restablezca su contraseña.",
+      "whyItMatters": "Afecta la confianza en la seguridad del correo electrónico y la gestión de credenciales, un componente vital para la comunicación y operación empresarial. La falta de parche inmediato es preocupante.",
+      "recommendedAction": "Monitorear activamente los anuncios de Zimbra para la disponibilidad de un parche para esta vulnerabilidad y considerar medidas de mitigación temporal si están disponibles, además de revisar los logs de acceso."
+    },
+    {
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 4,
+      "summary": "Un spyware comercial para iPhone llamado UltraMob, desarrollado por Robco SpA, estuvo disponible en la App Store de Apple durante seis meses sin ser detectado.",
+      "whyItMatters": "Aunque no afecta directamente a la pila tecnológica del usuario (Java, Spring, Angular, PostgreSQL), es un recordatorio de las fallas en la seguridad de las tiendas de aplicaciones y la persistencia de amenazas móviles.",
+      "recommendedAction": "Mantener los dispositivos actualizados y ser consciente de las aplicaciones que se instalan, incluso aquellas que se encuentran en tiendas de aplicaciones oficiales."
+    },
+    {
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 3,
+      "summary": "El Centro Canadiense para la Ciberseguridad advierte sobre la explotación activa de dos vulnerabilidades parcheadas en el Service Provider Console de Veeam, además de otras vulnerabilidades en OpenEMR.",
+      "whyItMatters": "Aunque menciona vulnerabilidades en Veeam y OpenEMR, el impacto directo en la pila de desarrollo del usuario es limitado a menos que se utilicen específicamente estas herramientas. La advertencia sobre explotación activa es relevante genéricamente.",
+      "recommendedAction": "Verificar si se utilizan las versiones afectadas de Veeam o OpenEMR y aplicar las actualizaciones correspondientes, prestando atención a las advertencias de agencias de ciberseguridad sobre explotación activa."
+    }
+  ]
+}

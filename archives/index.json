@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-02T04:01:55.622Z",
+  "generatedAt": "2026-12-05T16:07:46.582Z",
   "availableDates": [
+    "2026-12-05",
     "2026-12-02",
     "2026-11-30",
     "2026-11-28",
@@ -162,13 +163,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 159,
-    "totalArticles": 1861,
-    "highPriority": 974,
-    "mediumPriority": 679,
-    "lowPriority": 208,
+    "totalReports": 160,
+    "totalArticles": 1876,
+    "highPriority": 981,
+    "mediumPriority": 685,
+    "lowPriority": 210,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-02",
+    "latestReportDate": "2026-12-05",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -179,7 +180,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 438
+        "count": 443
       },
       {
         "name": "AI for Developers",
@@ -197,7 +198,7 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1406
+        "count": 1419
       },
       {
         "name": "Stack Overflow Blog",
@@ -205,11 +206,11 @@
       },
       {
         "name": "Spring Blog",
-        "count": 124
+        "count": 125
       },
       {
         "name": "GitHub Blog",
-        "count": 123
+        "count": 124
       },
       {
         "name": "Krebs on Security",
@@ -218,12 +219,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-24",
-      "high": 7,
-      "medium": 5,
-      "low": 2
-    },
     {
       "date": "2026-11-25",
       "high": 10,
@@ -259,9 +254,96 @@
       "high": 6,
       "medium": 8,
       "low": 1
+    },
+    {
+      "date": "2026-12-05",
+      "high": 7,
+      "medium": 6,
+      "low": 2
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-05",
+      "generatedAt": "2026-12-05T16:07:46.572Z",
+      "totalArticles": 15,
+      "highPriority": 7,
+      "mediumPriority": 6,
+      "lowPriority": 2,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 5
+        },
+        {
+          "name": "Seguridad/AI",
+          "count": 4
+        },
+        {
+          "name": "Seguridad/GitHub",
+          "count": 2
+        },
+        {
+          "name": "Java/Spring Boot",
+          "count": 1
+        },
+        {
+          "name": "Seguridad/GitHub/AI",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 13
+        },
+        {
+          "name": "Spring Blog",
+          "count": 1
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Introducing Spring AI Agent: Type-Safe Agentic Foundations for Java and Kotlin",
+          "url": "https://spring.io/blog/2026/12/03/spring-ai-agent-announcement",
+          "source": "Spring Blog",
+          "category": "Java/Spring Boot",
+          "priority": "high",
+          "score": 10,
+          "summary": "Se anuncia Spring AI Agent, un nuevo proyecto de Spring que proporciona bases agentic type-safe para Java y Kotlin, facilitando la integración de IA en aplicaciones Java.",
+          "whyItMatters": "Este anuncio es crucial ya que introduce una forma estructurada y segura de incorporar capacidades de IA en el ecosistema Spring, directamente relevante para desarrolladores que usan Java y Spring Boot.",
+          "recommendedAction": "Explorar la documentación oficial de Spring AI Agent para entender sus capacidades y cómo integrarlo en proyectos existentes o nuevos."
+        },
+        {
+          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+          "source": "The Hacker News",
+          "category": "Seguridad/GitHub",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se han detectado servidores maliciosos en GitHub que se hacen pasar por herramientas para agentes de IA como Claude y Cursor, con el objetivo de robar criptomonedas a los usuarios.",
+          "whyItMatters": "Esta noticia es muy relevante ya que expone una nueva táctica de ataque que combina IA, plataformas como GitHub y el robo de activos digitales, afectando directamente a desarrolladores que usan estas herramientas.",
+          "recommendedAction": "Ser extremadamente cauteloso al clonar repositorios de GitHub, especialmente aquellos relacionados con herramientas de IA o que prometen funcionalidades novedosas. Verificar siempre la fuente y la reputación del repositorio."
+        },
+        {
+          "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+          "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+          "source": "The Hacker News",
+          "category": "Seguridad/AI",
+          "priority": "high",
+          "score": 9,
+          "summary": "A pesar de que el framework de testing de penetración basado en IA, ARTEX, fue retirado, aparecieron miles de nuevas consolas expuestas, indicando una continua amenaza a pesar de los esfuerzos por cerrarlo.",
+          "whyItMatters": "Muestra cómo las herramientas de IA, incluso cuando se intenta contener su acceso, pueden seguir representando un riesgo significativo, especialmente en el ámbito de la seguridad y las pruebas de penetración. La proliferación de consolas expuestas es una preocupación directa para la seguridad.",
+          "recommendedAction": "Estar al tanto de la evolución de herramientas de IA con potencial malicioso y asegurar que los entornos de desarrollo y producción no sean vulnerables a técnicas de prueba de penetración automatizadas y no autorizadas."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "generatedAt": "2026-12-02T04:01:55.611Z",
