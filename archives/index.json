@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-05T16:07:46.582Z",
+  "generatedAt": "2026-12-06T16:10:41.493Z",
   "availableDates": [
+    "2026-12-06",
     "2026-12-05",
     "2026-12-02",
     "2026-11-30",
@@ -163,20 +164,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 160,
-    "totalArticles": 1876,
-    "highPriority": 981,
-    "mediumPriority": 685,
-    "lowPriority": 210,
+    "totalReports": 161,
+    "totalArticles": 1891,
+    "highPriority": 991,
+    "mediumPriority": 689,
+    "lowPriority": 211,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-05",
+    "latestReportDate": "2026-12-06",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 836
+        "count": 845
       },
       {
         "name": "Seguridad",
@@ -187,18 +188,18 @@
         "count": 140
       },
       {
-        "name": "IA para Desarrolladores",
-        "count": 36
+        "name": "Spring Boot",
+        "count": 37
       },
       {
-        "name": "Spring Boot",
-        "count": 34
+        "name": "IA para Desarrolladores",
+        "count": 36
       }
     ],
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1419
+        "count": 1428
       },
       {
         "name": "Stack Overflow Blog",
@@ -206,11 +207,11 @@
       },
       {
         "name": "Spring Blog",
-        "count": 125
+        "count": 128
       },
       {
         "name": "GitHub Blog",
-        "count": 124
+        "count": 127
       },
       {
         "name": "Krebs on Security",
@@ -219,12 +220,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-25",
-      "high": 10,
-      "medium": 2,
-      "low": 1
-    },
     {
       "date": "2026-11-26",
       "high": 5,
@@ -260,9 +255,88 @@
       "high": 7,
       "medium": 6,
       "low": 2
+    },
+    {
+      "date": "2026-12-06",
+      "high": 10,
+      "medium": 4,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-06",
+      "generatedAt": "2026-12-06T16:10:41.480Z",
+      "totalArticles": 15,
+      "highPriority": 10,
+      "mediumPriority": 4,
+      "lowPriority": 1,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 9
+        },
+        {
+          "name": "GitHub",
+          "count": 3
+        },
+        {
+          "name": "Spring Boot",
+          "count": 3
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 9
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 3
+        },
+        {
+          "name": "Spring Blog",
+          "count": 3
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+          "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "OpenAI y Anthropic han confirmado debilidades criptográficas en Internet descubiertas durante las pruebas de sus modelos de IA no publicados. Estas fallas residen en las matemáticas subyacentes de la criptografía utilizada en la web.",
+          "whyItMatters": "Estas vulnerabilidades, descubiertas mientras se probaban modelos de IA de próxima generación, afectan la seguridad fundamental de Internet. Es crucial entender estas debilidades, ya que podrían ser explotadas para comprometer datos y sistemas.",
+          "recommendedAction": "Mantente informado sobre las actualizaciones de seguridad relacionadas con estas debilidades criptográficas. Considera revisar las prácticas de seguridad de tus aplicaciones para mitigar posibles riesgos."
+        },
+        {
+          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+          "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "El FBI advierte que los hackers están empleando marcos de IA autónoma para lanzar ataques contra organizaciones gubernamentales, de aplicación de la ley e infraestructuras críticas. Estas herramientas automatizan desde el reconocimiento hasta el robo de datos, aunque los atacantes humanos aún dirigen las campañas.",
+          "whyItMatters": "El uso de IA autónoma en ciberataques representa una amenaza creciente y sofisticada. Comprender cómo se utiliza la IA para el mal es esencial para desarrollar contramedidas efectivas y proteger sistemas críticos.",
+          "recommendedAction": "Refuerza las medidas de seguridad para detectar y prevenir ataques automatizados. Mantente al día sobre las tácticas de ataque impulsadas por IA y actualiza tus sistemas de defensa en consecuencia."
+        },
+        {
+          "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "La CISA ha incluido tres vulnerabilidades críticas en PingIDM y Azure API Management en su catálogo de Vulnerabilidades Explotadas Conocidas. Estas fallas ya están siendo activamente explotadas por atacantes.",
+          "whyItMatters": "La explotación activa de estas vulnerabilidades por parte de actores maliciosos representa un riesgo inmediato para las organizaciones que utilizan PingIDM y Azure API Management. Ignorar estas advertencias podría llevar a brechas de seguridad graves.",
+          "recommendedAction": "Aplica los parches y actualizaciones recomendados por CISA y los proveedores de software de inmediato. Prioriza la protección de tus puntos finales de gestión de API y sistemas de gestión de identidad."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "generatedAt": "2026-12-05T16:07:46.572Z",
