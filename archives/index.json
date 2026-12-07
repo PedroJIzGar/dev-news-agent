@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-06T16:10:41.493Z",
+  "generatedAt": "2026-12-07T20:32:43.076Z",
   "availableDates": [
+    "2026-12-07",
     "2026-12-06",
     "2026-12-05",
     "2026-12-02",
@@ -164,20 +165,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 161,
-    "totalArticles": 1891,
-    "highPriority": 991,
-    "mediumPriority": 689,
-    "lowPriority": 211,
+    "totalReports": 162,
+    "totalArticles": 1906,
+    "highPriority": 999,
+    "mediumPriority": 695,
+    "lowPriority": 212,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-06",
+    "latestReportDate": "2026-12-07",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 845
+        "count": 858
       },
       {
         "name": "Seguridad",
@@ -185,7 +186,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 140
+        "count": 141
       },
       {
         "name": "Spring Boot",
@@ -199,19 +200,19 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1428
+        "count": 1441
       },
       {
         "name": "Stack Overflow Blog",
         "count": 154
       },
       {
-        "name": "Spring Blog",
-        "count": 128
+        "name": "GitHub Blog",
+        "count": 129
       },
       {
-        "name": "GitHub Blog",
-        "count": 127
+        "name": "Spring Blog",
+        "count": 128
       },
       {
         "name": "Krebs on Security",
@@ -220,12 +221,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-26",
-      "high": 5,
-      "medium": 3,
-      "low": 0
-    },
     {
       "date": "2026-11-27",
       "high": 5,
@@ -261,9 +256,84 @@
       "high": 10,
       "medium": 4,
       "low": 1
+    },
+    {
+      "date": "2026-12-07",
+      "high": 8,
+      "medium": 6,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-07",
+      "generatedAt": "2026-12-07T20:32:43.066Z",
+      "totalArticles": 15,
+      "highPriority": 8,
+      "mediumPriority": 6,
+      "lowPriority": 1,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 13
+        },
+        {
+          "name": "AI for Developers",
+          "count": 1
+        },
+        {
+          "name": "Professional Development",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 13
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 2
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "source": "GitHub Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 10,
+          "summary": "GitHub presenta Copilot Fusion, una nueva aproximación a los agentes de codificación que, según afirman, lidera en rendimiento y eficiencia, eligiendo modelos y flujos de trabajo para optimizar tareas de desarrollo asistido por IA.",
+          "whyItMatters": "Directamente relevante para los desarrolladores que utilizan herramientas de IA para codificar, y especialmente para aquellos que usan GitHub. Copilot es una herramienta clave, y las mejoras en su eficiencia y coste son de gran interés para optimizar el flujo de trabajo de desarrollo.",
+          "recommendedAction": "Explorar y probar Copilot Fusion en proyectos de desarrollo. Evaluar su rendimiento y coste en comparación con otras herramientas o flujos de trabajo de IA para la codificación."
+        },
+        {
+          "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+          "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Apache ha alertado sobre una vulnerabilidad crítica (CVE-2026-129817) con una puntuación CVSS de 9.8 en su plataforma de machine learning 'Submarine'. La vulnerabilidad permite eludir las restricciones de acceso a la API y no hay parche disponible.",
+          "whyItMatters": "Dado el interés en IA y el desarrollo profesional, una vulnerabilidad crítica en una plataforma de ML, especialmente una relacionada con Apache, es muy relevante. La incapacidad de parchearla subraya la importancia de la seguridad en el ciclo de vida del desarrollo de IA y la gestión de dependencias.",
+          "recommendedAction": "Evaluar la exposición a 'Apache Submarine' o plataformas similares. Si se utiliza, priorizar la implementación de controles de acceso y monitorización. Considerar la reevaluación de la arquitectura si la vulnerabilidad no se puede mitigar."
+        },
+        {
+          "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "TeamViewer ha lanzado actualizaciones para corregir una cadena de vulnerabilidades críticas (CVE-2026-125690) con una puntuación CVSS de 10.0, que permite la ejecución remota de código.",
+          "whyItMatters": "Aunque TeamViewer no es un componente directo del stack del usuario, las vulnerabilidades de ejecución remota de código son de máxima gravedad. La rápida respuesta de TeamViewer es un buen ejemplo, y la noticia subraya la importancia de mantener actualizadas las herramientas de acceso remoto, que a menudo son un vector de ataque.",
+          "recommendedAction": "Asegurarse de que todas las instancias de TeamViewer o software similar estén actualizadas a la última versión para mitigar el riesgo de ejecución remota de código."
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "generatedAt": "2026-12-06T16:10:41.480Z",
