@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-07T20:32:43.076Z",
+  "generatedAt": "2026-12-08T19:20:28.539Z",
   "availableDates": [
+    "2026-12-08",
     "2026-12-07",
     "2026-12-06",
     "2026-12-05",
@@ -165,13 +166,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 162,
-    "totalArticles": 1906,
-    "highPriority": 999,
-    "mediumPriority": 695,
+    "totalReports": 163,
+    "totalArticles": 1921,
+    "highPriority": 1006,
+    "mediumPriority": 703,
     "lowPriority": 212,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-07",
+    "latestReportDate": "2026-12-08",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -182,7 +183,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 443
+        "count": 450
       },
       {
         "name": "AI for Developers",
@@ -200,19 +201,19 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1441
+        "count": 1453
       },
       {
         "name": "Stack Overflow Blog",
         "count": 154
       },
       {
-        "name": "GitHub Blog",
-        "count": 129
+        "name": "Spring Blog",
+        "count": 131
       },
       {
-        "name": "Spring Blog",
-        "count": 128
+        "name": "GitHub Blog",
+        "count": 129
       },
       {
         "name": "Krebs on Security",
@@ -221,12 +222,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-27",
-      "high": 5,
-      "medium": 3,
-      "low": 1
-    },
     {
       "date": "2026-11-28",
       "high": 1,
@@ -262,9 +257,84 @@
       "high": 8,
       "medium": 6,
       "low": 1
+    },
+    {
+      "date": "2026-12-08",
+      "high": 7,
+      "medium": 8,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-08",
+      "generatedAt": "2026-12-08T19:20:28.526Z",
+      "totalArticles": 15,
+      "highPriority": 7,
+      "mediumPriority": 8,
+      "lowPriority": 0,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 7
+        },
+        {
+          "name": "Seguridad/AI",
+          "count": 5
+        },
+        {
+          "name": "Java/Spring",
+          "count": 3
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 12
+        },
+        {
+          "name": "Spring Blog",
+          "count": 3
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+          "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "La CISA ha añadido una vulnerabilidad crítica en Microsoft Exchange a su catálogo de vulnerabilidades conocidas y explotadas (KEV). Esta falla, identificada como CVE-2026-145693, permite la suplantación de identidad y está siendo activamente explotada para atacar cuentas de correo electrónico.",
+          "whyItMatters": "Los servidores de correo son objetivos críticos para las organizaciones. Una vulnerabilidad explotada activamente en Microsoft Exchange representa un riesgo de seguridad inmediato y grave, pudiendo llevar al compromiso de datos sensibles y sistemas.",
+          "recommendedAction": "Asegúrate de que todos tus servidores de Microsoft Exchange estén actualizados y parcheados. Revisa los registros de auditoría en busca de actividad sospechosa y considera implementar medidas de seguridad adicionales, como autenticación multifactor."
+        },
+        {
+          "title": "Spring Office Hours Podcast: S5E32 - Discover Spring AI Agent with Sébastien Deleuze",
+          "url": "https://spring.io/blog/2026/12/07/spring-office-hours-podcast-S5E32",
+          "source": "Spring Blog",
+          "category": "Java/Spring",
+          "priority": "high",
+          "score": 9,
+          "summary": "Este episodio del podcast Spring Office Hours presenta a Sébastien Deleuze discutiendo Spring AI Agent, una nueva herramienta para facilitar la integración de IA en aplicaciones Spring.",
+          "whyItMatters": "La integración de IA en aplicaciones Java con Spring Boot es una tendencia creciente. Conocer herramientas como Spring AI Agent puede proporcionar una ventaja significativa para construir aplicaciones más inteligentes y eficientes.",
+          "recommendedAction": "Escucha el podcast para entender cómo Spring AI Agent puede ser utilizado. Investiga la documentación oficial y considera probarlo en un proyecto personal o de desarrollo."
+        },
+        {
+          "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+          "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+          "source": "The Hacker News",
+          "category": "Seguridad/AI",
+          "priority": "high",
+          "score": 9,
+          "summary": "La NSA insta a una migración inmediata a la criptografía post-cuántica debido a descubrimientos no revelados en criptografía de IA por parte de empresas de IA de vanguardia. Estos descubrimientos representan una amenaza significativa para los sistemas criptográficos actuales.",
+          "whyItMatters": "La amenaza de la computación cuántica para la criptografía actual es un problema a largo plazo, pero los avances en IA que aceleran este riesgo lo hacen urgente. La transición a criptografía post-cuántica es esencial para la seguridad futura de los datos.",
+          "recommendedAction": "Comienza a investigar e planificar la transición a algoritmos de criptografía post-cuántica. Evalúa el impacto potencial en tus sistemas y aplicaciones, especialmente aquellos que manejan datos sensibles a largo plazo."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "generatedAt": "2026-12-07T20:32:43.066Z",
