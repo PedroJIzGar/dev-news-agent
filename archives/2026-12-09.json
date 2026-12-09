@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T22:07:33.199Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 7,
+    "mediumPriority": 6,
+    "lowPriority": 2,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 10
+      },
+      {
+        "name": "IA para Desarrolladores",
+        "count": 3
+      },
+      {
+        "name": "Herramientas de Desarrollo",
+        "count": 1
+      },
+      {
+        "name": "Java",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 9
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 3
+      },
+      {
+        "name": "Spring Blog",
+        "count": 2
+      },
+      {
+        "name": "Krebs on Security",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Microsoft ha parcheado una vulnerabilidad crítica en ASP.NET que permite la ejecución remota de código sin autenticación en servidores con IIS y ASP.NET habilitado. La falla, rastreada como CVE-2026-142748, ha sido incluida en las actualizaciones de seguridad mensuales.",
+      "whyItMatters": "Esta vulnerabilidad es de alta criticidad ya que permite a atacantes no autenticados tomar control de servidores web que ejecutan ASP.NET clásico. Es crucial aplicar los parches lo antes posible para proteger las aplicaciones web.",
+      "recommendedAction": "Aplicar inmediatamente el parche de seguridad de Microsoft para ASP.NET. Revisar los servidores que ejecutan ASP.NET clásico y verificar la aplicación de las últimas actualizaciones."
+    },
+    {
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+      "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se reportan intentos de explotación activos para una vulnerabilidad crítica en ASP.NET (CVE-2026-142748) poco después de su divulgación. Permite ejecución remota de código sin autenticación en servidores IIS con ASP.NET habilitado.",
+      "whyItMatters": "La rápida explotación de esta falla subraya la urgencia de aplicar el parche. Indica que los atacantes ya están buscando activamente sistemas vulnerables para comprometerlos, lo que aumenta significativamente el riesgo.",
+      "recommendedAction": "Priorizar la aplicación del parche para ASP.NET y monitorear activamente los registros de seguridad en busca de intentos de explotación relacionados con CVE-2026-142748."
+    },
+    {
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "GitHub celebra 12 años de su programa de Bug Bounty de seguridad, destacando las mejoras y la colaboración con investigadores para fortalecer la plataforma.",
+      "whyItMatters": "Entender cómo GitHub aborda la seguridad y recompensa a los investigadores puede ofrecer perspectivas sobre las mejores prácticas en seguridad de software y el valor de los programas de recompensas por errores.",
+      "recommendedAction": "Revisar las lecciones aprendidas y las métricas compartidas en el artículo para mejorar las estrategias de seguridad en tus propios proyectos, especialmente si utilizas GitHub."
+    },
+    {
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "category": "Herramientas de Desarrollo",
+      "priority": "high",
+      "score": 9,
+      "summary": "GitHub introduce `gh secure`, una extensión de línea de comandos que permite activar configuraciones de seguridad esenciales para repositorios públicos en solo dos minutos.",
+      "whyItMatters": "Proporciona una forma rápida y sencilla de mejorar la postura de seguridad de los repositorios, algo fundamental para desarrolladores que trabajan con GitHub y quieren proteger su código.",
+      "recommendedAction": "Instalar y utilizar la herramienta `gh secure` en tus repositorios de GitHub para configurar rápidamente las medidas de seguridad básicas."
+    },
+    {
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una falla de 26 años en la biblioteca GNU C (glibc) podría permitir a atacantes locales escalar privilegios en sistemas Ubuntu y Debian a través de programas setuid. La vulnerabilidad tiene una puntuación CVSS de 7.8.",
+      "whyItMatters": "Dado que glibc es una biblioteca fundamental en muchas distribuciones de Linux, esta vulnerabilidad representa un riesgo significativo para la integridad del sistema si no se aplica el parche. Los atacantes locales podrían obtener control elevado.",
+      "recommendedAction": "Verificar la versión de glibc en tus sistemas Ubuntu y Debian y aplicar las actualizaciones de seguridad correspondientes para mitigar el riesgo de escalada de privilegios."
+    },
+    {
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Anthropic ha actualizado sus políticas de uso para prohibir que sus modelos de IA Claude se utilicen en el desarrollo de nuevos métodos para romper criptografía.",
+      "whyItMatters": "Refleja una preocupación creciente sobre el uso indebido de la IA para fines maliciosos, especialmente en el ámbito de la seguridad criptográfica. Es importante estar al tanto de estas restricciones y las implicaciones éticas de la IA.",
+      "recommendedAction": "Considerar las implicaciones de seguridad del uso de IA en el desarrollo y ser consciente de las políticas de las plataformas de IA respecto a la creación de herramientas de ataque."
+    },
+    {
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Microsoft ha corregido un número récord de 1,329 vulnerabilidades de seguridad en sus productos. Dos de estas vulnerabilidades ya estaban siendo explotadas activamente por atacantes.",
+      "whyItMatters": "La gran cantidad de parches y la explotación activa de algunas de ellas resaltan la importancia de mantener los sistemas de Microsoft actualizados. La explotación de vulnerabilidades 'zero-day' o conocidas es una amenaza constante.",
+      "recommendedAction": "Asegurarse de que todos los sistemas y software de Microsoft estén actualizados con los últimos parches de seguridad, prestando especial atención a las vulnerabilidades críticas y aquellas con explotación activa conocida."
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "source": "Krebs on Security",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Microsoft lanzó actualizaciones para más de 1,300 vulnerabilidades, incluyendo una advertencia sobre un fallo crítico 'zero-day' en Exchange que está siendo explotado para acceder a correos electrónicos.",
+      "whyItMatters": "La existencia de un fallo 'zero-day' explotado activamente en Exchange es una amenaza seria para las organizaciones que lo utilizan. Subraya la necesidad de una aplicación de parches rápida y una monitorización de seguridad constante.",
+      "recommendedAction": "Aplicar las actualizaciones de seguridad de Microsoft de inmediato y evaluar la necesidad de parches urgentes para Exchange, considerando también la implementación de medidas de seguridad adicionales para proteger el correo electrónico."
+    },
+    {
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Los atacantes están envenenando los canales de notificación de plugins de WordPress para insertar cuentas de administrador ocultas, sin modificar el código fuente de los plugins en WordPress.org.",
+      "whyItMatters": "Este ataque a la cadena de suministro de software demuestra cómo las dependencias y las notificaciones externas pueden ser vectores de ataque, incluso si el código principal parece seguro. Es relevante para entender los riesgos en ecosistemas de software.",
+      "recommendedAction": "Revisar la seguridad de las notificaciones y feeds externos utilizados en tus proyectos y estar atento a posibles ataques a la cadena de suministro."
+    },
+    {
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Cuatro vulnerabilidades en gVisor, el sandbox de Google para ejecutar código no confiable, permiten a un contenedor escapar y obtener privilegios de root en la máquina anfitriona.",
+      "whyItMatters": "Las vulnerabilidades en tecnologías de contenedores y sandboxing son cruciales para la seguridad de la infraestructura moderna. Este descubrimiento indica que incluso las soluciones de aislamiento pueden tener fallos explotables.",
+      "recommendedAction": "Si utilizas gVisor, asegúrate de aplicar las últimas correcciones y considera revisar la configuración de seguridad para mitigar riesgos de escape de contenedores."
+    },
+    {
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "url": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "source": "The Hacker News",
+      "category": "IA para Desarrolladores",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Se presentan las 5 principales predicciones para el uso de IA en pruebas de penetración en 2027, destacando la necesidad de capacidades de validación continua y la reducción de la brecha entre descubrimiento y explotación.",
+      "whyItMatters": "Ofrece una visión sobre cómo la IA podría transformar las pruebas de seguridad, lo cual es relevante para desarrolladores interesados en automatización y herramientas de seguridad avanzadas.",
+      "recommendedAction": "Explorar cómo la IA puede integrarse en tus procesos de prueba de seguridad y estar al tanto de las tendencias en pruebas de penetración asistidas por IA."
+    },
+    {
+      "title": "Spring Tools 5.5.0 released",
+      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "source": "Spring Blog",
+      "category": "Java",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Se ha lanzado la versión 5.5.0 de Spring Tools, que incluye mejoras y nuevas funcionalidades para el desarrollo con el ecosistema Spring.",
+      "whyItMatters": "Como desarrollador de Spring Boot, estar al día con las últimas versiones de las herramientas es importante para aprovechar las nuevas características, correcciones de errores y mejoras de rendimiento.",
+      "recommendedAction": "Actualizar a la versión 5.5.0 de Spring Tools para beneficiarse de las últimas mejoras en el entorno de desarrollo."
+    },
+    {
+      "title": "Inside ModelGraphAgent: your agent as a graph",
+      "url": "https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent",
+      "source": "Spring Blog",
+      "category": "IA para Desarrolladores",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Presentación de ModelGraphAgent, una nueva característica en Spring AI que permite representar agentes como grafos, facilitando la orquestación y gestión de flujos de trabajo complejos.",
+      "whyItMatters": "Es interesante para desarrolladores que trabajan con IA y Spring, ya que explora cómo se pueden estructurar y gestionar modelos de IA de manera más efectiva dentro de un framework de desarrollo.",
+      "recommendedAction": "Explorar la documentación de ModelGraphAgent si estás trabajando con Spring AI y buscas formas más avanzadas de organizar tus aplicaciones de IA."
+    },
+    {
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "category": "IA para Desarrolladores",
+      "priority": "low",
+      "score": 4,
+      "summary": "Un podcast de GitHub explora la programación creativa, desde algoraves hasta computación cuántica, con Char Stiles, un artista computacional.",
+      "whyItMatters": "Aunque no es directamente técnico para el desarrollo diario, ofrece una perspectiva sobre la intersección entre arte, programación y tecnologías emergentes como la computación cuántica y la IA generativa.",
+      "recommendedAction": "Escuchar el podcast si tienes interés en las aplicaciones creativas y multidisciplinarias de la codificación y la IA."
+    },
+    {
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "url": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 3,
+      "summary": "Se ha descubierto una campaña de ciberespionaje atribuida a hackers vinculados a Rusia (Caspian Raven), dirigida a 36 entidades en sectores como energía, defensa y gobierno en Asia Central y el Cáucaso.",
+      "whyItMatters": "Proporciona información sobre amenazas geopolíticas y campañas de espionaje avanzadas, lo cual es útil para entender el panorama general de la ciberseguridad, aunque no ofrezca acciones directas para el desarrollador.",
+      "recommendedAction": "Mantenerse informado sobre las tendencias y actores de amenazas en ciberespionaje para comprender mejor el contexto de seguridad global."
+    }
+  ]
+}
