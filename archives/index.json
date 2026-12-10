@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-09T22:07:33.211Z",
+  "generatedAt": "2026-12-10T23:46:06.903Z",
   "availableDates": [
+    "2026-12-10",
     "2026-12-09",
     "2026-12-08",
     "2026-12-07",
@@ -167,20 +168,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 164,
-    "totalArticles": 1936,
-    "highPriority": 1013,
-    "mediumPriority": 709,
-    "lowPriority": 214,
+    "totalReports": 165,
+    "totalArticles": 1951,
+    "highPriority": 1021,
+    "mediumPriority": 714,
+    "lowPriority": 216,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-09",
+    "latestReportDate": "2026-12-10",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 858
+        "count": 868
       },
       {
         "name": "Seguridad",
@@ -188,7 +189,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 141
+        "count": 143
       },
       {
         "name": "IA para Desarrolladores",
@@ -196,13 +197,13 @@
       },
       {
         "name": "Spring Boot",
-        "count": 37
+        "count": 38
       }
     ],
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1462
+        "count": 1473
       },
       {
         "name": "Stack Overflow Blog",
@@ -210,11 +211,11 @@
       },
       {
         "name": "Spring Blog",
-        "count": 133
+        "count": 135
       },
       {
         "name": "GitHub Blog",
-        "count": 132
+        "count": 134
       },
       {
         "name": "Krebs on Security",
@@ -223,12 +224,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-11-30",
-      "high": 6,
-      "medium": 6,
-      "low": 1
-    },
     {
       "date": "2026-12-02",
       "high": 6,
@@ -264,9 +259,92 @@
       "high": 7,
       "medium": 6,
       "low": 2
+    },
+    {
+      "date": "2026-12-10",
+      "high": 8,
+      "medium": 5,
+      "low": 2
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-10",
+      "generatedAt": "2026-12-10T23:46:06.893Z",
+      "totalArticles": 15,
+      "highPriority": 8,
+      "mediumPriority": 5,
+      "lowPriority": 2,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 10
+        },
+        {
+          "name": "AI for Developers",
+          "count": 2
+        },
+        {
+          "name": "GitHub",
+          "count": 2
+        },
+        {
+          "name": "Spring Boot",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 11
+        },
+        {
+          "name": "Spring Blog",
+          "count": 2
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 2
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "A Bootiful Podcast: Microsoft’s Full-Stack AI Bet: Agents, Security, and the Future of Development",
+          "url": "https://spring.io/blog/2026/12/10/a-bootiful-podcast-patrick-chanezon",
+          "source": "Spring Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 10,
+          "summary": "Episodio de podcast que explora la estrategia de Microsoft en torno a la IA para el desarrollo full-stack, incluyendo agentes de IA, seguridad y el futuro del desarrollo de software.",
+          "whyItMatters": "Ofrece una visión general de cómo las grandes tecnológicas como Microsoft están integrando la IA en el desarrollo, lo cual es crucial para entender las tendencias futuras y las herramientas disponibles.",
+          "recommendedAction": "Escuchar el episodio para comprender la visión de Microsoft sobre la IA en el desarrollo y cómo podría impactar las herramientas y flujos de trabajo."
+        },
+        {
+          "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access ",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se ha descubierto y explotado activamente una vulnerabilidad crítica en el Gateway de Correo Seguro de Cisco, que podría permitir a un atacante remoto obtener acceso root completo.",
+          "whyItMatters": "Las vulnerabilidades de acceso root son de máxima criticidad. Aunque no afecta directamente a Java, Spring Boot o Angular, la seguridad de las infraestructuras de correo electrónico es fundamental para cualquier organización de software.",
+          "recommendedAction": "Mantenerse informado sobre las actualizaciones de seguridad de Cisco y revisar las configuraciones de seguridad de los sistemas de correo electrónico."
+        },
+        {
+          "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+          "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Una vulnerabilidad crítica en ASP.NET y IIS (NemesIIS) con un CVSS de 9.8 está siendo explotada masivamente, afectando a más de 2,200 hosts.",
+          "whyItMatters": "Aunque la vulnerabilidad es en ASP.NET, demuestra la importancia de parchear rápidamente las aplicaciones web y los servidores, algo relevante para cualquier desarrollador backend que trabaje con frameworks y servidores web.",
+          "recommendedAction": "Verificar si se utilizan tecnologías afectadas y aplicar parches de seguridad tan pronto como estén disponibles."
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "generatedAt": "2026-12-09T22:07:33.199Z",
