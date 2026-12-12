@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-10T23:46:06.903Z",
+  "generatedAt": "2026-12-12T00:12:32.295Z",
   "availableDates": [
+    "2026-12-12",
     "2026-12-10",
     "2026-12-09",
     "2026-12-08",
@@ -168,20 +169,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 165,
-    "totalArticles": 1951,
-    "highPriority": 1021,
-    "mediumPriority": 714,
+    "totalReports": 166,
+    "totalArticles": 1966,
+    "highPriority": 1030,
+    "mediumPriority": 720,
     "lowPriority": 216,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-10",
+    "latestReportDate": "2026-12-12",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 868
+        "count": 877
       },
       {
         "name": "Seguridad",
@@ -189,7 +190,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 143
+        "count": 147
       },
       {
         "name": "IA para Desarrolladores",
@@ -203,11 +204,11 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1473
+        "count": 1483
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 154
+        "count": 156
       },
       {
         "name": "Spring Blog",
@@ -219,17 +220,11 @@
       },
       {
         "name": "Krebs on Security",
-        "count": 35
+        "count": 37
       }
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-02",
-      "high": 6,
-      "medium": 8,
-      "low": 1
-    },
     {
       "date": "2026-12-05",
       "high": 7,
@@ -265,9 +260,96 @@
       "high": 8,
       "medium": 5,
       "low": 2
+    },
+    {
+      "date": "2026-12-12",
+      "high": 9,
+      "medium": 6,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-12",
+      "generatedAt": "2026-12-12T00:12:32.285Z",
+      "totalArticles": 15,
+      "highPriority": 9,
+      "mediumPriority": 6,
+      "lowPriority": 0,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 9
+        },
+        {
+          "name": "AI for Developers",
+          "count": 4
+        },
+        {
+          "name": "GitHub",
+          "count": 1
+        },
+        {
+          "name": "Angular",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 10
+        },
+        {
+          "name": "Krebs on Security",
+          "count": 2
+        },
+        {
+          "name": "Stack Overflow Blog",
+          "count": 2
+        },
+        {
+          "name": "Angular Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+          "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+          "source": "The Hacker News",
+          "category": "GitHub",
+          "priority": "high",
+          "score": 9,
+          "summary": "GitHub ha confirmado una brecha de seguridad que expuso datos de clientes empresariales, afectando aproximadamente a 4,300 repositorios internos. La brecha se relaciona con un ataque a la cadena de suministro ocurrido en mayo.",
+          "whyItMatters": "Como desarrolladores que usamos GitHub, la seguridad de nuestros repositorios es primordial. La exposición de repositorios internos de clientes empresariales en una plataforma tan central para el desarrollo de software es una señal de alarma sobre las vulnerabilidades en la cadena de suministro y la protección de datos sensibles en plataformas de código.",
+          "recommendedAction": "Es crucial que los equipos revisen la configuración de seguridad de sus repositorios en GitHub, habiliten la autenticación de dos factores, monitoreen las auditorías de acceso y estén al tanto de las mejores prácticas de seguridad para la gestión de repositorios empresariales."
+        },
+        {
+          "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+          "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+          "source": "Angular Blog",
+          "category": "Angular",
+          "priority": "high",
+          "score": 9,
+          "summary": "Este artículo repasa las novedades y puntos destacados del año en Angular, con un enfoque en Angular 22, 'Resource Snapshots' y el dominio de los 'Signals'.",
+          "whyItMatters": "Como desarrollador interesado en Angular, comprender las últimas características y tendencias es fundamental. Las actualizaciones como 'Resource Snapshots' y el concepto de 'Signal-first' pueden impactar significativamente la forma en que desarrollamos aplicaciones frontend, mejorando el rendimiento y la reactividad.",
+          "recommendedAction": "Leer este resumen para ponerse al día con las últimas novedades de Angular. Investigar más sobre 'Resource Snapshots' y la aplicación práctica de los 'Signals' en el desarrollo de aplicaciones Angular."
+        },
+        {
+          "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+          "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 8,
+          "summary": "Microsoft ha lanzado una actualización de seguridad urgente para una vulnerabilidad crítica de ejecución remota de código (RCE) en Internet Information Services (IIS), que ya está siendo explotada activamente. La vulnerabilidad (CVE-2026-105519) se debe a una resolución incorrecta de equivalencia de rutas.",
+          "whyItMatters": "Las vulnerabilidades RCE son de las más peligrosas, ya que permiten a un atacante ejecutar código arbitrario en un servidor vulnerable. Que esta vulnerabilidad ya esté siendo explotada activamente y afecte a IIS, un servidor web común, la convierte en una amenaza de alta prioridad.",
+          "recommendedAction": "Los administradores de sistemas que utilizan IIS deben aplicar inmediatamente el parche de emergencia publicado por Microsoft. Es vital mantener los servidores actualizados con los últimos parches de seguridad para mitigar riesgos."
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "generatedAt": "2026-12-10T23:46:06.893Z",
