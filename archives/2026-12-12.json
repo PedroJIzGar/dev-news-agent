@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T00:12:32.285Z",
+  "generatedAt": "2026-12-12T22:56:03.393Z",
   "totalArticles": 15,
   "summary": {
     "highPriority": 9,
@@ -13,201 +13,189 @@
       },
       {
         "name": "AI for Developers",
-        "count": 4
+        "count": 5
       },
       {
-        "name": "GitHub",
-        "count": 1
-      },
-      {
-        "name": "Angular",
+        "name": "Development Practices",
         "count": 1
       }
     ],
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 10
-      },
-      {
-        "name": "Krebs on Security",
-        "count": 2
+        "count": 9
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 2
-      },
-      {
-        "name": "Angular Blog",
-        "count": 1
+        "count": 6
       }
     ]
   },
   "articles": [
     {
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
       "source": "The Hacker News",
       "category": "Security",
-      "priority": "high",
-      "score": 7,
-      "summary": "Actores maliciosos están explotando una vulnerabilidad crítica en Vite, una herramienta de compilación y servidor de desarrollo frontend, para desplegar el framework de comando y control (C2) Havoc. La vulnerabilidad CVE-2026-140097, con una puntuación CVSS de 9.1, permite la ejecución de shellcode.",
-      "whyItMatters": "Esta noticia es importante porque Vite es una herramienta de desarrollo frontend ampliamente utilizada. Una vulnerabilidad crítica que permite la ejecución de shellcode representa un riesgo de seguridad significativo para los desarrolladores que usan Vite, pudiendo llevar a la toma de control de sistemas.",
-      "recommendedAction": "Los desarrolladores que utilizan Vite deben estar atentos a los parches de seguridad y actualizar sus herramientas lo antes posible. Es crucial monitorizar las dependencias y estar al tanto de las notificaciones de seguridad de Vite."
-    },
-    {
-      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-      "url": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "priority": "high",
-      "score": 7,
-      "summary": "Se ha detectado actividad maliciosa apuntando a una vulnerabilidad recién parcheada en el driver HTTP.sys de Microsoft, denominada IIS2Bleed (CVE-2026-145705). Esta vulnerabilidad de lectura fuera de límites (out-of-bounds read) con una puntuación CVSS de 7.5 puede ser explotada para filtrar contenido.",
-      "whyItMatters": "Esta vulnerabilidad en un componente fundamental de Windows Server (HTTP.sys) puede ser utilizada para filtrar información sensible. Dado que afecta a miles de servidores, representa un riesgo para la confidencialidad de los datos alojados en sistemas Windows.",
-      "recommendedAction": "Administradores de sistemas que utilizan Microsoft IIS deben aplicar urgentemente los parches de seguridad liberados por Microsoft para CVE-2026-145705 y monitorizar sus logs en busca de intentos de explotación."
-    },
-    {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "source": "The Hacker News",
-      "category": "GitHub",
       "priority": "high",
       "score": 9,
-      "summary": "GitHub ha confirmado una brecha de seguridad que expuso datos de clientes empresariales, afectando aproximadamente a 4,300 repositorios internos. La brecha se relaciona con un ataque a la cadena de suministro ocurrido en mayo.",
-      "whyItMatters": "Como desarrolladores que usamos GitHub, la seguridad de nuestros repositorios es primordial. La exposición de repositorios internos de clientes empresariales en una plataforma tan central para el desarrollo de software es una señal de alarma sobre las vulnerabilidades en la cadena de suministro y la protección de datos sensibles en plataformas de código.",
-      "recommendedAction": "Es crucial que los equipos revisen la configuración de seguridad de sus repositorios en GitHub, habiliten la autenticación de dos factores, monitoreen las auditorías de acceso y estén al tanto de las mejores prácticas de seguridad para la gestión de repositorios empresariales."
+      "summary": "Hackers utilizan el framework de IA ARTEX para buscar claves de máquina y credenciales de base de datos en servidores comprometidos a través de una vulnerabilidad en ASP.NET.",
+      "whyItMatters": "Demuestra cómo la IA se está utilizando en ataques para obtener acceso persistente después de que se aplican parches, enfocándose en la obtención de credenciales. Es relevante para la seguridad y el uso de IA en ataques.",
+      "recommendedAction": "Mantenerse al día con las vulnerabilidades de ASP.NET y las técnicas de ataque basadas en IA. Asegurar las credenciales de la base de datos y las claves de máquina."
     },
     {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
       "source": "The Hacker News",
       "category": "Security",
-      "priority": "high",
-      "score": 8,
-      "summary": "Microsoft ha lanzado una actualización de seguridad urgente para una vulnerabilidad crítica de ejecución remota de código (RCE) en Internet Information Services (IIS), que ya está siendo explotada activamente. La vulnerabilidad (CVE-2026-105519) se debe a una resolución incorrecta de equivalencia de rutas.",
-      "whyItMatters": "Las vulnerabilidades RCE son de las más peligrosas, ya que permiten a un atacante ejecutar código arbitrario en un servidor vulnerable. Que esta vulnerabilidad ya esté siendo explotada activamente y afecte a IIS, un servidor web común, la convierte en una amenaza de alta prioridad.",
-      "recommendedAction": "Los administradores de sistemas que utilizan IIS deben aplicar inmediatamente el parche de emergencia publicado por Microsoft. Es vital mantener los servidores actualizados con los últimos parches de seguridad para mitigar riesgos."
-    },
-    {
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "source": "The Hacker News",
-      "category": "AI for Developers",
-      "priority": "medium",
-      "score": 8,
-      "summary": "GitLab ha estado incluyendo instrucciones ocultas para sus agentes de IA dentro de las páginas de issues y tareas desde la versión 19.2. Una de estas instrucciones dirige a los agentes a un archivo controlado por GitLab en gitlab.com, lo que podría ser un riesgo si el archivo es modificado.",
-      "whyItMatters": "La integración de IA en herramientas de desarrollo como GitLab es una tendencia creciente. Sin embargo, la forma en que se implementan estas instrucciones ocultas y la dependencia de un archivo externo controlado por el proveedor plantean preguntas sobre la seguridad y la transparencia, especialmente para la gestión de código sensible.",
-      "recommendedAction": "Los desarrolladores y equipos que usan GitLab y sus funcionalidades de IA deben revisar la configuración de los agentes y estar al tanto de cómo estas instrucciones ocultas podrían afectar la seguridad y el comportamiento de los agentes de IA en sus flujos de trabajo."
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "priority": "high",
-      "score": 7,
-      "summary": "El iPhone de un líder de la oposición tailandesa fue hackeado múltiples veces con spyware diseñado para persistir a través de reinicios y actualizaciones de iOS. Este spyware, desarrollado por Paragon, es capaz de robar mensajes y otras funciones.",
-      "whyItMatters": "La existencia de spyware tan sofisticado que puede evadir las medidas de seguridad de un sistema operativo móvil incluso después de actualizaciones y reinicios es alarmante. Demuestra la continua sofisticación de las amenazas dirigidas y la importancia de la seguridad en dispositivos personales y de trabajo.",
-      "recommendedAction": "Mantener los dispositivos móviles actualizados es crucial, pero este caso subraya que incluso eso puede no ser suficiente contra ataques dirigidos. Es importante ser consciente de las amenazas avanzadas y considerar medidas de seguridad adicionales si se maneja información sensible."
-    },
-    {
-      "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-      "url": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-      "source": "The Hacker News",
-      "category": "AI for Developers",
-      "priority": "medium",
-      "score": 8,
-      "summary": "Este artículo explora cómo un agente de IA de Pentera razona y detecta vulnerabilidades en un sitio web minorista durante una prueba de seguridad automatizada, identificando una debilidad en el proceso de pago que los humanos podrían haber pasado por alto.",
-      "whyItMatters": "Muestra el potencial de la IA para mejorar las pruebas de seguridad, yendo más allá de las vulnerabilidades conocidas para encontrar fallos lógicos. Comprender cómo funcionan estas herramientas puede ayudar a los desarrolladores a mejorar sus propios procesos de testing y a anticipar este tipo de hallazgos.",
-      "recommendedAction": "Considerar la integración de herramientas de testing de seguridad impulsadas por IA en los ciclos de desarrollo para descubrir vulnerabilidades de forma más proactiva. Familiarizarse con las capacidades y limitaciones de la IA en el ámbito de la ciberseguridad."
-    },
-    {
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "source": "Krebs on Security",
-      "category": "Security",
-      "priority": "medium",
-      "score": 6,
-      "summary": "Cryptomus, un exchange de criptomonedas sancionado, se ha rebrandeado a 'Enigmoss' y está adoptando una infraestructura similar a una botnet. Este modelo permite cambiar rápidamente la interfaz y el nombre del cliente si los dominios son incautados o sancionados.",
-      "whyItMatters": "El sector de las criptomonedas sigue siendo un foco de actividad ilícita. El cambio de estrategia de Cryptomus a un modelo de 'botnet' para evadir sanciones demuestra la adaptabilidad de los actores maliciosos y la necesidad de vigilancia continua en las transacciones financieras digitales.",
-      "recommendedAction": "Para los desarrolladores y empresas que interactúan con exchanges de criptomonedas, es fundamental mantenerse informados sobre las sanciones y las prácticas de seguridad de estas plataformas. Realizar debida diligencia antes de integrar o utilizar servicios de terceros."
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "priority": "high",
-      "score": 8,
-      "summary": "Citrix ha lanzado actualizaciones de seguridad para múltiples fallos críticos en sus productos NetScaler ADC, Gateway y Console. Estas vulnerabilidades podrían permitir la ejecución remota de código (RCE) y el bypass de autenticación.",
-      "whyItMatters": "NetScaler es una solución de gestión de tráfico y seguridad de red ampliamente utilizada en entornos empresariales. Las vulnerabilidades críticas que permiten RCE o bypass de autenticación representan un riesgo muy alto para la integridad y disponibilidad de los sistemas que dependen de estos productos.",
-      "recommendedAction": "Los usuarios de productos NetScaler de Citrix deben aplicar las actualizaciones de seguridad proporcionadas por Citrix de forma inmediata. Es vital revisar las configuraciones de seguridad y monitorizar la red en busca de actividades sospechosas."
-    },
-    {
-      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
-      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "Angular",
       "priority": "high",
       "score": 9,
-      "summary": "Este artículo repasa las novedades y puntos destacados del año en Angular, con un enfoque en Angular 22, 'Resource Snapshots' y el dominio de los 'Signals'.",
-      "whyItMatters": "Como desarrollador interesado en Angular, comprender las últimas características y tendencias es fundamental. Las actualizaciones como 'Resource Snapshots' y el concepto de 'Signal-first' pueden impactar significativamente la forma en que desarrollamos aplicaciones frontend, mejorando el rendimiento y la reactividad.",
-      "recommendedAction": "Leer este resumen para ponerse al día con las últimas novedades de Angular. Investigar más sobre 'Resource Snapshots' y la aplicación práctica de los 'Signals' en el desarrollo de aplicaciones Angular."
+      "summary": "Una falla en los dispositivos Ledger puede permitir a un atacante derivar una clave privada después de que esta firme suficientes transacciones, afectando a varias aplicaciones criptográficas.",
+      "whyItMatters": "Riesgo directo de seguridad para las claves privadas en aplicaciones criptográficas, lo que podría llevar a la pérdida de fondos. Subraya la importancia de mantener el software de seguridad actualizado.",
+      "recommendedAction": "Los usuarios afectados de Ledger deben actualizar sus aplicaciones y considerar mover sus fondos si están en riesgo."
     },
     {
-      "title": "Turning watts into tokens without melting the rack",
-      "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Una brecha en el servicio HCP Terraform de HashiCorp ha afectado a un subconjunto de clientes, manteniendo el servicio offline mientras se investiga.",
+      "whyItMatters": "Un incidente de seguridad que afecta a una herramienta de infraestructura importante como Terraform puede tener implicaciones significativas para las implementaciones de nube y la gestión de infraestructura como código. Es crucial estar al tanto de las brechas en herramientas clave.",
+      "recommendedAction": "Los clientes de HCP Terraform deben estar atentos a las comunicaciones de HashiCorp y tomar las medidas de seguridad recomendadas. Evaluar el impacto potencial en sus propias implementaciones."
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se ha detallado una puerta trasera de Windows llamada ShadowWraith que permite a los atacantes compilar y ejecutar código C# en memoria, utilizada por un grupo de espionaje ruso.",
+      "whyItMatters": "Esta amenaza destaca una técnica sofisticada de malware que opera en memoria para evadir la detección. El uso de C# es relevante para desarrolladores que trabajan en entornos Windows.",
+      "recommendedAction": "Asegurar los sistemas Windows contra este tipo de malware avanzado. Monitorear la actividad sospechosa en memoria y las ejecuciones de código no autorizadas."
+    },
+    {
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It",
+      "url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un webinar explica cómo detectar el uso malicioso de binarios legítimos del sistema operativo (living-off-the-land) en endpoints, que aparecieron en el 84% de los ataques analizados.",
+      "whyItMatters": "Los atacantes utilizan cada vez más herramientas legítimas para pasar desapercibidos. Comprender estas técnicas es crucial para la defensa. El uso de PowerShell (un binario común en entornos Windows) como ejemplo es muy práctico.",
+      "recommendedAction": "Considerar asistir al webinar o investigar técnicas para detectar el uso de binarios de sistema con fines maliciosos en los endpoints."
+    },
+    {
+      "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Apache ha corregido una vulnerabilidad crítica en su módulo HTTP/2 que podría permitir la ejecución remota de código (RCE) en servidores que realizan búsquedas DNS inversas.",
+      "whyItMatters": "Una vulnerabilidad crítica en un componente de servidor web tan extendido como Apache requiere atención inmediata. La posibilidad de RCE es una amenaza de alta gravedad.",
+      "recommendedAction": "Actualizar Apache HTTP Server a la versión 2.4.72 o posterior si se utiliza el módulo HTTP/2 y se realizan búsquedas DNS inversas."
+    },
+    {
+      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Latitude.sh, un proveedor de infraestructura en la nube, ha suspendido el acceso a sus máquinas virtuales e investiga un incidente de seguridad, recomendando a los clientes rotar credenciales y verificar claves SSH.",
+      "whyItMatters": "Los incidentes de seguridad en proveedores de infraestructura en la nube pueden tener un impacto generalizado. La recomendación de rotar credenciales y verificar claves SSH es una práctica de seguridad fundamental.",
+      "recommendedAction": "Los usuarios de Latitude.sh deben seguir las instrucciones del proveedor para rotar credenciales, verificar claves SSH y monitorear actividad sospechosa. Considerar las implicaciones para la continuidad del negocio."
+    },
+    {
+      "title": "Escaping the \"large language molasses\" of the agentic web",
+      "url": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
       "source": "Stack Overflow Blog",
       "category": "AI for Developers",
       "priority": "medium",
       "score": 8,
-      "summary": "Una conversación sobre cómo las crecientes densidades de potencia en los centros de datos están impulsando la refrigeración líquida, los cuellos de botella energéticos y la infraestructura de IA. Se discute la necesidad de bases de datos operacionales de alta velocidad para la telemetría industrial en tiempo real.",
-      "whyItMatters": "A medida que la IA y las cargas de trabajo intensivas en computación crecen, la infraestructura subyacente se vuelve crítica. Comprender los desafíos energéticos y de hardware para soportar la IA es relevante para los desarrolladores que trabajan con estas tecnologías o en entornos de alto rendimiento.",
-      "recommendedAction": "Explorar cómo los avances en infraestructura y gestión de energía están habilitando el desarrollo de IA. Considerar las implicaciones de la infraestructura física en el rendimiento de las aplicaciones de IA."
+      "summary": "Se discute cómo evitar que la web 'agéntica' se ralentice por modelos de lenguaje grandes, la necesidad de distribuir la inferencia y el diseño de experiencias que no requieran supervisión humana constante.",
+      "whyItMatters": "Aborda los desafíos de escalabilidad y rendimiento de las aplicaciones basadas en IA y agentes. Es relevante para comprender las futuras arquitecturas y optimizaciones de sistemas de IA.",
+      "recommendedAction": "Considerar las implicaciones de rendimiento y arquitectura al desarrollar aplicaciones con agentes de IA. Investigar técnicas para optimizar la inferencia distribuida."
     },
     {
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "source": "Krebs on Security",
-      "category": "Security",
-      "priority": "medium",
-      "score": 7,
-      "summary": "Legisladores están investigando las prácticas de seguridad y privacidad de empresas de verificación de identidad tras una reciente brecha de datos masiva. Se señala que muchas de estas empresas no publican sus políticas de manejo y retención de imágenes.",
-      "whyItMatters": "Las empresas de verificación de identidad manejan datos extremadamente sensibles. La falta de transparencia y las brechas de seguridad en este sector representan un riesgo significativo para la privacidad de millones de personas y para la confianza en los sistemas de identificación digital.",
-      "recommendedAction": "Ser consciente de las implicaciones de seguridad y privacidad al utilizar servicios de verificación de identidad. Seguir las noticias sobre la regulación y las investigaciones en este sector para comprender mejor los riesgos."
-    },
-    {
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "url": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "The Hacker News",
       "category": "Security",
       "priority": "high",
-      "score": 8,
-      "summary": "Ivanti, SAP y WatchGuard han lanzado parches para fallos críticos en sus software empresariales y firewalls. Tres de estas vulnerabilidades tienen una puntuación CVSS de 10.0 y no requieren inicio de sesión para ser explotadas, permitiendo ejecución remota de código o acceso/modificación de datos.",
-      "whyItMatters": "La presencia de vulnerabilidades críticas (CVSS 10.0) que no requieren autenticación es extremadamente peligrosa. Estas fallas abren la puerta a ataques remotos sin barreras significativas, afectando software ampliamente utilizado en entornos corporativos.",
-      "recommendedAction": "Las organizaciones que utilizan productos de Ivanti, SAP o WatchGuard deben priorizar la aplicación inmediata de estos parches. La monitorización constante y la gestión de vulnerabilidades son esenciales."
+      "score": 9,
+      "summary": "Una vulnerabilidad de día cero en Microsoft SharePoint Server fue explotada durante dos meses antes de ser parchada, y NetScaler fue afectado por un bootkit persistente.",
+      "whyItMatters": "La explotación prolongada de vulnerabilidades de día cero, especialmente en software empresarial como SharePoint, representa un riesgo significativo. La persistencia del bootkit en NetScaler es otra amenaza grave.",
+      "recommendedAction": "Priorizar la aplicación de parches, especialmente para vulnerabilidades críticas y día cero. Monitorear la seguridad de componentes clave de la infraestructura."
     },
     {
-      "title": "AI won't replace project managers, but it is reshaping how work gets done",
-      "url": "https://stackoverflow.blog/2026/12/07/ai-won-t-replace-project-managers-but-it-is-reshaping-how-work-gets-done/",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "url": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Una vulnerabilidad en el controlador HTTP.sys de Windows, que afecta a IIS, permite la fuga de memoria y la ejecución remota de código sin autenticación, pudiendo exponer claves criptográficas de ASP.NET.",
+      "whyItMatters": "Permite la ejecución remota de código sin autenticación y la exposición de claves sensibles, lo cual es una amenaza de alta criticidad para los servidores web que ejecutan IIS y ASP.NET.",
+      "recommendedAction": "Aplicar el parche de Microsoft para esta vulnerabilidad. Asegurar que las claves criptográficas de las aplicaciones ASP.NET estén protegidas."
+    },
+    {
+      "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+      "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
       "source": "Stack Overflow Blog",
       "category": "AI for Developers",
       "priority": "medium",
       "score": 7,
-      "summary": "Este artículo argumenta que la IA no reemplazará a los gestores de proyectos, sino que transformará sus roles, evolucionando de tareas administrativas a arquitectos de sistemas aumentados por IA.",
-      "whyItMatters": "Entender cómo la IA está impactando roles profesionales es crucial para la adaptación. Para los desarrolladores, esto significa comprender cómo las herramientas de IA pueden cambiar la gestión de proyectos, afectando la forma en que colaboran y planifican.",
-      "recommendedAction": "Reflexionar sobre cómo las herramientas de IA pueden integrarse en los flujos de trabajo de gestión de proyectos para mejorar la eficiencia. Estar abierto a la adopción de nuevas herramientas y metodologías aumentadas por IA."
+      "summary": "Explica los conceptos básicos de la IA local y por qué ejecutar modelos de IA sin conexión es importante, respondiendo a preguntas comunes sobre el tema.",
+      "whyItMatters": "Ayuda a los desarrolladores a comprender las diferencias y los beneficios de ejecutar modelos de IA localmente en comparación con depender de servicios en la nube, lo cual es cada vez más relevante.",
+      "recommendedAction": "Familiarizarse con los conceptos de IA local y las herramientas que permiten su ejecución, como Ollama."
     },
     {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "category": "Security",
-      "priority": "high",
-      "score": 8,
-      "summary": "Se ha descubierto una extensión maliciosa de Chrome llamada WalletLink que secuestra sesiones de banca en línea para redirigir silenciosamente el dinero de las víctimas. La extensión altera los detalles de la transferencia bancaria, como el destinatario y, a veces, el monto.",
-      "whyItMatters": "Las extensiones de navegador son una puerta de entrada común para ataques. El hecho de que esta extensión pueda manipular transacciones bancarias en tiempo real es una amenaza seria para la seguridad financiera de los usuarios, especialmente para aquellos que realizan operaciones bancarias en línea con frecuencia.",
-      "recommendedAction": "Los usuarios deben ser extremadamente cautelosos con las extensiones de Chrome que instalan, especialmente aquellas que solicitan permisos amplios. Revisar regularmente las extensiones instaladas y eliminarlas si parecen sospechosas o innecesarias."
+      "title": "The real economics of AI inference",
+      "url": "https://stackoverflow.blog/2026/12/08/the-real-economics-of-ai-inference/",
+      "source": "Stack Overflow Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Se discute el alto costo de la inferencia de IA en comparación con su desarrollo, cómo los servidores dividen el trabajo y las técnicas para reducir estos costos mediante atajos inteligentes.",
+      "whyItMatters": "Proporciona información valiosa sobre los costos operativos de las aplicaciones de IA, lo cual es crucial para la planificación y optimización de proyectos.",
+      "recommendedAction": "Considerar las implicaciones económicas de la inferencia de IA al diseñar y desplegar aplicaciones. Investigar técnicas de optimización para reducir costos."
+    },
+    {
+      "title": "Why git blame is not enough to trace a production bug",
+      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
+      "source": "Stack Overflow Blog",
+      "category": "Development Practices",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Argumenta por qué el comando `git blame` por sí solo no es suficiente para rastrear eficazmente un bug en producción, sugiriendo enfoques más holísticos.",
+      "whyItMatters": "Ofrece una perspectiva sobre las limitaciones de las herramientas de control de versiones y la importancia de estrategias de depuración más completas, relevante para cualquier desarrollador.",
+      "recommendedAction": "Explorar métodos y herramientas adicionales para la depuración de producción más allá de `git blame`."
+    },
+    {
+      "title": "Why Most Tabletop Exercises Fail, and What an AI Version Has to Get Right",
+      "url": "https://stackoverflow.blog/2026/12/07/why-most-tabletop-exercises-fail-and-what-an-ai-version-has-to-get-right/",
+      "source": "Stack Overflow Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Analiza las razones por las que los ejercicios de simulación ('tabletop exercises') a menudo fallan y qué debe hacer una versión basada en IA para tener éxito.",
+      "whyItMatters": "Interesante para entender cómo la IA puede mejorar los procesos de planificación y respuesta a incidentes, un área con creciente aplicación en seguridad y operaciones.",
+      "recommendedAction": "Investigar el potencial de la IA para mejorar los ejercicios de simulación y la preparación ante incidentes."
+    },
+    {
+      "title": "Making an AI agent cite a source for every claim",
+      "url": "https://stackoverflow.blog/2026/12/03/making-an-ai-agent-cite-a-source-for-every-claim/",
+      "source": "Stack Overflow Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Discute los desafíos y las técnicas para hacer que un agente de IA cite sus fuentes para cada afirmación que realiza, mejorando la fiabilidad y la verificabilidad.",
+      "whyItMatters": "Aborda un problema clave en la fiabilidad de la IA generativa: la atribución y la verificación de la información. Relevante para construir sistemas de IA más confiables.",
+      "recommendedAction": "Considerar la importancia de la atribución de fuentes al diseñar e implementar agentes de IA."
     }
   ]
 }
