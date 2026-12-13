@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-12T22:56:03.403Z",
+  "generatedAt": "2026-12-13T22:38:28.978Z",
   "availableDates": [
+    "2026-12-13",
     "2026-12-12",
     "2026-12-10",
     "2026-12-09",
@@ -169,20 +170,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 166,
-    "totalArticles": 1966,
-    "highPriority": 1030,
-    "mediumPriority": 720,
-    "lowPriority": 216,
+    "totalReports": 167,
+    "totalArticles": 1971,
+    "highPriority": 1032,
+    "mediumPriority": 722,
+    "lowPriority": 217,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-12",
+    "latestReportDate": "2026-12-13",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 877
+        "count": 878
       },
       {
         "name": "Seguridad",
@@ -190,7 +191,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 148
+        "count": 151
       },
       {
         "name": "IA para Desarrolladores",
@@ -204,11 +205,11 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1482
+        "count": 1483
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 160
+        "count": 164
       },
       {
         "name": "Spring Blog",
@@ -225,12 +226,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-05",
-      "high": 7,
-      "medium": 6,
-      "low": 2
-    },
     {
       "date": "2026-12-06",
       "high": 10,
@@ -266,9 +261,84 @@
       "high": 9,
       "medium": 6,
       "low": 0
+    },
+    {
+      "date": "2026-12-13",
+      "high": 2,
+      "medium": 2,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-13",
+      "generatedAt": "2026-12-13T22:38:28.968Z",
+      "totalArticles": 5,
+      "highPriority": 2,
+      "mediumPriority": 2,
+      "lowPriority": 1,
+      "topCategory": "AI for Developers",
+      "topSource": "Stack Overflow Blog",
+      "topCategories": [
+        {
+          "name": "AI for Developers",
+          "count": 3
+        },
+        {
+          "name": "Security",
+          "count": 1
+        },
+        {
+          "name": "General Development",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "Stack Overflow Blog",
+          "count": 4
+        },
+        {
+          "name": "The Hacker News",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+          "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Actores de amenazas vinculados a China están utilizando señuelos relacionados con las inundaciones de Nepal-Tíbet para atacar organizaciones tibetanas y distribuir el implante Sliver. La campaña de phishing apunta a obtener información y acceso no autorizado.",
+          "whyItMatters": "Esta noticia es crucial para la seguridad, ya que detalla una táctica de phishing sofisticada utilizada por actores estatales. Comprender estas técnicas ayuda a los desarrolladores a implementar mejores defensas contra ataques dirigidos, especialmente a organizaciones vulnerables.",
+          "recommendedAction": "Mantente informado sobre las últimas tácticas de phishing y asegúrate de que tus aplicaciones y sistemas tengan medidas de seguridad robustas, incluyendo la autenticación de dos factores y la concienciación sobre seguridad para los usuarios."
+        },
+        {
+          "title": "How can you trust your code when you didn’t write it?",
+          "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+          "source": "Stack Overflow Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 8,
+          "summary": "Discusión sobre la confianza en el código generado o modificado por IA. Se aborda la necesidad de más IA para combatir errores y la decadencia del código, y si los modelos pueden desarrollar intuición.",
+          "whyItMatters": "Este artículo aborda un desafío directo y creciente para los desarrolladores: la fiabilidad del código asistido por IA. Entender cómo verificar y confiar en este código es vital para mantener la calidad y seguridad del software.",
+          "recommendedAction": "Considera la implementación de procesos y herramientas (posiblemente basadas en IA) para la verificación de código generado o asistido por IA. Fomenta la discusión en tu equipo sobre las implicaciones de la IA en la calidad del código."
+        },
+        {
+          "title": "Closing the knowledge loop",
+          "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
+          "source": "Stack Overflow Blog",
+          "category": "AI for Developers",
+          "priority": "medium",
+          "score": 6,
+          "summary": "Artículo que explora las nuevas funcionalidades y capacidades disponibles en Stack Internal y Stack Internal Community, invitando a los desarrolladores a probar la plataforma.",
+          "whyItMatters": "Aunque la descripción es genérica, sugiere mejoras en herramientas para desarrolladores, potencialmente incluyendo soporte o integración con IA, lo cual puede optimizar flujos de trabajo y la gestión del conocimiento.",
+          "recommendedAction": "Explora las nuevas características de Stack Internal para ver si pueden mejorar tu flujo de trabajo de desarrollo y gestión de conocimiento, especialmente si integran funcionalidades de IA."
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "generatedAt": "2026-12-12T22:56:03.393Z",

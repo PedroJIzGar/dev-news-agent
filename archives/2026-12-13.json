@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T22:38:28.968Z",
+  "totalArticles": 5,
+  "summary": {
+    "highPriority": 2,
+    "mediumPriority": 2,
+    "lowPriority": 1,
+    "topCategories": [
+      {
+        "name": "AI for Developers",
+        "count": 3
+      },
+      {
+        "name": "Security",
+        "count": 1
+      },
+      {
+        "name": "General Development",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "Stack Overflow Blog",
+        "count": 4
+      },
+      {
+        "name": "The Hacker News",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Actores de amenazas vinculados a China están utilizando señuelos relacionados con las inundaciones de Nepal-Tíbet para atacar organizaciones tibetanas y distribuir el implante Sliver. La campaña de phishing apunta a obtener información y acceso no autorizado.",
+      "whyItMatters": "Esta noticia es crucial para la seguridad, ya que detalla una táctica de phishing sofisticada utilizada por actores estatales. Comprender estas técnicas ayuda a los desarrolladores a implementar mejores defensas contra ataques dirigidos, especialmente a organizaciones vulnerables.",
+      "recommendedAction": "Mantente informado sobre las últimas tácticas de phishing y asegúrate de que tus aplicaciones y sistemas tengan medidas de seguridad robustas, incluyendo la autenticación de dos factores y la concienciación sobre seguridad para los usuarios."
+    },
+    {
+      "title": "Closing the knowledge loop",
+      "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
+      "source": "Stack Overflow Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Artículo que explora las nuevas funcionalidades y capacidades disponibles en Stack Internal y Stack Internal Community, invitando a los desarrolladores a probar la plataforma.",
+      "whyItMatters": "Aunque la descripción es genérica, sugiere mejoras en herramientas para desarrolladores, potencialmente incluyendo soporte o integración con IA, lo cual puede optimizar flujos de trabajo y la gestión del conocimiento.",
+      "recommendedAction": "Explora las nuevas características de Stack Internal para ver si pueden mejorar tu flujo de trabajo de desarrollo y gestión de conocimiento, especialmente si integran funcionalidades de IA."
+    },
+    {
+      "title": "How can you trust your code when you didn’t write it?",
+      "url": "https://stackoverflow.blog/2026/12/01/trust-your-code-when-you-didn-t-write-it/",
+      "source": "Stack Overflow Blog",
+      "category": "AI for Developers",
+      "priority": "high",
+      "score": 8,
+      "summary": "Discusión sobre la confianza en el código generado o modificado por IA. Se aborda la necesidad de más IA para combatir errores y la decadencia del código, y si los modelos pueden desarrollar intuición.",
+      "whyItMatters": "Este artículo aborda un desafío directo y creciente para los desarrolladores: la fiabilidad del código asistido por IA. Entender cómo verificar y confiar en este código es vital para mantener la calidad y seguridad del software.",
+      "recommendedAction": "Considera la implementación de procesos y herramientas (posiblemente basadas en IA) para la verificación de código generado o asistido por IA. Fomenta la discusión en tu equipo sobre las implicaciones de la IA en la calidad del código."
+    },
+    {
+      "title": "Moving up the value chain: How Docusign’s CTO measures AI impact and builds for deprecation",
+      "url": "https://stackoverflow.blog/2026/12/02/how-docusign-s-cto-measures-ai-impact/",
+      "source": "Stack Overflow Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 5,
+      "summary": "El CTO de Docusign comparte cómo medir el impacto real de la IA, filtrando el 'hype', y por qué las métricas tradicionales como los PR counts son insuficientes en la era de la codificación asistida por IA. También discute la importancia de diseñar plataformas para la depreciación.",
+      "whyItMatters": "Ofrece una perspectiva pragmática sobre la adopción de IA en entornos de desarrollo, enfocándose en métricas de valor y estrategias de diseño a largo plazo. Es útil para entender cómo justificar y gestionar la inversión en IA.",
+      "recommendedAction": "Evalúa las métricas que utilizas para medir el éxito de las iniciativas de IA en tus proyectos. Piensa en cómo diseñar sistemas teniendo en cuenta su eventual reemplazo o actualización."
+    },
+    {
+      "title": "Dispatches from O'Reilly: The interfaces are arriving",
+      "url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
+      "source": "Stack Overflow Blog",
+      "category": "General Development",
+      "priority": "low",
+      "score": 2,
+      "summary": "Artículo que discute los cambios que aportan los estándares de interoperabilidad de agentes.",
+      "whyItMatters": "Aunque el tema de la interoperabilidad de agentes puede ser relevante a largo plazo, la descripción es muy general y el impacto inmediato en el stack del desarrollador (Java, Spring Boot, Angular, etc.) no está claro.",
+      "recommendedAction": "Mantén un ojo en las tendencias de interoperabilidad de agentes si trabajas en sistemas distribuidos o con múltiples servicios, pero no es una prioridad inmediata."
+    }
+  ]
+}
