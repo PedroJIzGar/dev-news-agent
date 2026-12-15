@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T03:14:49.265Z",
+  "totalArticles": 12,
+  "summary": {
+    "highPriority": 5,
+    "mediumPriority": 3,
+    "lowPriority": 4,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 12
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 11
+      },
+      {
+        "name": "Stack Overflow Blog",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Actores maliciosos están explotando una vulnerabilidad crítica en Vite (CVE-2026-140097) para instalar un backdoor que roba credenciales y tokens de herramientas de IA como Claude Code y OpenAI Codex.",
+      "whyItMatters": "Esta noticia es crucial ya que afecta directamente a herramientas de desarrollo basadas en IA, un área de creciente interés para los desarrolladores. La explotación de una vulnerabilidad de seguridad en una herramienta tan utilizada puede tener implicaciones significativas para la seguridad de los proyectos que dependen de ellas.",
+      "recommendedAction": "Revisa tus dependencias y asegúrate de que Vite y las herramientas de IA que utilizas estén actualizadas a las últimas versiones parcheadas. Implementa monitoreo para detectar intentos de acceso no autorizado a tus tokens y credenciales."
+    },
+    {
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una falla en Microsoft 365 permitió a atacantes suplantar más de 100 marcas conocidas, incluyendo GitHub, y evadir la autenticación de correo electrónico para llegar a las bandejas de entrada de los usuarios.",
+      "whyItMatters": "Esta vulnerabilidad en una plataforma tan ampliamente utilizada como Microsoft 365, y la mención específica de GitHub, la hacen relevante. Los desarrolladores a menudo dependen de estas plataformas para la comunicación y la colaboración, y ser conscientes de estas amenazas puede ayudar a protegerse contra ataques de phishing y suplantación de identidad.",
+      "recommendedAction": "Revisa las configuraciones de seguridad de tu cuenta de Microsoft 365, especialmente aquellas relacionadas con la autenticación de correo electrónico y el envío de correos. Implementa medidas de protección contra phishing y educa a tu equipo sobre cómo identificar correos electrónicos sospechosos."
+    },
+    {
+      "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+      "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Etherscan sufrió una brecha de seguridad debido a la explotación de vulnerabilidades en Microsoft ASP.NET e IIS (NemesIIS y IIS2Bleed).",
+      "whyItMatters": "Dado que ASP.NET es una tecnología común en el desarrollo backend y IIS es un servidor web popular, esta noticia es importante para los desarrolladores que trabajan en estos entornos. La explotación de estas fallas subraya la necesidad de mantener los servidores y las aplicaciones actualizadas y seguras.",
+      "recommendedAction": "Asegúrate de que tus aplicaciones ASP.NET y tus servidores IIS estén actualizados con los últimos parches de seguridad. Monitorea tus sistemas en busca de actividades sospechosas y revisa los registros de acceso para detectar posibles intrusiones."
+    },
+    {
+      "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+      "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "La seguridad de las pipelines CI/CD es fundamental, ya que a menudo tienen acceso a sistemas de producción. Es crucial controlar quién puede modificar los flujos de trabajo y cómo se gestionan las credenciales de despliegue.",
+      "whyItMatters": "Esta noticia aborda un aspecto crítico de la infraestructura de desarrollo moderno: la seguridad de las pipelines CI/CD. Para los desarrolladores que trabajan con Docker y despliegues continuos, comprender quién tiene acceso a producción a través de estas pipelines y cómo asegurar ese acceso es vital para prevenir brechas de seguridad.",
+      "recommendedAction": "Implementa controles de acceso estrictos para tu pipeline CI/CD. Revisa y audita regularmente los permisos y las credenciales utilizadas en tus flujos de trabajo de despliegue. Considera el uso de herramientas de gestión de secretos para proteger las credenciales de producción."
+    },
+    {
+      "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Un paquete de Python llamado \"zotero-mcp-server\", utilizado para conectar asistentes de IA con Zotero, fue comprometido para distribuir malware en sistemas Windows y macOS.",
+      "whyItMatters": "Esta noticia es relevante por la combinación de seguridad y IA. Indica que incluso las bibliotecas que integran IA pueden ser un vector de ataque. Para los desarrolladores que utilizan o desarrollan integraciones con IA, es un recordatorio de la importancia de verificar la seguridad de las dependencias, incluso aquellas relacionadas con IA.",
+      "recommendedAction": "Verifica la seguridad y la procedencia de todas las bibliotecas de Python que utilices, especialmente aquellas que interactúan con IA o que provienen de fuentes menos conocidas. Mantén actualizados tus entornos de desarrollo y de producción para mitigar riesgos."
+    },
+    {
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Una operación internacional desmanteló la infraestructura del grupo de ransomware Akira, incautando más de 300 servidores y dominios y €3 millones.",
+      "whyItMatters": "Aunque no está directamente relacionado con el stack tecnológico específico del usuario, las noticias sobre desmantelamientos de grupos de ransomware son importantes para la comunidad de desarrollo en general, ya que refuerzan la importancia de la seguridad y las buenas prácticas para prevenir ataques.",
+      "recommendedAction": "Mantente informado sobre las tácticas de los grupos de ransomware y asegúrate de que tus sistemas y datos estén protegidos contra este tipo de amenazas, implementando copias de seguridad robustas y políticas de seguridad adecuadas."
+    },
+    {
+      "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+      "url": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 5,
+      "summary": "Mitel ha lanzado un script de endurecimiento actualizado para sus productos MiCollab y MiVB SVI, que están siendo explotados activamente, como medida preventiva antes de la publicación de parches.",
+      "whyItMatters": "Aunque se centra en productos específicos de Mitel, la noticia subraya la importancia de aplicar rápidamente los parches y las medidas de seguridad recomendadas por los proveedores, especialmente cuando las vulnerabilidades están siendo explotadas activamente.",
+      "recommendedAction": "Si utilizas productos Mitel, aplica el script de endurecimiento actualizado y mantente atento a los parches de seguridad oficiales. En general, prioriza la aplicación de actualizaciones de seguridad en todos tus sistemas."
+    },
+    {
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Un resumen de noticias de seguridad que incluye vulnerabilidades 0-day en IIS, spyware para iPhone, implantes en billeteras de criptomonedas y herramientas de IA falsas.",
+      "whyItMatters": "Este es un resumen general de noticias de seguridad que, aunque no profundiza en un tema específico, ofrece una visión rápida de las amenazas actuales, incluyendo aquellas relacionadas con IA y herramientas que los desarrolladores podrían encontrar o utilizar.",
+      "recommendedAction": "Revisa las noticias individuales mencionadas en el resumen que sean de tu interés o que afecten a tecnologías que utilizas. Mantente alerta ante la aparición de herramientas de IA falsas o sospechosas."
+    },
+    {
+      "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 4,
+      "summary": "Se encontró malware en instaladores y actualizaciones dentro de la aplicación del cliente de correo electrónico oficial Mailbird para Windows.",
+      "whyItMatters": "Esta noticia resalta la importancia de verificar la integridad de los instaladores y las actualizaciones de software, incluso cuando provienen de fuentes oficiales. Para los desarrolladores, esto se extiende a las bibliotecas y herramientas que descargan.",
+      "recommendedAction": "Verifica siempre la fuente y la integridad de los instaladores y las actualizaciones de software. Considera el uso de firmas digitales o sumas de verificación cuando estén disponibles. Ten precaución con las actualizaciones automáticas de software de fuentes no completamente confiables."
+    },
+    {
+      "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+      "url": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
+      "source": "Stack Overflow Blog",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Una sesión de preguntas y respuestas sobre vulnerabilidades de seguridad, destacando la creciente necesidad de defensa ante el avance de la IA.",
+      "whyItMatters": "La conversación sobre seguridad y el impacto de la IA es directamente relevante para los desarrolladores. Aborda la necesidad de fortalecer las defensas en un panorama tecnológico en constante evolución, donde la IA juega un papel cada vez más importante tanto en ataque como en defensa.",
+      "recommendedAction": "Mantente al día sobre las últimas tendencias en seguridad informática, especialmente aquellas influenciadas por la IA. Considera cómo las capacidades de IA pueden ser utilizadas tanto para mejorar tus defensas como para aumentar las amenazas."
+    },
+    {
+      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 5,
+      "summary": "Investigadores identifican a Kryptos Logic como el proveedor de exploits 'zero-day' utilizados en ataques de spyware Predator.",
+      "whyItMatters": "Aunque se trata de un tema de ciberseguridad avanzado y específico, informa sobre cómo funcionan las cadenas de suministro de exploits y la complejidad del panorama de amenazas de spyware.",
+      "recommendedAction": "Mantente informado sobre las nuevas técnicas y herramientas utilizadas en ciberataques. Esto puede ayudar a anticipar posibles amenazas, aunque este artículo específico sea de bajo impacto directo en el desarrollo diario."
+    },
+    {
+      "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 3,
+      "summary": "El gobierno de la India ha ordenado a aplicaciones de mensajería como WhatsApp, Telegram y Signal que vinculen las nuevas cuentas a números de SIM a partir de enero de 2027.",
+      "whyItMatters": "Esta noticia se relaciona con la privacidad y la seguridad de las comunicaciones, pero su impacto directo en el stack tecnológico de un desarrollador (Java, Spring Boot, Angular, PostgreSQL, Docker) es limitado.",
+      "recommendedAction": "Estar al tanto de las regulaciones gubernamentales sobre comunicación y privacidad puede ser útil para entender el contexto global, pero no requiere una acción inmediata relacionada con tu pila tecnológica."
+    }
+  ]
+}

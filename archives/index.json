@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-13T22:38:28.978Z",
+  "generatedAt": "2026-12-15T03:14:49.279Z",
   "availableDates": [
+    "2026-12-15",
     "2026-12-13",
     "2026-12-12",
     "2026-12-10",
@@ -170,13 +171,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 167,
-    "totalArticles": 1971,
-    "highPriority": 1032,
-    "mediumPriority": 722,
-    "lowPriority": 217,
+    "totalReports": 168,
+    "totalArticles": 1983,
+    "highPriority": 1037,
+    "mediumPriority": 725,
+    "lowPriority": 221,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-13",
+    "latestReportDate": "2026-12-15",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -187,7 +188,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 460
+        "count": 472
       },
       {
         "name": "AI for Developers",
@@ -205,11 +206,11 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1483
+        "count": 1494
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 164
+        "count": 165
       },
       {
         "name": "Spring Blog",
@@ -226,12 +227,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-06",
-      "high": 10,
-      "medium": 4,
-      "low": 1
-    },
     {
       "date": "2026-12-07",
       "high": 8,
@@ -267,9 +262,76 @@
       "high": 2,
       "medium": 2,
       "low": 1
+    },
+    {
+      "date": "2026-12-15",
+      "high": 5,
+      "medium": 3,
+      "low": 4
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-15",
+      "generatedAt": "2026-12-15T03:14:49.265Z",
+      "totalArticles": 12,
+      "highPriority": 5,
+      "mediumPriority": 3,
+      "lowPriority": 4,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 12
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 11
+        },
+        {
+          "name": "Stack Overflow Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "Actores maliciosos están explotando una vulnerabilidad crítica en Vite (CVE-2026-140097) para instalar un backdoor que roba credenciales y tokens de herramientas de IA como Claude Code y OpenAI Codex.",
+          "whyItMatters": "Esta noticia es crucial ya que afecta directamente a herramientas de desarrollo basadas en IA, un área de creciente interés para los desarrolladores. La explotación de una vulnerabilidad de seguridad en una herramienta tan utilizada puede tener implicaciones significativas para la seguridad de los proyectos que dependen de ellas.",
+          "recommendedAction": "Revisa tus dependencias y asegúrate de que Vite y las herramientas de IA que utilizas estén actualizadas a las últimas versiones parcheadas. Implementa monitoreo para detectar intentos de acceso no autorizado a tus tokens y credenciales."
+        },
+        {
+          "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+          "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 8,
+          "summary": "Una falla en Microsoft 365 permitió a atacantes suplantar más de 100 marcas conocidas, incluyendo GitHub, y evadir la autenticación de correo electrónico para llegar a las bandejas de entrada de los usuarios.",
+          "whyItMatters": "Esta vulnerabilidad en una plataforma tan ampliamente utilizada como Microsoft 365, y la mención específica de GitHub, la hacen relevante. Los desarrolladores a menudo dependen de estas plataformas para la comunicación y la colaboración, y ser conscientes de estas amenazas puede ayudar a protegerse contra ataques de phishing y suplantación de identidad.",
+          "recommendedAction": "Revisa las configuraciones de seguridad de tu cuenta de Microsoft 365, especialmente aquellas relacionadas con la autenticación de correo electrónico y el envío de correos. Implementa medidas de protección contra phishing y educa a tu equipo sobre cómo identificar correos electrónicos sospechosos."
+        },
+        {
+          "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
+          "url": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 8,
+          "summary": "Etherscan sufrió una brecha de seguridad debido a la explotación de vulnerabilidades en Microsoft ASP.NET e IIS (NemesIIS y IIS2Bleed).",
+          "whyItMatters": "Dado que ASP.NET es una tecnología común en el desarrollo backend y IIS es un servidor web popular, esta noticia es importante para los desarrolladores que trabajan en estos entornos. La explotación de estas fallas subraya la necesidad de mantener los servidores y las aplicaciones actualizadas y seguras.",
+          "recommendedAction": "Asegúrate de que tus aplicaciones ASP.NET y tus servidores IIS estén actualizados con los últimos parches de seguridad. Monitorea tus sistemas en busca de actividades sospechosas y revisa los registros de acceso para detectar posibles intrusiones."
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "generatedAt": "2026-12-13T22:38:28.968Z",
