@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:49:43.638Z",
+  "generatedAt": "2026-12-16T17:48:15.474Z",
   "availableDates": [
     "2026-12-16",
     "2026-12-15",
@@ -174,8 +174,8 @@
   "summary": {
     "totalReports": 169,
     "totalArticles": 1995,
-    "highPriority": 1043,
-    "mediumPriority": 729,
+    "highPriority": 1044,
+    "mediumPriority": 728,
     "lowPriority": 223,
     "averageArticlesPerReport": 12,
     "latestReportDate": "2026-12-16",
@@ -185,45 +185,45 @@
     "topCategories": [
       {
         "name": "Security",
-        "count": 886
+        "count": 878
       },
       {
         "name": "Seguridad",
-        "count": 472
+        "count": 482
       },
       {
         "name": "AI for Developers",
-        "count": 152
-      },
-      {
-        "name": "Spring Boot",
-        "count": 40
+        "count": 151
       },
       {
         "name": "IA para Desarrolladores",
         "count": 39
+      },
+      {
+        "name": "Spring Boot",
+        "count": 38
       }
     ],
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1502
+        "count": 1504
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 166
-      },
-      {
-        "name": "Spring Blog",
-        "count": 137
+        "count": 165
       },
       {
         "name": "GitHub Blog",
         "count": 135
       },
       {
+        "name": "Spring Blog",
+        "count": 135
+      },
+      {
         "name": "Krebs on Security",
-        "count": 35
+        "count": 36
       }
     ]
   },
@@ -266,90 +266,78 @@
     },
     {
       "date": "2026-12-16",
-      "high": 6,
-      "medium": 4,
+      "high": 7,
+      "medium": 3,
       "low": 2
     }
   ],
   "reports": [
     {
       "date": "2026-12-16",
-      "generatedAt": "2026-12-16T02:49:43.628Z",
+      "generatedAt": "2026-12-16T17:48:15.464Z",
       "totalArticles": 12,
-      "highPriority": 6,
-      "mediumPriority": 4,
+      "highPriority": 7,
+      "mediumPriority": 3,
       "lowPriority": 2,
-      "topCategory": "Security",
+      "topCategory": "Seguridad",
       "topSource": "The Hacker News",
       "topCategories": [
         {
-          "name": "Security",
-          "count": 8
+          "name": "Seguridad",
+          "count": 10
         },
         {
-          "name": "Spring Boot",
+          "name": "Desarrollo",
           "count": 2
-        },
-        {
-          "name": "AI for Developers",
-          "count": 1
-        },
-        {
-          "name": "Developer Culture",
-          "count": 1
         }
       ],
       "topSources": [
         {
           "name": "The Hacker News",
-          "count": 8
+          "count": 10
         },
         {
-          "name": "Spring Blog",
-          "count": 2
-        },
-        {
-          "name": "GitHub Blog",
+          "name": "Krebs on Security",
           "count": 1
         },
         {
-          "name": "Stack Overflow Blog",
+          "name": "GitHub Blog",
           "count": 1
         }
       ],
       "topArticles": [
         {
-          "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-          "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+          "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+          "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
           "source": "The Hacker News",
-          "category": "Security",
-          "priority": "high",
-          "score": 10,
-          "summary": "Un agente de amenaza impulsado por IA ha explotado una vulnerabilidad crítica recién parcheada en Citrix NetScaler SVM (CVE-2026-141110, CVSS 9.4). El atacante pudo eludir la autenticación y acceder a recursos restringidos, robando configuraciones en un ataque de seis horas.",
-          "whyItMatters": "Esta noticia es crucial porque demuestra cómo los agentes de IA se están utilizando activamente en ciberataques sofisticados contra infraestructuras críticas. La explotación de vulnerabilidades como esta puede tener graves consecuencias para la seguridad y la continuidad del negocio. La mención de IA resalta la creciente amenaza que representa esta tecnología en manos malintencionadas.",
-          "recommendedAction": "Mantenerse actualizado sobre las últimas vulnerabilidades de seguridad, especialmente aquellas que afectan a dispositivos de red como Citrix NetScaler. Asegurarse de que todos los sistemas estén parcheados de inmediato. Estar al tanto de cómo la IA está siendo utilizada por los atacantes para adaptar las estrategias de defensa."
-        },
-        {
-          "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-          "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-          "source": "The Hacker News",
-          "category": "Security",
+          "category": "Seguridad",
           "priority": "high",
           "score": 9,
-          "summary": "Se ha descubierto un ataque a la cadena de suministro (supply chain attack) dirigido al repositorio \"bex-co/bex\" que exfiltra secretos a través de los logs de GitHub Actions. Los atacantes comprometieron scripts de CI y el propio redactor de logs del repositorio para exponer credenciales.",
-          "whyItMatters": "Este incidente pone de relieve un vector de ataque muy peligroso que afecta directamente a las prácticas de desarrollo modernas y a herramientas como GitHub Actions. La exposición de secretos de producción en logs públicos es un riesgo de seguridad grave que puede llevar a accesos no autorizados a sistemas y datos sensibles. Es un recordatorio de la importancia de asegurar la cadena de suministro de software.",
-          "recommendedAction": "Revisar y auditar exhaustivamente los scripts de GitHub Actions y otros sistemas de CI/CD en busca de configuraciones o secretos expuestos. Implementar políticas estrictas de gestión de secretos y utilizar herramientas de escaneo de seguridad en la cadena de suministro de software. Educar a los equipos sobre los riesgos de la exposición de secretos."
+          "summary": "Los repositorios de código de Redis en GitHub fueron comprometidos a través de las cuentas secuestradas de dos ingenieros. El ataque intentó acceder a la clave utilizada para firmar sus paquetes de software para Linux.",
+          "whyItMatters": "Este incidente destaca la importancia crítica de la seguridad de las cuentas de desarrolladores, especialmente aquellas con acceso a claves de firma de software. Un compromiso exitoso podría haber llevado a la distribución de software malicioso bajo el paraguas de Redis.",
+          "recommendedAction": "Fortalecer la seguridad de las cuentas de GitHub con autenticación multifactor, revisar los permisos de acceso y monitorizar las actividades sospechosas en los repositorios."
         },
         {
-          "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-          "url": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-          "source": "The Hacker News",
-          "category": "Security",
+          "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "source": "Krebs on Security",
+          "category": "Seguridad",
           "priority": "high",
-          "score": 9,
-          "summary": "Un gusano autorreplicante está explotando una vulnerabilidad crítica recién parcheada en Microsoft ASP.NET (CVE-2026-142748, CVSS 9.8) para infectar servidores Microsoft IIS. La vulnerabilidad permite la ejecución remota de código sin autenticación.",
-          "whyItMatters": "Esta noticia es de alta prioridad ya que afecta a una tecnología muy extendida como ASP.NET y a servidores IIS. La explotación de RCE (Remote Code Execution) sin autenticación es extremadamente peligrosa, y el hecho de que sea un gusano autorreplicante acelera la propagación del malware. Los desarrolladores que trabajan con .NET deben ser conscientes de este riesgo.",
-          "recommendedAction": "Aplicar los parches de seguridad más recientes para Microsoft ASP.NET y asegurarse de que los servidores IIS estén actualizados. Implementar medidas de seguridad en el perímetro de la red y monitorear la actividad inusual en los servidores. Considerar auditorías de seguridad para identificar posibles infecciones."
+          "score": 8,
+          "summary": "La proliferación de plataformas de ciberataque basadas en IA está acelerando las brechas de datos y las interrupciones tecnológicas. Los atacantes no explotan tanto vulnerabilidades de día cero, sino que encuentran rápidamente la deuda técnica y las debilidades de seguridad.",
+          "whyItMatters": "Esto subraya cómo la IA está democratizando las capacidades de ataque, haciendo que las organizaciones con deuda técnica significativa sean objetivos más fáciles y atractivos. La deuda técnica se convierte en un vector de ataque más explotable.",
+          "recommendedAction": "Realizar una auditoría exhaustiva de la deuda técnica y las vulnerabilidades de seguridad, priorizando la remediación para reducir la superficie de ataque explotable por herramientas de IA."
+        },
+        {
+          "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+          "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 8,
+          "summary": "Los sistemas de Integración Continua (CI) del lenguaje de programación Julia fueron comprometidos, resultando en el robo de claves de acceso de AWS y tokens de publicación de PyPI.",
+          "whyItMatters": "Este incidente resalta las vulnerabilidades en las cadenas de suministro de software, incluso en proyectos de código abierto. El robo de credenciales de servicios en la nube y repositorios de paquetes puede tener graves consecuencias.",
+          "recommendedAction": "Implementar medidas de seguridad robustas en los sistemas de CI/CD, incluyendo la rotación regular de credenciales y el uso de secretos gestionados de forma segura. Revisar las integraciones con servicios en la nube."
         }
       ]
     },
