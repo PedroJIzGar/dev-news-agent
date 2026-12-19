@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-16T17:48:15.474Z",
+  "generatedAt": "2026-12-19T12:58:08.810Z",
   "availableDates": [
+    "2026-12-19",
     "2026-12-16",
     "2026-12-15",
     "2026-12-13",
@@ -172,20 +173,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 169,
-    "totalArticles": 1995,
-    "highPriority": 1044,
-    "mediumPriority": 728,
-    "lowPriority": 223,
+    "totalReports": 170,
+    "totalArticles": 2009,
+    "highPriority": 1052,
+    "mediumPriority": 733,
+    "lowPriority": 224,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-16",
+    "latestReportDate": "2026-12-19",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 878
+        "count": 887
       },
       {
         "name": "Seguridad",
@@ -193,7 +194,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 151
+        "count": 152
       },
       {
         "name": "IA para Desarrolladores",
@@ -207,19 +208,19 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1504
+        "count": 1513
       },
       {
         "name": "Stack Overflow Blog",
         "count": 165
       },
       {
-        "name": "GitHub Blog",
-        "count": 135
+        "name": "Spring Blog",
+        "count": 139
       },
       {
-        "name": "Spring Blog",
-        "count": 135
+        "name": "GitHub Blog",
+        "count": 136
       },
       {
         "name": "Krebs on Security",
@@ -228,12 +229,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-08",
-      "high": 7,
-      "medium": 8,
-      "low": 0
-    },
     {
       "date": "2026-12-09",
       "high": 7,
@@ -269,9 +264,88 @@
       "high": 7,
       "medium": 3,
       "low": 2
+    },
+    {
+      "date": "2026-12-19",
+      "high": 8,
+      "medium": 5,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-19",
+      "generatedAt": "2026-12-19T12:58:08.790Z",
+      "totalArticles": 14,
+      "highPriority": 8,
+      "mediumPriority": 5,
+      "lowPriority": 1,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 9
+        },
+        {
+          "name": "Java/Spring Boot",
+          "count": 4
+        },
+        {
+          "name": "AI for Developers",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 9
+        },
+        {
+          "name": "Spring Blog",
+          "count": 4
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se ha descubierto una vulnerabilidad crítica en la plataforma de IA de ServiceNow que permite la ejecución de código arbitrario por parte de atacantes no autenticados. Un fallo de escape de sandbox (CVE-2026-138442) permite eludir las restricciones y ejecutar código malicioso.",
+          "whyItMatters": "Esta vulnerabilidad es crítica porque afecta a una plataforma de IA, un área de creciente interés y adopción. La capacidad de ejecutar código no autenticado representa un riesgo de seguridad severo, potencialmente permitiendo el compromiso total de los sistemas afectados.",
+          "recommendedAction": "Los desarrolladores deben revisar si sus aplicaciones interactúan con la plataforma de IA de ServiceNow y aplicar las actualizaciones de seguridad proporcionadas por ServiceNow de inmediato. Es crucial monitorear las instancias afectadas para detectar cualquier actividad sospechosa."
+        },
+        {
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+          "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se ha descubierto una vulnerabilidad crítica en la función JSON.parse() de Node.js 26 que permite a un atacante remoto no autenticado bloquear la aplicación o, en algunos casos, ejecutar código de forma remota.",
+          "whyItMatters": "Node.js es un entorno de ejecución ampliamente utilizado. Una vulnerabilidad crítica en una función tan fundamental como JSON.parse() que permite ejecución remota de código sin autenticación es una amenaza de alta gravedad. Afecta directamente a muchos desarrolladores backend.",
+          "recommendedAction": "Los desarrolladores que utilizan Node.js 26 deben actualizar inmediatamente a la versión 26.15.1 o superior y reiniciar sus aplicaciones. Se debe validar la entrada JSON cuidadosamente, aunque la actualización es la solución principal."
+        },
+        {
+          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se han descubierto vulnerabilidades críticas en el proxy LiteLLM que permiten a un atacante tomar control administrativo completo del gateway y robar claves de API de proveedores de IA, incluyendo la clave maestra.",
+          "whyItMatters": "LiteLLM es un proxy de IA crucial que maneja claves sensibles de proveedores de IA. Las vulnerabilidades que permiten el control administrativo y el robo de claves de API son de alta criticidad, ya que pueden llevar al abuso de servicios de IA, robo de datos y acceso no autorizado a recursos.",
+          "recommendedAction": "Los usuarios de LiteLLM deben actualizar el proxy a la versión más reciente inmediatamente y revisar los permisos de acceso. Es vital rotar las claves de API de los proveedores de IA si se sospecha que han sido comprometidas."
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "generatedAt": "2026-12-16T17:48:15.464Z",

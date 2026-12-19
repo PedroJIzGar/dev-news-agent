@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T12:58:08.790Z",
+  "totalArticles": 14,
+  "summary": {
+    "highPriority": 8,
+    "mediumPriority": 5,
+    "lowPriority": 1,
+    "topCategories": [
+      {
+        "name": "Security",
+        "count": 9
+      },
+      {
+        "name": "Java/Spring Boot",
+        "count": 4
+      },
+      {
+        "name": "AI for Developers",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 9
+      },
+      {
+        "name": "Spring Blog",
+        "count": 4
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se ha descubierto una vulnerabilidad crítica en la plataforma de IA de ServiceNow que permite la ejecución de código arbitrario por parte de atacantes no autenticados. Un fallo de escape de sandbox (CVE-2026-138442) permite eludir las restricciones y ejecutar código malicioso.",
+      "whyItMatters": "Esta vulnerabilidad es crítica porque afecta a una plataforma de IA, un área de creciente interés y adopción. La capacidad de ejecutar código no autenticado representa un riesgo de seguridad severo, potencialmente permitiendo el compromiso total de los sistemas afectados.",
+      "recommendedAction": "Los desarrolladores deben revisar si sus aplicaciones interactúan con la plataforma de IA de ServiceNow y aplicar las actualizaciones de seguridad proporcionadas por ServiceNow de inmediato. Es crucial monitorear las instancias afectadas para detectar cualquier actividad sospechosa."
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "SonicWall ha emitido una advertencia sobre una vulnerabilidad crítica (CVE-2026-152654) en sus dispositivos SMA 1000 Series, que parece estar siendo explotada activamente. La falla permite la elusión de autenticación en la API de gestión.",
+      "whyItMatters": "Las vulnerabilidades que permiten la elusión de autenticación son particularmente peligrosas ya que otorgan acceso no autorizado a sistemas, que en este caso es una API de gestión. Dado que se sospecha de explotación activa, la mitigación rápida es esencial.",
+      "recommendedAction": "Se recomienda encarecidamente a los usuarios de SonicWall SMA 1000 Series que apliquen los parches de seguridad liberados por SonicWall y restrinjan el acceso a las interfaces de gestión solo a través de canales seguros y autorizados."
+    },
+    {
+      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Existe una vulnerabilidad crítica y activamente explotada en el módulo JSON:API de Drupal que puede exponer datos restringidos del sitio. Se han lanzado versiones corregidas.",
+      "whyItMatters": "El hecho de que una vulnerabilidad en un módulo de API (JSON:API) esté siendo explotada activamente y pueda exponer datos restringidos es una preocupación importante para cualquier sitio Drupal. La rápida explotación subraya la necesidad de una acción inmediata.",
+      "recommendedAction": "Los administradores de sitios Drupal que utilizan el módulo JSON:API deben actualizar sus sistemas a las versiones corregidas lo antes posible y monitorear los registros en busca de accesos no autorizados o inusuales."
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "La CISA ha añadido 21 vulnerabilidades a su catálogo de Vulnerabilidades Explotadas Conocidas (KEV), incluyendo fallos en Ping Identity PingAM, Barracuda ESG y Drupal Core, debido a evidencia de explotación activa.",
+      "whyItMatters": "Cuando la CISA destaca vulnerabilidades bajo ataque activo, indica un riesgo inmediato para una amplia gama de organizaciones. La lista incluye sistemas críticos para la seguridad y la infraestructura, lo que hace que la aplicación de parches sea una prioridad máxima.",
+      "recommendedAction": "Las organizaciones deben revisar la lista completa de vulnerabilidades publicadas por la CISA y priorizar la aplicación de parches y mitigaciones para los sistemas afectados en sus entornos, especialmente aquellos que figuran en el catálogo KEV."
+    },
+    {
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se ha descubierto una vulnerabilidad crítica en la función JSON.parse() de Node.js 26 que permite a un atacante remoto no autenticado bloquear la aplicación o, en algunos casos, ejecutar código de forma remota.",
+      "whyItMatters": "Node.js es un entorno de ejecución ampliamente utilizado. Una vulnerabilidad crítica en una función tan fundamental como JSON.parse() que permite ejecución remota de código sin autenticación es una amenaza de alta gravedad. Afecta directamente a muchos desarrolladores backend.",
+      "recommendedAction": "Los desarrolladores que utilizan Node.js 26 deben actualizar inmediatamente a la versión 26.15.1 o superior y reiniciar sus aplicaciones. Se debe validar la entrada JSON cuidadosamente, aunque la actualización es la solución principal."
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una nueva vulnerabilidad en el kernel de Linux, denominada 'Dirty Wrap' (CVE-2026-145930), permite a usuarios locales sin privilegios obtener acceso root en sistemas afectados. También puede usarse para escapar de contenedores Docker.",
+      "whyItMatters": "Las vulnerabilidades del kernel de Linux que otorgan privilegios de root son extremadamente graves. La capacidad de un usuario local sin privilegios para escalar a root puede comprometer toda la máquina. El hecho de que pueda escapar de contenedores Docker añade una capa adicional de riesgo.",
+      "recommendedAction": "Los administradores de sistemas Linux deben aplicar los parches del kernel lo antes posible. Los usuarios de Docker deben revisar la configuración de sus contenedores y asegurarse de que las capas de seguridad del host estén actualizadas y configuradas correctamente."
+    },
+    {
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se han descubierto vulnerabilidades críticas en el proxy LiteLLM que permiten a un atacante tomar control administrativo completo del gateway y robar claves de API de proveedores de IA, incluyendo la clave maestra.",
+      "whyItMatters": "LiteLLM es un proxy de IA crucial que maneja claves sensibles de proveedores de IA. Las vulnerabilidades que permiten el control administrativo y el robo de claves de API son de alta criticidad, ya que pueden llevar al abuso de servicios de IA, robo de datos y acceso no autorizado a recursos.",
+      "recommendedAction": "Los usuarios de LiteLLM deben actualizar el proxy a la versión más reciente inmediatamente y revisar los permisos de acceso. Es vital rotar las claves de API de los proveedores de IA si se sospecha que han sido comprometidas."
+    },
+    {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Este artículo responde preguntas clave planteadas durante el 'GitHub Copilot Day', incluyendo cómo Copilot Fusion selecciona modelos, la personalización de revisiones de código, la automatización y la gestión de costos de IA.",
+      "whyItMatters": "Entender el funcionamiento interno y las capacidades de herramientas como GitHub Copilot es esencial para los desarrolladores que las utilizan. Las preguntas cubiertas abordan aspectos prácticos del uso de IA en el desarrollo, como la selección de modelos y la gestión de costos.",
+      "recommendedAction": "Los desarrolladores que usan o planean usar GitHub Copilot deben leer este artículo para comprender mejor sus capacidades y cómo optimizar su uso. Prestar atención a las estrategias de gestión de costos y personalización."
+    },
+    {
+      "title": "Spring AI 2.1.1 and 2.0.4 Available Now",
+      "url": "https://spring.io/blog/2026/12/18/spring-ai-2-1-1-and-2-0-4-available-now",
+      "source": "Spring Blog",
+      "category": "Java/Spring Boot",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se han lanzado las versiones 2.1.1 y 2.0.4 de Spring AI. Estas actualizaciones proporcionan nuevas funcionalidades y correcciones para la integración de IA en aplicaciones Spring.",
+      "whyItMatters": "Spring AI es una integración clave para desarrolladores de Java/Spring Boot que desean incorporar capacidades de IA en sus aplicaciones. Las nuevas versiones suelen traer mejoras de rendimiento, seguridad y nuevas características, lo cual es directamente relevante para el stack del usuario.",
+      "recommendedAction": "Los desarrolladores que utilizan Spring AI deben actualizar a las últimas versiones (2.1.1 o 2.0.4) para beneficiarse de las mejoras y correcciones. Revisar las notas de la versión para entender los cambios específicos."
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Los atacantes están utilizando redes de entrega de contenido (CDN) como jsDelivr para distribuir malware 'skimmer' de tarjetas de pago, disfrazándolo como archivos JavaScript legítimos.",
+      "whyItMatters": "Este ataque demuestra cómo incluso las infraestructuras de entrega de contenido de confianza pueden ser abusadas. La técnica de usar WebRTC para exfiltrar datos es sofisticada y resalta la necesidad de vigilancia constante contra el malware distribuido a través de canales aparentemente seguros.",
+      "recommendedAction": "Los desarrolladores deben ser cautelosos al incluir scripts de fuentes externas y verificar la integridad de las bibliotecas JavaScript. Implementar medidas de seguridad en el frontend para detectar y prevenir la inyección de scripts maliciosos."
+    },
+    {
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "low",
+      "score": 4,
+      "summary": "Se han descubierto cinco aplicaciones falsas en la App Store de Apple que se hacen pasar por 'Meta Muse' y logran secuestrar cuentas de Facebook incluso cuando la autenticación de dos factores (2FA) está activada.",
+      "whyItMatters": "Aunque se centra en aplicaciones móviles y cuentas de Facebook, este incidente subraya una táctica de ingeniería social y phishing cada vez más común: el uso de aplicaciones falsas para obtener credenciales. También resalta las limitaciones potenciales de 2FA frente a ataques sofisticados.",
+      "recommendedAction": "Ser extremadamente escéptico con las aplicaciones de terceros que solicitan acceso a cuentas de redes sociales. Verificar siempre la autenticidad del desarrollador y leer reseñas. Para los desarrolladores, considerar cómo las aplicaciones de terceros interactúan con las credenciales de los usuarios."
+    },
+    {
+      "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
+      "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
+      "source": "Spring Blog",
+      "category": "Java/Spring Boot",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Han sido liberadas nuevas versiones de Spring AMQP: 4.2.1, 4.1.4 y 4.0.8. Estas actualizaciones probablemente incluyen correcciones de errores y mejoras de estabilidad.",
+      "whyItMatters": "Spring AMQP es un componente importante para las aplicaciones Java/Spring Boot que utilizan mensajería asíncrona con AMQP. Mantener estos componentes actualizados es bueno para la estabilidad y la seguridad general de la aplicación.",
+      "recommendedAction": "Los desarrolladores que usan Spring AMQP en sus proyectos deben considerar la actualización a estas nuevas versiones para beneficiarse de las correcciones y mejoras, revisando las notas de la versión para compatibilidad."
+    },
+    {
+      "title": "Spring Cloud 2025.1.6 (aka Oakwood) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2025-1-6-has-been-released",
+      "source": "Spring Blog",
+      "category": "Java/Spring Boot",
+      "priority": "medium",
+      "score": 7,
+      "summary": "La versión 2025.1.6 de Spring Cloud, conocida como 'Oakwood', ha sido publicada. Esta es probablemente una versión de mantenimiento con correcciones de errores y mejoras.",
+      "whyItMatters": "Spring Cloud es fundamental para construir microservicios y aplicaciones distribuidas con Spring Boot. Mantenerse al día con las versiones de mantenimiento asegura que la base de la arquitectura de la nube distribuida sea estable y robusta.",
+      "recommendedAction": "Se recomienda a los desarrolladores que utilizan Spring Cloud que actualicen a la versión 2025.1.6 para incorporar las últimas correcciones y mejoras de estabilidad. Consultar las notas de la versión para detalles específicos."
+    },
+    {
+      "title": "Spring Cloud 2026.0.1 (aka Paddington) Has Been Released",
+      "url": "https://spring.io/blog/2026/12/18/spring-cloud-2026-0-1-has-been-released",
+      "source": "Spring Blog",
+      "category": "Java/Spring Boot",
+      "priority": "medium",
+      "score": 7,
+      "summary": "La versión 2026.0.1 de Spring Cloud, denominada 'Paddington', ha sido lanzada. Esta actualización probablemente incluye correcciones de errores y mejoras de estabilidad.",
+      "whyItMatters": "Al igual que con la versión Oakwood, la actualización de Spring Cloud a la serie Paddington es importante para mantener la robustez y estabilidad de las arquitecturas basadas en microservicios desarrolladas con Spring Boot.",
+      "recommendedAction": "Los equipos que usan Spring Cloud deben considerar actualizar a la versión 2026.0.1 para asegurar que sus sistemas distribuidos se beneficien de las últimas correcciones y mejoras de estabilidad. Revisar las notas de la versión para compatibilidad."
+    }
+  ]
+}
