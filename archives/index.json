@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-19T12:58:08.810Z",
+  "generatedAt": "2026-12-20T13:03:58.369Z",
   "availableDates": [
+    "2026-12-20",
     "2026-12-19",
     "2026-12-16",
     "2026-12-15",
@@ -173,13 +174,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 170,
-    "totalArticles": 2009,
-    "highPriority": 1052,
-    "mediumPriority": 733,
+    "totalReports": 171,
+    "totalArticles": 2024,
+    "highPriority": 1064,
+    "mediumPriority": 736,
     "lowPriority": 224,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-19",
+    "latestReportDate": "2026-12-20",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -190,7 +191,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 482
+        "count": 496
       },
       {
         "name": "AI for Developers",
@@ -208,7 +209,7 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1513
+        "count": 1527
       },
       {
         "name": "Stack Overflow Blog",
@@ -220,7 +221,7 @@
       },
       {
         "name": "GitHub Blog",
-        "count": 136
+        "count": 137
       },
       {
         "name": "Krebs on Security",
@@ -229,12 +230,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-09",
-      "high": 7,
-      "medium": 6,
-      "low": 2
-    },
     {
       "date": "2026-12-10",
       "high": 8,
@@ -270,9 +265,80 @@
       "high": 8,
       "medium": 5,
       "low": 1
+    },
+    {
+      "date": "2026-12-20",
+      "high": 12,
+      "medium": 3,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-20",
+      "generatedAt": "2026-12-20T13:03:58.359Z",
+      "totalArticles": 15,
+      "highPriority": 12,
+      "mediumPriority": 3,
+      "lowPriority": 0,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 14
+        },
+        {
+          "name": "GitHub",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 14
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+          "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 10,
+          "summary": "Investigadores de ciberseguridad demostraron un nuevo vector de ataque a la cadena de suministro que permite a agentes de IA en empresas Fortune 500 descargar paquetes maliciosos sin interacción humana ni compromiso de repositorios.",
+          "whyItMatters": "Demuestra un peligro significativo en la seguridad de la cadena de suministro de software, especialmente con el uso creciente de agentes de IA, que pueden ser manipulados para introducir código malicioso en grandes corporaciones.",
+          "recommendedAction": "Revisa y fortalece los mecanismos de seguridad para la gestión de dependencias y la validación de paquetes en tus proyectos, especialmente aquellos que utilizan IA."
+        },
+        {
+          "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+          "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "Resumen de las últimas amenazas de seguridad, incluyendo secuestro de cuentas en 18 segundos, ataques bancarios potenciados por IA y más de 100 vulnerabilidades críticas.",
+          "whyItMatters": "Proporciona una visión general rápida de las amenazas de seguridad más relevantes y recientes, destacando cómo la IA y las vulnerabilidades antiguas siguen siendo explotadas.",
+          "recommendedAction": "Mantente informado sobre estas amenazas y revisa las medidas de seguridad aplicadas en tus sistemas y aplicaciones."
+        },
+        {
+          "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "Los atacantes están explotando activamente una vulnerabilidad crítica en FortiWeb (CVE-2026-142383) que permite el acceso de administrador y la persistencia de puertas traseras incluso después de aplicar parches.",
+          "whyItMatters": "Demuestra la urgencia de parchear vulnerabilidades críticas y la sofisticación de los ataques que buscan persistencia, afectando a dispositivos de seguridad perimetral.",
+          "recommendedAction": "Prioriza la aplicación inmediata de parches para FortiWeb y otros dispositivos de seguridad. Verifica la presencia de accesos no autorizados o actividades anómalas."
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "generatedAt": "2026-12-19T12:58:08.790Z",
