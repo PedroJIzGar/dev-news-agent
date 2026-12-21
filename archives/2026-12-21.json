@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T16:40:29.080Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 9,
+    "mediumPriority": 6,
+    "lowPriority": 0,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 13
+      },
+      {
+        "name": "Herramientas de Desarrollo",
+        "count": 1
+      },
+      {
+        "name": "IA para Desarrolladores",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 13
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 1
+      },
+      {
+        "name": "Stack Overflow Blog",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se descubrió que un ataque comprometió compilaciones de varios proyectos de código abierto, incluyendo Gemini CLI, al ejecutar código malicioso a través de pull requests que no fueron fusionados. El ataque expuso claves API utilizadas en las pruebas de Gemini CLI.",
+      "whyItMatters": "Este incidente resalta una vulnerabilidad crítica en la cadena de suministro de software, donde los atacantes pueden inyectar código malicioso en proyectos de código abierto. La exposición de claves API es una amenaza directa para la seguridad.",
+      "recommendedAction": "Revisa las prácticas de seguridad en tus flujos de trabajo de desarrollo, especialmente en la integración de código de fuentes externas y en la protección de credenciales sensibles."
+    },
+    {
+      "title": "Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Un resumen de noticias de seguridad que incluye una vulnerabilidad de 24 años, ataques de ingeniería social a través de entrevistas de trabajo y descargas de software, y vulnerabilidades en WeChat y Microsoft 365.",
+      "whyItMatters": "Mantenerse al día con las últimas amenazas de seguridad, incluyendo aquellas relacionadas con IA y vulnerabilidades heredadas, es crucial para proteger tus aplicaciones y datos.",
+      "recommendedAction": "Considera la posibilidad de revisar las últimas tendencias en ciberseguridad y las vulnerabilidades mencionadas para asegurar que tus sistemas estén protegidos contra amenazas emergentes y conocidas."
+    },
+    {
+      "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 7,
+      "summary": "El FBI alerta sobre una campaña de ingeniería social orquestada por actores norcoreanos que se hacen pasar por una empresa de blockchain falsa para robar activos virtuales, afectando a empleados de DevOps.",
+      "whyItMatters": "Este informe destaca cómo los actores maliciosos utilizan tácticas de ingeniería social avanzadas, dirigidas específicamente a equipos de DevOps, para comprometer activos valiosos.",
+      "recommendedAction": "Asegura la capacitación continua de tu equipo en ciberseguridad, especialmente en la detección de intentos de phishing y estafas, y refuerza los controles de acceso y autenticación."
+    },
+    {
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "category": "Herramientas de Desarrollo",
+      "priority": "high",
+      "score": 9,
+      "summary": "Cinco empleados de GitHub comparten cómo utilizan GitHub Copilot en su trabajo diario, qué automatizan y cómo otros pueden desarrollar habilidades similares con la herramienta.",
+      "whyItMatters": "Entender cómo los desarrolladores experimentados utilizan herramientas de IA como GitHub Copilot puede mejorar significativamente la productividad y la eficiencia en el desarrollo de software.",
+      "recommendedAction": "Explora las habilidades y casos de uso compartidos para integrar GitHub Copilot de manera más efectiva en tu flujo de trabajo y mejorar tu productividad."
+    },
+    {
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Miles de \"skills\" falsas para agentes de IA han inundado el directorio skills.sh, con el objetivo de instalar un ladrón de información en máquinas Windows.",
+      "whyItMatters": "Este ataque demuestra cómo los actores maliciosos abusan de la creciente popularidad de los agentes de IA y sus ecosistemas para distribuir malware, comprometiendo la seguridad de la cadena de suministro.",
+      "recommendedAction": "Sé extremadamente cauteloso al instalar o utilizar \"skills\" o extensiones de fuentes no verificadas para agentes de IA. Valida siempre la fuente y la reputación antes de la implementación."
+    },
+    {
+      "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Dos familias de malware móvil, GhostBroker para Android y DarkSwordBroker para iOS, se distribuyen a través de una plataforma de inversión fraudulenta, atacando más de 150 aplicaciones de billeteras de criptomonedas.",
+      "whyItMatters": "Las estafas de inversión siguen siendo un vector común para la distribución de malware móvil, con un impacto significativo en el ecosistema de criptomonedas.",
+      "recommendedAction": "Educa a los usuarios sobre los riesgos de las plataformas de inversión no verificadas y la importancia de usar billeteras de criptomonedas legítimas y seguras, además de mantener el software actualizado."
+    },
+    {
+      "title": "Your Post-Quantum Migration Needs Five Deadlines",
+      "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se establecen cinco plazos clave para la migración a la criptografía post-cuántica, anticipando que NIST fijará una fecha anterior a 2030 y Chrome ya ha establecido el 15 de marzo de 2027.",
+      "whyItMatters": "La computación cuántica representa una amenaza existencial para la criptografía actual. Comprender y prepararse para la migración post-cuántica es esencial para la seguridad a largo plazo de los datos y las comunicaciones.",
+      "recommendedAction": "Comienza a investigar e planificar la transición a algoritmos criptográficos resistentes a la cuántica en tus sistemas y aplicaciones."
+    },
+    {
+      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Los atacantes están explotando dos nuevas vulnerabilidades de escalada de privilegios en el plugin Acronis Backup para cPanel y WHM en ataques dirigidos.",
+      "whyItMatters": "Las vulnerabilidades de escalada de privilegios pueden permitir a los atacantes obtener control total sobre servidores comprometidos, lo que representa un riesgo significativo para la infraestructura.",
+      "recommendedAction": "Asegúrate de que tu sistema cPanel y el plugin Acronis Backup estén actualizados a las últimas versiones para mitigar estas vulnerabilidades."
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Se publica un nuevo algoritmo, en gran parte generado por IA, para romper la criptografía de curva elíptica utilizada por Bitcoin y Ethereum. Sin embargo, actualmente no es práctico para ataques reales.",
+      "whyItMatters": "Aunque el ataque no es práctico hoy en día, demuestra el potencial de la IA para generar métodos de ataque criptográfico y subraya la importancia de la investigación continua en criptografía resistente a la cuántica.",
+      "recommendedAction": "Mantente informado sobre los avances en criptografía y las amenazas emergentes impulsadas por IA, y considera cómo estos desarrollos podrían afectar la seguridad a largo plazo."
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se presentan 7 predicciones para la ciberseguridad en 2027, destacando cómo la IA está acelerando los ataques y creando nuevas oportunidades en el campo.",
+      "whyItMatters": "La IA está transformando el panorama de la ciberseguridad, tanto para los atacantes como para los defensores. Comprender estas tendencias es vital para preparar estrategias de defensa efectivas.",
+      "recommendedAction": "Adapta tus estrategias de ciberseguridad para contrarrestar ataques cada vez más rápidos y sofisticados, aprovechando la IA para la defensa."
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Un grupo sospechoso de operar como hack-for-hire, conocido como TA393, está dirigiendo ataques de phishing de credenciales a sectores estratégicos en los países del Golfo.",
+      "whyItMatters": "Los ataques de phishing dirigidos continúan siendo una amenaza significativa, especialmente cuando se enfocan en organizaciones de alto valor en sectores críticos.",
+      "recommendedAction": "Refuerza las defensas contra el phishing y la ingeniería social, y educa a los empleados sobre cómo identificar y reportar correos electrónicos sospechosos."
+    },
+    {
+      "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+      "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+      "source": "Stack Overflow Blog",
+      "category": "IA para Desarrolladores",
+      "priority": "high",
+      "score": 9,
+      "summary": "Este artículo discute la importancia de asegurar los agentes de IA a nivel de API, argumentando que los prompts por sí solos no son suficientes como medida de seguridad.",
+      "whyItMatters": "A medida que los desarrolladores integran más agentes de IA en sus aplicaciones, la seguridad a nivel de API se vuelve fundamental para prevenir accesos no autorizados y uso indebido.",
+      "recommendedAction": "Implementa controles de seguridad robustos en las capas de API que interactúan con agentes de IA, y considera estrategias de autenticación y autorización adecuadas."
+    },
+    {
+      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Apache Software Foundation ha corregido 39 vulnerabilidades en Apache Traffic Server, incluyendo dos fallos críticos de CVSS 10.0 que permiten a los atacantes eludir las reglas de acceso.",
+      "whyItMatters": "Las vulnerabilidades críticas en componentes de infraestructura como Apache Traffic Server pueden tener un impacto de gran alcance en la disponibilidad y seguridad de los servicios web.",
+      "recommendedAction": "Asegúrate de actualizar Apache Traffic Server a las versiones parcheadas (9.2.17 y 10.2.2) para proteger tus sistemas de proxy y CDN."
+    },
+    {
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Se ha descubierto una nueva backdoor escrita en Rust, llamada SUOMIRAT, que se propaga mediante ataques de ingeniería social 'ClickFix' a través de sitios WordPress comprometidos.",
+      "whyItMatters": "El uso de lenguajes modernos como Rust para malware avanzado, combinado con técnicas de ingeniería social, representa una amenaza creciente.",
+      "recommendedAction": "Mantén tus plataformas web, como WordPress, actualizadas y seguras, y educa a los usuarios sobre los peligros de hacer clic en enlaces o descargar archivos de fuentes no confiables."
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "El equipo de desarrollo de PHP ha corregido 15 vulnerabilidades, 5 de ellas críticas, incluyendo fallos de ejecución de comandos de décadas de antigüedad en su módulo Apache.",
+      "whyItMatters": "Los errores de ejecución de comandos en lenguajes tan extendidos como PHP son críticos y pueden permitir a los atacantes comprometer servidores web.",
+      "recommendedAction": "Asegúrate de que tu entorno PHP esté actualizado a las últimas versiones parcheadas para mitigar estas vulnerabilidades críticas."
+    }
+  ]
+}

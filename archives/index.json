@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-20T13:03:58.369Z",
+  "generatedAt": "2026-12-21T16:40:29.088Z",
   "availableDates": [
+    "2026-12-21",
     "2026-12-20",
     "2026-12-19",
     "2026-12-16",
@@ -174,13 +175,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 171,
-    "totalArticles": 2024,
-    "highPriority": 1064,
-    "mediumPriority": 736,
+    "totalReports": 172,
+    "totalArticles": 2039,
+    "highPriority": 1073,
+    "mediumPriority": 742,
     "lowPriority": 224,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-20",
+    "latestReportDate": "2026-12-21",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -191,7 +192,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 496
+        "count": 509
       },
       {
         "name": "AI for Developers",
@@ -199,7 +200,7 @@
       },
       {
         "name": "IA para Desarrolladores",
-        "count": 39
+        "count": 40
       },
       {
         "name": "Spring Boot",
@@ -209,11 +210,11 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1527
+        "count": 1540
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 165
+        "count": 166
       },
       {
         "name": "Spring Blog",
@@ -221,7 +222,7 @@
       },
       {
         "name": "GitHub Blog",
-        "count": 137
+        "count": 138
       },
       {
         "name": "Krebs on Security",
@@ -230,12 +231,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-10",
-      "high": 8,
-      "medium": 5,
-      "low": 2
-    },
     {
       "date": "2026-12-12",
       "high": 9,
@@ -271,9 +266,88 @@
       "high": 12,
       "medium": 3,
       "low": 0
+    },
+    {
+      "date": "2026-12-21",
+      "high": 9,
+      "medium": 6,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-21",
+      "generatedAt": "2026-12-21T16:40:29.080Z",
+      "totalArticles": 15,
+      "highPriority": 9,
+      "mediumPriority": 6,
+      "lowPriority": 0,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 13
+        },
+        {
+          "name": "Herramientas de Desarrollo",
+          "count": 1
+        },
+        {
+          "name": "IA para Desarrolladores",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 13
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        },
+        {
+          "name": "Stack Overflow Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+          "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se descubrió que un ataque comprometió compilaciones de varios proyectos de código abierto, incluyendo Gemini CLI, al ejecutar código malicioso a través de pull requests que no fueron fusionados. El ataque expuso claves API utilizadas en las pruebas de Gemini CLI.",
+          "whyItMatters": "Este incidente resalta una vulnerabilidad crítica en la cadena de suministro de software, donde los atacantes pueden inyectar código malicioso en proyectos de código abierto. La exposición de claves API es una amenaza directa para la seguridad.",
+          "recommendedAction": "Revisa las prácticas de seguridad en tus flujos de trabajo de desarrollo, especialmente en la integración de código de fuentes externas y en la protección de credenciales sensibles."
+        },
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "source": "GitHub Blog",
+          "category": "Herramientas de Desarrollo",
+          "priority": "high",
+          "score": 9,
+          "summary": "Cinco empleados de GitHub comparten cómo utilizan GitHub Copilot en su trabajo diario, qué automatizan y cómo otros pueden desarrollar habilidades similares con la herramienta.",
+          "whyItMatters": "Entender cómo los desarrolladores experimentados utilizan herramientas de IA como GitHub Copilot puede mejorar significativamente la productividad y la eficiencia en el desarrollo de software.",
+          "recommendedAction": "Explora las habilidades y casos de uso compartidos para integrar GitHub Copilot de manera más efectiva en tu flujo de trabajo y mejorar tu productividad."
+        },
+        {
+          "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+          "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "Miles de \"skills\" falsas para agentes de IA han inundado el directorio skills.sh, con el objetivo de instalar un ladrón de información en máquinas Windows.",
+          "whyItMatters": "Este ataque demuestra cómo los actores maliciosos abusan de la creciente popularidad de los agentes de IA y sus ecosistemas para distribuir malware, comprometiendo la seguridad de la cadena de suministro.",
+          "recommendedAction": "Sé extremadamente cauteloso al instalar o utilizar \"skills\" o extensiones de fuentes no verificadas para agentes de IA. Valida siempre la fuente y la reputación antes de la implementación."
+        }
+      ]
+    },
     {
       "date": "2026-12-20",
       "generatedAt": "2026-12-20T13:03:58.359Z",
