@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-21T16:40:29.088Z",
+  "generatedAt": "2026-12-23T14:40:17.332Z",
   "availableDates": [
+    "2026-12-23",
     "2026-12-21",
     "2026-12-20",
     "2026-12-19",
@@ -175,20 +176,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 172,
-    "totalArticles": 2039,
-    "highPriority": 1073,
-    "mediumPriority": 742,
-    "lowPriority": 224,
+    "totalReports": 173,
+    "totalArticles": 2054,
+    "highPriority": 1081,
+    "mediumPriority": 748,
+    "lowPriority": 225,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-21",
+    "latestReportDate": "2026-12-23",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 887
+        "count": 897
       },
       {
         "name": "Seguridad",
@@ -196,7 +197,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 152
+        "count": 155
       },
       {
         "name": "IA para Desarrolladores",
@@ -204,25 +205,25 @@
       },
       {
         "name": "Spring Boot",
-        "count": 38
+        "count": 39
       }
     ],
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1540
+        "count": 1552
       },
       {
         "name": "Stack Overflow Blog",
         "count": 166
       },
       {
-        "name": "Spring Blog",
-        "count": 139
+        "name": "GitHub Blog",
+        "count": 140
       },
       {
-        "name": "GitHub Blog",
-        "count": 138
+        "name": "Spring Blog",
+        "count": 140
       },
       {
         "name": "Krebs on Security",
@@ -231,12 +232,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-12",
-      "high": 9,
-      "medium": 6,
-      "low": 0
-    },
     {
       "date": "2026-12-13",
       "high": 2,
@@ -272,9 +267,92 @@
       "high": 9,
       "medium": 6,
       "low": 0
+    },
+    {
+      "date": "2026-12-23",
+      "high": 8,
+      "medium": 6,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-23",
+      "generatedAt": "2026-12-23T14:40:17.319Z",
+      "totalArticles": 15,
+      "highPriority": 8,
+      "mediumPriority": 6,
+      "lowPriority": 1,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 10
+        },
+        {
+          "name": "AI for Developers",
+          "count": 3
+        },
+        {
+          "name": "Dev Tools",
+          "count": 1
+        },
+        {
+          "name": "Spring Boot",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 12
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 2
+        },
+        {
+          "name": "Spring Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+          "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se ha descubierto un ataque a la cadena de suministro de software que compromete la pipeline de lanzamiento de PyMilvus, el SDK de Python para la base de datos vectorial Milvus. La versión 3.0.6 del paquete distribuido a través de PyPI contenía un ladrón de credenciales.",
+          "whyItMatters": "Este incidente destaca el riesgo de los ataques a la cadena de suministro, donde los atacantes comprometen los procesos de desarrollo o distribución de software para distribuir código malicioso. Afecta directamente a desarrolladores de Cloud y IA que utilizan estas bibliotecas.",
+          "recommendedAction": "Sé extremadamente cauteloso con las dependencias de terceros, especialmente aquellas distribuidas a través de repositorios públicos. Implementa verificaciones de seguridad en tus procesos de CI/CD y considera herramientas de análisis de la cadena de suministro."
+        },
+        {
+          "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+          "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Microsoft ha detallado una campaña (Storm-3429) que utiliza IA para abusar de credenciales de Ivanti y acceder a entornos Microsoft Entra ID. Los atacantes obtienen acceso no autorizado explotando las integraciones de aplicaciones y los service principals.",
+          "whyItMatters": "La combinación de credenciales robadas con asistencia de IA para realizar ataques dirigidos es una amenaza creciente. Este incidente destaca cómo los atacantes están utilizando IA para escalar y refinar sus operaciones, apuntando a infraestructuras críticas en la nube.",
+          "recommendedAction": "Revisa y audita tus integraciones de aplicaciones y service principals en Microsoft Entra ID. Implementa monitorización de seguridad avanzada para detectar patrones de acceso anómalos y considera la implementación de defensas basadas en IA."
+        },
+        {
+          "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+          "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+          "source": "The Hacker News",
+          "category": "AI for Developers",
+          "priority": "medium",
+          "score": 8,
+          "summary": "La empresa de ciberseguridad Tophant ha detallado MopMonk-DS-1.0-Preview, un modelo de lenguaje grande (LLM) especializado en seguridad ofensiva diseñado para pruebas de penetración, red teaming y validación de vulnerabilidades automatizada. Este LLM ha demostrado mejoras significativas en benchmarks de seguridad.",
+          "whyItMatters": "La IA está jugando un papel cada vez más importante en la ciberseguridad. Este artículo muestra cómo los LLMs especializados se están utilizando para mejorar las capacidades ofensivas de seguridad, lo que podría impactar cómo se desarrollan y prueban las aplicaciones.",
+          "recommendedAction": "Investiga cómo los LLMs especializados en seguridad pueden integrarse en tus flujos de trabajo de desarrollo y pruebas para mejorar la detección y mitigación de vulnerabilidades."
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "generatedAt": "2026-12-21T16:40:29.080Z",
