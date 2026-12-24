@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T14:40:15.662Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 10,
+    "mediumPriority": 5,
+    "lowPriority": 0,
+    "topCategories": [
+      {
+        "name": "Security",
+        "count": 13
+      },
+      {
+        "name": "AI for Developers",
+        "count": 2
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 15
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un atacante utilizó una herramienta de pruebas de penetración impulsada por IA para comprometer cinco sitios de descarga de software y juegos, reemplazando las descargas legítimas con malware que otorga acceso remoto a las computadoras infectadas.",
+      "whyItMatters": "Demuestra cómo la IA puede ser utilizada por actores maliciosos para la propagación de malware, incluso en plataformas de descarga de software legítimas, lo que representa una amenaza directa para los desarrolladores y usuarios.",
+      "recommendedAction": "Mantente alerta ante descargas de fuentes no confiables y asegúrate de que tu software de seguridad esté actualizado."
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Se han explotado activamente tres vulnerabilidades críticas en los electrodomésticos Trellix HX, incluida una con una puntuación CVSS de 10.0 que permite la ejecución de comandos.",
+      "whyItMatters": "Las vulnerabilidades críticas en herramientas de seguridad como Trellix HX pueden tener un impacto significativo en la postura de seguridad de una organización. Es crucial estar al tanto de estas fallas.",
+      "recommendedAction": "Si utilizas Trellix HX, aplica los parches de seguridad inmediatamente y verifica la integridad de tu sistema."
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Anthropic informa que los mantenedores de código abierto han corregido más de 21,000 vulnerabilidades detectadas por su escáner de IA, OSS Scanner.",
+      "whyItMatters": "Destaca el potencial de la IA para mejorar la seguridad del software de código abierto, un área fundamental para muchos desarrolladores. Muestra cómo las herramientas de IA pueden ayudar a identificar y mitigar vulnerabilidades.",
+      "recommendedAction": "Considera utilizar o apoyar herramientas de escaneo de seguridad basadas en IA para tus proyectos de código abierto."
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "category": "AI for Developers",
+      "priority": "high",
+      "score": 9,
+      "summary": "Se han descubierto más de 40 repositorios en Hugging Face que se utilizan para probar ataques contra la infraestructura de IA, empleando cargas útiles maliciosas y archivos de modelo manipulados.",
+      "whyItMatters": "Esto es crucial para cualquiera que trabaje con modelos de IA y plataformas como Hugging Face. Revela un método de ataque emergente que apunta directamente a la cadena de suministro de IA, lo que podría comprometer modelos y datos.",
+      "recommendedAction": "Asegúrate de que tus repositorios y modelos en Hugging Face estén protegidos y revisa las prácticas de seguridad al consumir modelos de terceros."
+    },
+    {
+      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Grafana ha corregido una vulnerabilidad crítica en su software de monitoreo y paneles que permitía la ejecución de código arbitrario por parte de usuarios con rol de visor.",
+      "whyItMatters": "Grafana es una herramienta popular para visualizar datos, incluida la telemetría y las métricas de bases de datos como PostgreSQL. Una falla crítica en ella representa un riesgo de seguridad para las aplicaciones que dependen de sus paneles.",
+      "recommendedAction": "Aplica el parche de seguridad para Grafana si lo utilizas en tu entorno, especialmente si manejas datos sensibles."
+    },
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Un nuevo malware llamado WA Sync está robando sesiones de WhatsApp Web, cookies del navegador y contraseñas guardadas, apuntando a pequeñas y medianas empresas en la región Asia-Pacífico.",
+      "whyItMatters": "Este tipo de malware representa una amenaza directa para la seguridad de las cuentas y la información confidencial de los negocios. El robo de credenciales puede llevar a accesos no autorizados y fraudes.",
+      "recommendedAction": "Ten precaución con los enlaces y archivos adjuntos sospechosos, especialmente si provienen de fuentes inesperadas. Asegura tus sesiones web y utiliza contraseñas fuertes y únicas."
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Los atacantes han comprometido más de 300 páginas de pago, incluyendo portales de impuestos y seguridad social, para robar información de tarjetas de crédito.",
+      "whyItMatters": "La seguridad de los pagos en línea es fundamental. El hecho de que incluso portales gubernamentales estén afectados subraya la necesidad de una vigilancia constante y de prácticas seguras al realizar transacciones.",
+      "recommendedAction": "Utiliza métodos de pago seguros y monitoriza tus extractos bancarios y de tarjetas de crédito en busca de transacciones sospechosas."
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Un resumen de noticias de seguridad que incluye el secuestro de una línea de información de Signal, un repositorio malicioso de modelos de IA y una botnet que opera en 83 países.",
+      "whyItMatters": "Proporciona una visión general rápida de diversas amenazas de seguridad, incluyendo aquellas relacionadas con la IA, lo que ayuda a mantenerse informado sobre el panorama general de las amenazas.",
+      "recommendedAction": "Mantente informado sobre las últimas amenazas de seguridad, prestando especial atención a aquellas que involucran IA y la infraestructura de comunicación."
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Dos vulnerabilidades 'zero-day' en Quantum CatDV Server están siendo explotadas para crear cuentas de administrador y escribir archivos en sistemas afectados.",
+      "whyItMatters": "Las vulnerabilidades 'zero-day' son particularmente peligrosas porque no existen parches inmediatos. El hecho de que se estén explotando activamente las hace de alta prioridad para las organizaciones que utilizan este software.",
+      "recommendedAction": "Si utilizas Quantum CatDV Server, mantente atento a los avisos de seguridad de Quantum y CISA, y considera medidas de mitigación temporales si es posible."
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Una vulnerabilidad crítica en MongoDB Ops Manager permite a atacantes no autenticados restablecer las contraseñas de las cuentas de administrador.",
+      "whyItMatters": "MongoDB es una base de datos muy utilizada en el desarrollo de software. Una falla que permite el restablecimiento de contraseñas de administrador sin autenticación representa un riesgo grave para la seguridad de los datos y las aplicaciones.",
+      "recommendedAction": "Asegúrate de que tu instalación de MongoDB Ops Manager esté actualizada y revisa la configuración de registro de nuevos usuarios."
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Artículo que discute la importancia de la verificación bidireccional en las interacciones del servicio de ayuda (helpdesk) para prevenir ataques de ingeniería social.",
+      "whyItMatters": "La ingeniería social sigue siendo un vector de ataque común. Entender cómo funcionan estos ataques y cómo defenderse, incluso en interacciones aparentemente benignas, es crucial para la seguridad.",
+      "recommendedAction": "Sé escéptico ante solicitudes inusuales del servicio de ayuda y verifica la identidad del solicitante por un canal de comunicación diferente y confiable."
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 7,
+      "summary": "WhatsApp está implementando gradualmente el cifrado híbrido post-cuántico para sus chats uno a uno, combinando la encriptación actual con métodos diseñados para resistir futuras computadoras cuánticas.",
+      "whyItMatters": "Demuestra los avances en criptografía para proteger las comunicaciones contra amenazas futuras. Es relevante para entender la evolución de la seguridad en aplicaciones de mensajería.",
+      "recommendedAction": "Mantente informado sobre la implementación de nuevas tecnologías de cifrado en las aplicaciones que utilizas para comunicaciones seguras."
+    },
+    {
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Un atacante comprometió el validador HTML público del World Wide Web Consortium (W3C) y robó hashes de contraseñas de cuentas de usuario.",
+      "whyItMatters": "Una falla crítica en una herramienta utilizada para validar estándares web, como el validador HTML del W3C, puede tener un impacto de gran alcance. Robar hashes de contraseñas es una amenaza directa a la seguridad de las cuentas.",
+      "recommendedAction": "Si tienes una cuenta en el W3C, cambia tu contraseña inmediatamente. Sé consciente de la seguridad de las herramientas que utilizas para el desarrollo web."
+    },
+    {
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un nuevo kit de phishing 'adversary-in-the-middle' (AitM) llamado Demon Cookies permite el robo de cuentas de Microsoft 365 incluso cuando la autenticación multifactor (MFA) está habilitada.",
+      "whyItMatters": "Esto es extremadamente importante ya que las defensas como MFA, que se considera una salvaguarda fuerte, pueden ser eludidas. Representa un riesgo significativo para los usuarios corporativos y personales de Microsoft 365.",
+      "recommendedAction": "Sé extremadamente cauteloso con las solicitudes de inicio de sesión y las notificaciones de MFA, especialmente si no esperas una. Considera implementar capas adicionales de seguridad si es posible."
+    },
+    {
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Estados Unidos ha revelado la acusación formal contra dos miembros del grupo de hackers ShinyHunters, presuntamente responsables de hackear más de 60 empresas.",
+      "whyItMatters": "El cibercrimen organizado sigue siendo una amenaza importante. Conocer los grupos y las acciones legales contra ellos ayuda a comprender la escala y el impacto de las brechas de seguridad.",
+      "recommendedAction": "Mantente informado sobre las actividades de grupos de hackers conocidos y las consecuencias legales asociadas."
+    }
+  ]
+}

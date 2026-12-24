@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-23T14:40:17.332Z",
+  "generatedAt": "2026-12-24T14:40:15.676Z",
   "availableDates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-21",
     "2026-12-20",
@@ -176,20 +177,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 173,
-    "totalArticles": 2054,
-    "highPriority": 1081,
-    "mediumPriority": 748,
+    "totalReports": 174,
+    "totalArticles": 2069,
+    "highPriority": 1091,
+    "mediumPriority": 753,
     "lowPriority": 225,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-23",
+    "latestReportDate": "2026-12-24",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 897
+        "count": 910
       },
       {
         "name": "Seguridad",
@@ -197,7 +198,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 155
+        "count": 157
       },
       {
         "name": "IA para Desarrolladores",
@@ -211,7 +212,7 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1552
+        "count": 1567
       },
       {
         "name": "Stack Overflow Blog",
@@ -232,12 +233,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-13",
-      "high": 2,
-      "medium": 2,
-      "low": 1
-    },
     {
       "date": "2026-12-15",
       "high": 5,
@@ -273,9 +268,76 @@
       "high": 8,
       "medium": 6,
       "low": 1
+    },
+    {
+      "date": "2026-12-24",
+      "high": 10,
+      "medium": 5,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-24",
+      "generatedAt": "2026-12-24T14:40:15.662Z",
+      "totalArticles": 15,
+      "highPriority": 10,
+      "mediumPriority": 5,
+      "lowPriority": 0,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 13
+        },
+        {
+          "name": "AI for Developers",
+          "count": 2
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 15
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+          "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Un atacante utilizó una herramienta de pruebas de penetración impulsada por IA para comprometer cinco sitios de descarga de software y juegos, reemplazando las descargas legítimas con malware que otorga acceso remoto a las computadoras infectadas.",
+          "whyItMatters": "Demuestra cómo la IA puede ser utilizada por actores maliciosos para la propagación de malware, incluso en plataformas de descarga de software legítimas, lo que representa una amenaza directa para los desarrolladores y usuarios.",
+          "recommendedAction": "Mantente alerta ante descargas de fuentes no confiables y asegúrate de que tu software de seguridad esté actualizado."
+        },
+        {
+          "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+          "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+          "source": "The Hacker News",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 9,
+          "summary": "Se han descubierto más de 40 repositorios en Hugging Face que se utilizan para probar ataques contra la infraestructura de IA, empleando cargas útiles maliciosas y archivos de modelo manipulados.",
+          "whyItMatters": "Esto es crucial para cualquiera que trabaje con modelos de IA y plataformas como Hugging Face. Revela un método de ataque emergente que apunta directamente a la cadena de suministro de IA, lo que podría comprometer modelos y datos.",
+          "recommendedAction": "Asegúrate de que tus repositorios y modelos en Hugging Face estén protegidos y revisa las prácticas de seguridad al consumir modelos de terceros."
+        },
+        {
+          "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+          "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Un nuevo kit de phishing 'adversary-in-the-middle' (AitM) llamado Demon Cookies permite el robo de cuentas de Microsoft 365 incluso cuando la autenticación multifactor (MFA) está habilitada.",
+          "whyItMatters": "Esto es extremadamente importante ya que las defensas como MFA, que se considera una salvaguarda fuerte, pueden ser eludidas. Representa un riesgo significativo para los usuarios corporativos y personales de Microsoft 365.",
+          "recommendedAction": "Sé extremadamente cauteloso con las solicitudes de inicio de sesión y las notificaciones de MFA, especialmente si no esperas una. Considera implementar capas adicionales de seguridad si es posible."
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "generatedAt": "2026-12-23T14:40:17.319Z",
