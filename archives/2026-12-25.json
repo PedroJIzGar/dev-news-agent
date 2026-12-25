@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T14:32:51.191Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 10,
+    "mediumPriority": 2,
+    "lowPriority": 3,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 13
+      },
+      {
+        "name": "Backend",
+        "count": 1
+      },
+      {
+        "name": "Desarrollo y Cultura",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 12
+      },
+      {
+        "name": "Spring Blog",
+        "count": 1
+      },
+      {
+        "name": "Krebs on Security",
+        "count": 1
+      },
+      {
+        "name": "Stack Overflow Blog",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un investigador descubrió tres fallos que permitían eludir la autenticación de certificados de cliente en la biblioteca TLS wolfSSL. Estos fallos ya han sido parcheados por el proveedor, y aunque no se les asignaron CVEs, demuestran vulnerabilidades potenciales en sistemas que dependen de la autenticación por certificado.",
+      "whyItMatters": "Este hallazgo es crucial porque las vulnerabilidades en la autenticación de certificados de cliente pueden ser explotadas para obtener acceso no autorizado a sistemas o datos sensibles. La rápida solución por parte de wolfSSL es positiva, pero resalta la importancia de mantener actualizadas las bibliotecas de seguridad.",
+      "recommendedAction": "Revisar la configuración de autenticación por certificado en sus aplicaciones y asegurarse de que las dependencias de TLS, como wolfSSL, estén actualizadas a las últimas versiones parcheadas. Estar atento a futuras divulgaciones de vulnerabilidades, incluso si no tienen CVEs asignados."
+    },
+    {
+      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
+      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "source": "Spring Blog",
+      "category": "Backend",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Se han lanzado nuevas versiones de Spring for Apache Kafka (4.2.1, 4.1.4 y 4.0.10). Estas actualizaciones probablemente incluyen correcciones de errores y mejoras de rendimiento para la integración con Apache Kafka.",
+      "whyItMatters": "Mantener actualizadas las dependencias de los frameworks es fundamental para asegurar la estabilidad, el rendimiento y la seguridad de las aplicaciones. Las nuevas versiones de Spring Kafka pueden contener correcciones importantes que mejoren la robustez de sus sistemas de mensajería.",
+      "recommendedAction": "Evaluar la actualización de la dependencia de Spring for Apache Kafka en sus proyectos Spring Boot para beneficiarse de las últimas correcciones y mejoras."
+    },
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un fallo en el manejo de certificados en iOS permitía a atacantes cercanos forzar a iPhones a abrir archivos PDF recibidos por AirDrop sin interacción del usuario, incluso si la configuración de recepción estaba restringida. Apple ha parcheado esta vulnerabilidad (CVE-2026-114015) en iOS 27.3.1.",
+      "whyItMatters": "Este tipo de vulnerabilidades, aunque específicas de iOS, demuestran cómo fallos en la validación de certificados pueden tener implicaciones de seguridad graves, permitiendo la ejecución de código o la apertura de contenido no deseado sin consentimiento del usuario. Es un recordatorio de la importancia de la seguridad en las comunicaciones y la validación de identidades.",
+      "recommendedAction": "Asegurarse de que todos los dispositivos iOS y otros sistemas operativos estén actualizados a las últimas versiones de seguridad disponibles. Estar al tanto de cómo las vulnerabilidades en el manejo de certificados pueden afectar la seguridad de las aplicaciones y sistemas."
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 10,
+      "summary": "Una clave de firma filtrada del proyecto Eclipse Adoptium fue utilizada para firmar una entrada en el marketplace de Temurin 17, pero con una URL de descarga maliciosa. Esto ocurrió por un breve periodo, permitiendo que el enlace apuntara a un servidor externo antes de ser corregido.",
+      "whyItMatters": "Este incidente es crítico porque compromete la confianza en la distribución de software. El uso de una clave de firma robada para distribuir una versión modificada de un JDK popular como Temurin podría haber llevado a la instalación de software malicioso. Destaca la importancia de la gestión segura de claves y la verificación de la integridad del software descargado.",
+      "recommendedAction": "Revisar las fuentes de descarga de software crítico, especialmente JDKs y herramientas de desarrollo. Asegurarse de que las claves de firma se manejen de forma segura y considerar la implementación de verificaciones adicionales de integridad del software. Estar atento a las comunicaciones oficiales de Eclipse Adoptium."
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 10,
+      "summary": "PaperCut ha advertido sobre la explotación activa de vulnerabilidades sin parchear en sus servidores NG/MF expuestos a Internet. Los atacantes están utilizando ataques multietapa, descritos como generados por IA, para comprometer estos sistemas.",
+      "whyItMatters": "La explotación activa de vulnerabilidades 'zero-day' o sin parchear es una amenaza inmediata. El uso de técnicas avanzadas, como ataques generados por IA, subraya la creciente sofisticación de los actores maliciosos. Los sistemas de gestión de impresión son a menudo un punto de entrada valioso para las redes corporativas.",
+      "recommendedAction": "Si utiliza PaperCut NG/MF, aplique inmediatamente los parches disponibles o tome medidas de mitigación. Auditar los registros de seguridad para detectar cualquier actividad sospechosa. Estar preparado para defenderse contra ataques que utilizan IA."
+    },
+    {
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 10,
+      "summary": "Investigadores de Google Security han descubierto una puerta trasera (backdoor) oculta en el paquete Anacron distribuido con versiones de Ubuntu y Debian. Esta puerta trasera, presente desde diciembre de 2025, permite ejecutar código malicioso con privilegios de root.",
+      "whyItMatters": "La presencia de puertas traseras en paquetes de distribución populares como Debian y Ubuntu representa un riesgo de seguridad significativo para una gran cantidad de sistemas Linux. La capacidad de ejecutar código con privilegios de root puede llevar a un control total del sistema comprometido.",
+      "recommendedAction": "Verificar si sus sistemas Linux (Ubuntu/Debian) están afectados por las versiones vulnerables de Anacron (2.3-46 a 2.3-53) y actualizar a versiones seguras. Mantener los sistemas actualizados y monitorizar para detectar actividades anómalas."
+    },
+    {
+      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 3,
+      "summary": "Un presunto miembro del grupo de hackers ShinyHunters ha sido acusado en los Países Bajos de planear el asesinato de un investigador de Google que documentó al grupo y de un exmiembro de ShinyHunters.",
+      "whyItMatters": "Aunque este es un evento noticioso de seguridad, se centra más en las actividades criminales de los actores detrás de las brechas de datos que en vulnerabilidades técnicas explotables por desarrolladores. Es de interés general sobre el panorama de amenazas, pero no directamente aplicable al desarrollo de software.",
+      "recommendedAction": "Estar informado sobre las actividades de grupos de ciberdelincuencia conocidos, pero priorizar la información técnica sobre vulnerabilidades y herramientas de desarrollo."
+    },
+    {
+      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un investigador de seguridad ha demostrado cómo una vulnerabilidad en el manejo de adjuntos en Google Messages, combinada con otras debilidades, podría permitir la ejecución de código en un dispositivo Android a través de mensajes RCS sin ninguna interacción del usuario ('zero-click').",
+      "whyItMatters": "Los ataques 'zero-click' son extremadamente peligrosos porque pueden comprometer un dispositivo sin que el usuario se dé cuenta. Las fallas en aplicaciones de mensajería de uso masivo como Google Messages tienen un gran impacto potencial. Subraya la importancia de la seguridad en el desarrollo de aplicaciones de comunicación.",
+      "recommendedAction": "Asegurarse de que la aplicación Google Messages esté actualizada a la última versión. Estar al tanto de las vulnerabilidades en aplicaciones de mensajería y desarrollar aplicaciones propias considerando la seguridad en el manejo de datos entrantes."
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "source": "Krebs on Security",
+      "category": "Seguridad",
+      "priority": "low",
+      "score": 3,
+      "summary": "El Departamento de Justicia de EE. UU. ha presentado cargos contra dos ciudadanos franceses presuntamente vinculados al grupo de robo de datos ShinyHunters. Paralelamente, el presunto líder de la banda enfrentó cargos de asesinato por encargo en un tribunal de los Países Bajos.",
+      "whyItMatters": "Similar a otra noticia sobre ShinyHunters, este artículo informa sobre aspectos criminales y legales relacionados con grupos de hackers, en lugar de detalles técnicos útiles para el desarrollo. Es información de contexto sobre el panorama de amenazas, pero no directamente aplicable a la práctica diaria de un desarrollador.",
+      "recommendedAction": "Mantenerse al día con las noticias sobre ciberdelincuencia para comprender las motivaciones y tácticas de los actores de amenazas, pero priorizar el contenido técnico relevante para el desarrollo de software."
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Un atacante logró reingresar a Scylla Cloud utilizando credenciales robadas que ScyllaDB ya había eliminado de su servidor Jenkins. Esto fue posible porque los servicios que emitieron las credenciales aún las aceptaban.",
+      "whyItMatters": "Este incidente destaca una debilidad crítica en la gestión de identidades y accesos: la revocación de credenciales. Incluso después de ser eliminadas de un sistema (Jenkins), las credenciales aún eran válidas en otros servicios. Esto puede llevar a accesos no autorizados persistentes.",
+      "recommendedAction": "Implementar una gestión robusta de credenciales y secretos, asegurando que la revocación sea efectiva en todos los sistemas y servicios dependientes. Revisar las políticas de ciclo de vida de las credenciales y la integración con proveedores de identidad."
+    },
+    {
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "La plataforma de automatización de marketing Click (anteriormente ClickDimensions) ha sido puesta fuera de línea debido al abuso de 'secretos de aplicación' de clientes por parte de atacantes. Esto afectó a 18 'tenants' diferentes.",
+      "whyItMatters": "El abuso de secretos de aplicación (claves de API, tokens, contraseñas) es una vector de ataque común y peligroso. Permite a los atacantes acceder a recursos y datos de clientes. Que una plataforma deba desconectarse resalta la severidad del impacto y la importancia de proteger estos secretos.",
+      "recommendedAction": "Revisar cómo se gestionan y almacenan los secretos de aplicación en sus propios sistemas y en las plataformas de terceros que utiliza. Implementar rotación regular de secretos y el principio de mínimo privilegio."
+    },
+    {
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "El grupo Lazarus, vinculado a Corea del Norte, ha desplegado una nueva versión de su backdoor BLINDINGCAN, que incluye herramientas para descifrar contraseñas de navegadores como Chrome y Edge. Se detectó un ataque dirigido a una máquina en Japón.",
+      "whyItMatters": "La evolución de malware como BLINDINGCAN, con capacidades mejoradas para robar credenciales, representa una amenaza constante. El hecho de que grupos APT (Amenaza Persistente Avanzada) como Lazarus sigan activos y actualizando sus herramientas subraya la necesidad de defensas robustas y detección proactiva.",
+      "recommendedAction": "Fortalecer las medidas de seguridad para proteger las credenciales de usuario, incluyendo la autenticación multifactor y la monitorización de accesos sospechosos. Mantener el software de seguridad actualizado y educar a los usuarios sobre el phishing y el robo de credenciales."
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Microsoft ha emitido una advertencia sobre una vulnerabilidad sin parchear en la firma SMB (Server Message Block) en Windows 11 y Windows Server. Esta falla permite a un atacante interceptar y modificar el tráfico de intercambio de archivos.",
+      "whyItMatters": "SMB es un protocolo fundamental para el intercambio de archivos en redes Windows. Un fallo que debilita la firma puede permitir a los atacantes realizar ataques 'man-in-the-middle', leyendo, modificando o eliminando archivos sin necesidad de credenciales.",
+      "recommendedAction": "Asegurarse de que los sistemas Windows 11 y Windows Server estén actualizados con los últimos parches de seguridad de Microsoft. Considerar la deshabilitación de la firma SMB si no es estrictamente necesaria o implementar otras medidas de seguridad de red para mitigar el riesgo."
+    },
+    {
+      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+      "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Un grupo de hackers conocido como Silver Fox ha sido observado apuntando a Bielorrusia con su malware ValleyRAT, utilizando ataques de phishing a través de Telegram. Esto sugiere una posible expansión geográfica del grupo.",
+      "whyItMatters": "El uso de plataformas de mensajería como Telegram para ataques de phishing y la distribución de malware RAT (Remote Access Trojan) es una táctica común. La expansión de las operaciones de un grupo de amenazas indica una actividad continua y la necesidad de estar alerta ante nuevas campañas.",
+      "recommendedAction": "Educar a los usuarios sobre los peligros del phishing, especialmente a través de aplicaciones de mensajería populares. Implementar filtros de correo electrónico y de red para detectar y bloquear intentos de phishing y malware."
+    },
+    {
+      "title": "A Markdown file isn’t a guardrail",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "source": "Stack Overflow Blog",
+      "category": "Desarrollo y Cultura",
+      "priority": "low",
+      "score": 3,
+      "summary": "Este artículo discute la diferencia entre la gobernanza de IA estática (como documentos de política en Markdown) y la gobernanza en tiempo de ejecución. El objetivo es mover la gobernanza de ser solo documentos a ser una parte activa y ejecutable.",
+      "whyItMatters": "Con el creciente uso de IA, la gobernanza y la seguridad son temas importantes. Sin embargo, este artículo se centra en un aspecto más conceptual de la gobernanza de IA, menos en herramientas o técnicas prácticas para desarrolladores de software.",
+      "recommendedAction": "Considerar cómo se implementa la gobernanza en proyectos de IA, especialmente en lo que respecta a la seguridad y la ética. Buscar recursos que ofrezcan pautas más prácticas para la implementación de IA segura y gobernable."
+    }
+  ]
+}

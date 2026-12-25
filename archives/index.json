@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-24T14:40:15.676Z",
+  "generatedAt": "2026-12-25T14:32:51.204Z",
   "availableDates": [
+    "2026-12-25",
     "2026-12-24",
     "2026-12-23",
     "2026-12-21",
@@ -177,13 +178,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 174,
-    "totalArticles": 2069,
-    "highPriority": 1091,
-    "mediumPriority": 753,
-    "lowPriority": 225,
+    "totalReports": 175,
+    "totalArticles": 2084,
+    "highPriority": 1101,
+    "mediumPriority": 755,
+    "lowPriority": 228,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-24",
+    "latestReportDate": "2026-12-25",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -194,7 +195,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 509
+        "count": 522
       },
       {
         "name": "AI for Developers",
@@ -212,33 +213,27 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1567
+        "count": 1579
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 166
+        "count": 167
+      },
+      {
+        "name": "Spring Blog",
+        "count": 141
       },
       {
         "name": "GitHub Blog",
         "count": 140
       },
       {
-        "name": "Spring Blog",
-        "count": 140
-      },
-      {
         "name": "Krebs on Security",
-        "count": 36
+        "count": 37
       }
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-15",
-      "high": 5,
-      "medium": 3,
-      "low": 4
-    },
     {
       "date": "2026-12-16",
       "high": 7,
@@ -274,9 +269,92 @@
       "high": 10,
       "medium": 5,
       "low": 0
+    },
+    {
+      "date": "2026-12-25",
+      "high": 10,
+      "medium": 2,
+      "low": 3
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-25",
+      "generatedAt": "2026-12-25T14:32:51.191Z",
+      "totalArticles": 15,
+      "highPriority": 10,
+      "mediumPriority": 2,
+      "lowPriority": 3,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 13
+        },
+        {
+          "name": "Backend",
+          "count": 1
+        },
+        {
+          "name": "Desarrollo y Cultura",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 12
+        },
+        {
+          "name": "Spring Blog",
+          "count": 1
+        },
+        {
+          "name": "Krebs on Security",
+          "count": 1
+        },
+        {
+          "name": "Stack Overflow Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+          "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 10,
+          "summary": "Una clave de firma filtrada del proyecto Eclipse Adoptium fue utilizada para firmar una entrada en el marketplace de Temurin 17, pero con una URL de descarga maliciosa. Esto ocurrió por un breve periodo, permitiendo que el enlace apuntara a un servidor externo antes de ser corregido.",
+          "whyItMatters": "Este incidente es crítico porque compromete la confianza en la distribución de software. El uso de una clave de firma robada para distribuir una versión modificada de un JDK popular como Temurin podría haber llevado a la instalación de software malicioso. Destaca la importancia de la gestión segura de claves y la verificación de la integridad del software descargado.",
+          "recommendedAction": "Revisar las fuentes de descarga de software crítico, especialmente JDKs y herramientas de desarrollo. Asegurarse de que las claves de firma se manejen de forma segura y considerar la implementación de verificaciones adicionales de integridad del software. Estar atento a las comunicaciones oficiales de Eclipse Adoptium."
+        },
+        {
+          "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+          "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 10,
+          "summary": "PaperCut ha advertido sobre la explotación activa de vulnerabilidades sin parchear en sus servidores NG/MF expuestos a Internet. Los atacantes están utilizando ataques multietapa, descritos como generados por IA, para comprometer estos sistemas.",
+          "whyItMatters": "La explotación activa de vulnerabilidades 'zero-day' o sin parchear es una amenaza inmediata. El uso de técnicas avanzadas, como ataques generados por IA, subraya la creciente sofisticación de los actores maliciosos. Los sistemas de gestión de impresión son a menudo un punto de entrada valioso para las redes corporativas.",
+          "recommendedAction": "Si utiliza PaperCut NG/MF, aplique inmediatamente los parches disponibles o tome medidas de mitigación. Auditar los registros de seguridad para detectar cualquier actividad sospechosa. Estar preparado para defenderse contra ataques que utilizan IA."
+        },
+        {
+          "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+          "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 10,
+          "summary": "Investigadores de Google Security han descubierto una puerta trasera (backdoor) oculta en el paquete Anacron distribuido con versiones de Ubuntu y Debian. Esta puerta trasera, presente desde diciembre de 2025, permite ejecutar código malicioso con privilegios de root.",
+          "whyItMatters": "La presencia de puertas traseras en paquetes de distribución populares como Debian y Ubuntu representa un riesgo de seguridad significativo para una gran cantidad de sistemas Linux. La capacidad de ejecutar código con privilegios de root puede llevar a un control total del sistema comprometido.",
+          "recommendedAction": "Verificar si sus sistemas Linux (Ubuntu/Debian) están afectados por las versiones vulnerables de Anacron (2.3-46 a 2.3-53) y actualizar a versiones seguras. Mantener los sistemas actualizados y monitorizar para detectar actividades anómalas."
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "generatedAt": "2026-12-24T14:40:15.662Z",
