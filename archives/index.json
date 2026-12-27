@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-25T14:32:51.204Z",
+  "generatedAt": "2026-12-27T14:15:35.779Z",
   "availableDates": [
+    "2026-12-27",
     "2026-12-25",
     "2026-12-24",
     "2026-12-23",
@@ -178,20 +179,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 175,
-    "totalArticles": 2084,
-    "highPriority": 1101,
-    "mediumPriority": 755,
-    "lowPriority": 228,
+    "totalReports": 176,
+    "totalArticles": 2099,
+    "highPriority": 1106,
+    "mediumPriority": 763,
+    "lowPriority": 230,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-25",
+    "latestReportDate": "2026-12-27",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 910
+        "count": 916
       },
       {
         "name": "Seguridad",
@@ -199,7 +200,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 157
+        "count": 164
       },
       {
         "name": "IA para Desarrolladores",
@@ -213,15 +214,15 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1579
+        "count": 1585
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 167
+        "count": 175
       },
       {
         "name": "Spring Blog",
-        "count": 141
+        "count": 142
       },
       {
         "name": "GitHub Blog",
@@ -234,12 +235,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-16",
-      "high": 7,
-      "medium": 3,
-      "low": 2
-    },
     {
       "date": "2026-12-19",
       "high": 8,
@@ -275,9 +270,92 @@
       "high": 10,
       "medium": 2,
       "low": 3
+    },
+    {
+      "date": "2026-12-27",
+      "high": 5,
+      "medium": 8,
+      "low": 2
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-27",
+      "generatedAt": "2026-12-27T14:15:35.760Z",
+      "totalArticles": 15,
+      "highPriority": 5,
+      "mediumPriority": 8,
+      "lowPriority": 2,
+      "topCategory": "AI for Developers",
+      "topSource": "Stack Overflow Blog",
+      "topCategories": [
+        {
+          "name": "AI for Developers",
+          "count": 7
+        },
+        {
+          "name": "Security",
+          "count": 6
+        },
+        {
+          "name": "Java/Spring Boot",
+          "count": 1
+        },
+        {
+          "name": "Developer Culture",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "Stack Overflow Blog",
+          "count": 8
+        },
+        {
+          "name": "The Hacker News",
+          "count": 6
+        },
+        {
+          "name": "Spring Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+          "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 10,
+          "summary": "Adminer ha lanzado la versión 6.3.4 para corregir una falla crítica que permitía a un atacante sin cuenta ejecutar código en el servidor web a través de la página de inicio de sesión, específicamente en la parte del código de conexión de PostgreSQL. La imagen oficial de Docker también se ve afectada.",
+          "whyItMatters": "Esta es una vulnerabilidad de RCE (Remote Code Execution) crítica y pre-autenticación que afecta directamente a una herramienta popular de gestión de bases de datos y a su imagen Docker. La explotación a través de la conexión de PostgreSQL es relevante para usuarios de bases de datos y Docker.",
+          "recommendedAction": "Actualizar Adminer a la versión 6.3.4 y verificar la imagen de Docker utilizada para asegurarse de que no contenga la versión vulnerable."
+        },
+        {
+          "title": "Mind the gap: Closing the AI trust gap for developers",
+          "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+          "source": "Stack Overflow Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 9,
+          "summary": "La confianza del desarrollador en la IA está ligada a la seguridad de que las herramientas de IA no introducen riesgos inaceptables o deuda técnica al desplegar código generado por IA en producción.",
+          "whyItMatters": "Aborda directamente la preocupación fundamental de los desarrolladores sobre la fiabilidad y el riesgo al integrar IA en el ciclo de vida del desarrollo de software, un factor clave para la adopción.",
+          "recommendedAction": "Evaluar cuidadosamente la confianza y los riesgos asociados con las herramientas de IA antes de integrarlas en flujos de trabajo de producción, buscando garantías contra riesgos inaceptables y deuda técnica."
+        },
+        {
+          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+          "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 8,
+          "summary": "El grupo italiano de pagos Nexi ha sufrido una brecha de seguridad que expuso datos de transacciones de pago sensibles, incluyendo algunas CVVs, de aproximadamente 42,000 clientes.",
+          "whyItMatters": "Este incidente destaca la importancia crítica de la seguridad en el procesamiento de pagos y la protección de datos sensibles. Sirve como recordatorio de los riesgos asociados con la gestión de información financiera.",
+          "recommendedAction": "Estar al tanto de las mejores prácticas de seguridad para el manejo de datos de pago y tarjetas de crédito, especialmente en sistemas que interactúan con información financiera."
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "generatedAt": "2026-12-25T14:32:51.191Z",
