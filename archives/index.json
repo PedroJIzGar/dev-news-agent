@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-27T14:15:35.779Z",
+  "generatedAt": "2026-12-29T15:38:27.227Z",
   "availableDates": [
+    "2026-12-29",
     "2026-12-27",
     "2026-12-25",
     "2026-12-24",
@@ -179,13 +180,13 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 176,
-    "totalArticles": 2099,
-    "highPriority": 1106,
-    "mediumPriority": 763,
+    "totalReports": 177,
+    "totalArticles": 2114,
+    "highPriority": 1114,
+    "mediumPriority": 770,
     "lowPriority": 230,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-27",
+    "latestReportDate": "2026-12-29",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
@@ -196,7 +197,7 @@
       },
       {
         "name": "Seguridad",
-        "count": 522
+        "count": 535
       },
       {
         "name": "AI for Developers",
@@ -214,7 +215,7 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1585
+        "count": 1599
       },
       {
         "name": "Stack Overflow Blog",
@@ -226,7 +227,7 @@
       },
       {
         "name": "GitHub Blog",
-        "count": 140
+        "count": 141
       },
       {
         "name": "Krebs on Security",
@@ -235,12 +236,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-19",
-      "high": 8,
-      "medium": 5,
-      "low": 1
-    },
     {
       "date": "2026-12-20",
       "high": 12,
@@ -276,9 +271,84 @@
       "high": 5,
       "medium": 8,
       "low": 2
+    },
+    {
+      "date": "2026-12-29",
+      "high": 8,
+      "medium": 7,
+      "low": 0
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-29",
+      "generatedAt": "2026-12-29T15:38:27.217Z",
+      "totalArticles": 15,
+      "highPriority": 8,
+      "mediumPriority": 7,
+      "lowPriority": 0,
+      "topCategory": "Seguridad",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Seguridad",
+          "count": 13
+        },
+        {
+          "name": "DevOps",
+          "count": 1
+        },
+        {
+          "name": "IA / Seguridad",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 14
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 9,
+          "summary": "Una vulnerabilidad de severidad máxima (CVSS 10.0) en la herramienta de IA ByteDance UI-TARS está siendo activamente explotada y aún no ha sido parcheada en tres paquetes npm. Permite la ejecución arbitraria de comandos.",
+          "whyItMatters": "Esta noticia es crítica ya que afecta a paquetes npm (comunes en desarrollo frontend y backend) y está relacionada con IA. La explotación activa de una vulnerabilidad con puntuación máxima subraya la urgencia de la seguridad en la cadena de suministro de software, especialmente para herramientas de IA.",
+          "recommendedAction": "Audita tus proyectos que utilizan dependencias de npm. Prioriza la actualización o reemplazo de las librerías afectadas por esta vulnerabilidad y mantente al tanto de las advertencias de seguridad de alta severidad en el ecosistema de npm."
+        },
+        {
+          "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+          "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 8,
+          "summary": "Nueve versiones de la librería Python 'adalflow' en PyPI fueron comprometidas por atacantes que introdujeron un troyano capaz de robar credenciales, incluyendo claves de API de IA, que puede persistir incluso después de la desinstalación.",
+          "whyItMatters": "Este incidente es altamente relevante dado tu interés en IA y desarrollo. Demuestra los riesgos de seguridad en el ecosistema de paquetes de terceros, especialmente aquellos relacionados con IA. La persistencia del malware es una preocupación adicional.",
+          "recommendedAction": "Revisa y valida cuidadosamente las dependencias de terceros en tus proyectos, especialmente aquellas relacionadas con IA. Implementa escaneos de seguridad regulares en tus dependencias y considera el uso de herramientas de análisis de composición de software (SCA)."
+        },
+        {
+          "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+          "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+          "source": "The Hacker News",
+          "category": "Seguridad",
+          "priority": "high",
+          "score": 8,
+          "summary": "El registro público de automatización de Ansible Galaxy fue comprometido, y se insertaron colecciones maliciosas diseñadas para robar tokens OAuth de GitHub de los usuarios.",
+          "whyItMatters": "Esto es muy relevante para tu interés en GitHub y la seguridad. Un ataque a un registro de código de automatización que luego apunta a credenciales de GitHub es una amenaza directa. Implica la confianza en herramientas de desarrollo y la seguridad de las integraciones.",
+          "recommendedAction": "Revisa la configuración de tus tokens de acceso de GitHub y cualquier integración con plataformas de automatización. Implementa autenticación multifactor (MFA) en tu cuenta de GitHub y rota las credenciales si sospechas que han podido ser comprometidas."
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "generatedAt": "2026-12-27T14:15:35.760Z",

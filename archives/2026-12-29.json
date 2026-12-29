@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T15:38:27.217Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 8,
+    "mediumPriority": 7,
+    "lowPriority": 0,
+    "topCategories": [
+      {
+        "name": "Seguridad",
+        "count": 13
+      },
+      {
+        "name": "DevOps",
+        "count": 1
+      },
+      {
+        "name": "IA / Seguridad",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 14
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 7,
+      "summary": "Se ha descubierto y parcheado una vulnerabilidad crítica en Laravel Livewire que podría permitir a atacantes no autenticados ejecutar código PHP de forma remota.",
+      "whyItMatters": "Aunque Livewire no es directamente parte de tu stack principal (Java/Spring Boot, Angular, PostgreSQL), las vulnerabilidades críticas en frameworks populares como Laravel son un recordatorio constante de la importancia de la seguridad en el desarrollo web y la necesidad de aplicar parches rápidamente. La mención de GitHub Security Advisories también es relevante para tu interés en GitHub.",
+      "recommendedAction": "Mantente informado sobre las actualizaciones de seguridad para frameworks web, incluso si no los usas directamente. Considera cómo tus propias aplicaciones manejan la validación de entradas para prevenir vulnerabilidades similares."
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Nueve versiones de la librería Python 'adalflow' en PyPI fueron comprometidas por atacantes que introdujeron un troyano capaz de robar credenciales, incluyendo claves de API de IA, que puede persistir incluso después de la desinstalación.",
+      "whyItMatters": "Este incidente es altamente relevante dado tu interés en IA y desarrollo. Demuestra los riesgos de seguridad en el ecosistema de paquetes de terceros, especialmente aquellos relacionados con IA. La persistencia del malware es una preocupación adicional.",
+      "recommendedAction": "Revisa y valida cuidadosamente las dependencias de terceros en tus proyectos, especialmente aquellas relacionadas con IA. Implementa escaneos de seguridad regulares en tus dependencias y considera el uso de herramientas de análisis de composición de software (SCA)."
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 9,
+      "summary": "Una vulnerabilidad de severidad máxima (CVSS 10.0) en la herramienta de IA ByteDance UI-TARS está siendo activamente explotada y aún no ha sido parcheada en tres paquetes npm. Permite la ejecución arbitraria de comandos.",
+      "whyItMatters": "Esta noticia es crítica ya que afecta a paquetes npm (comunes en desarrollo frontend y backend) y está relacionada con IA. La explotación activa de una vulnerabilidad con puntuación máxima subraya la urgencia de la seguridad en la cadena de suministro de software, especialmente para herramientas de IA.",
+      "recommendedAction": "Audita tus proyectos que utilizan dependencias de npm. Prioriza la actualización o reemplazo de las librerías afectadas por esta vulnerabilidad y mantente al tanto de las advertencias de seguridad de alta severidad en el ecosistema de npm."
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "El registro público de automatización de Ansible Galaxy fue comprometido, y se insertaron colecciones maliciosas diseñadas para robar tokens OAuth de GitHub de los usuarios.",
+      "whyItMatters": "Esto es muy relevante para tu interés en GitHub y la seguridad. Un ataque a un registro de código de automatización que luego apunta a credenciales de GitHub es una amenaza directa. Implica la confianza en herramientas de desarrollo y la seguridad de las integraciones.",
+      "recommendedAction": "Revisa la configuración de tus tokens de acceso de GitHub y cualquier integración con plataformas de automatización. Implementa autenticación multifactor (MFA) en tu cuenta de GitHub y rota las credenciales si sospechas que han podido ser comprometidas."
+    },
+    {
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistrals-vibe.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Un intruso accedió a sandboxes temporales de Mistral AI (Vibe), potencialmente exponiendo código fuente de clientes de repositorios de GitHub y otros secretos.",
+      "whyItMatters": "Dado tu interés en IA y GitHub, este incidente es preocupante. Demuestra los riesgos de seguridad asociados con el uso de herramientas de IA que interactúan con tus repositorios de código y el manejo de secretos en entornos cloud.",
+      "recommendedAction": "Sé extremadamente cauteloso al conceder permisos a herramientas de IA para acceder a tus repositorios de GitHub. Implementa políticas estrictas de acceso y rotación de secretos. Revisa la seguridad de los entornos cloud que utilizas para tareas de desarrollo."
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 5,
+      "summary": "HaloPSA está emitiendo parches urgentes para una vulnerabilidad crítica de día cero que está siendo explotada activamente en instancias autoalojadas y no parcheadas.",
+      "whyItMatters": "Aunque HaloPSA no está directamente en tu stack, las vulnerabilidades críticas y la explotación activa son temas importantes en seguridad. Sirve como recordatorio de la necesidad de mantener el software actualizado.",
+      "recommendedAction": "Prioriza la aplicación de actualizaciones y parches de seguridad para todas las herramientas y servicios que utilizas, especialmente aquellos que están expuestos a Internet."
+    },
+    {
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Dos campañas separadas comprometieron despliegues de LiteLLM, robando claves maestras y credenciales de proveedores de IA almacenadas en las pasarelas.",
+      "whyItMatters": "Directamente relevante para tu interés en IA. El robo de claves maestras y credenciales de acceso a servicios de IA es una amenaza significativa. Resalta la importancia de la seguridad en el manejo de llaves y secretos en aplicaciones de IA.",
+      "recommendedAction": "Implementa prácticas robustas de gestión de secretos para tus claves de API de IA. Considera el uso de soluciones de gestión de secretos dedicadas y limita los permisos de las claves al mínimo necesario."
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "high",
+      "score": 7,
+      "summary": "Una falla crítica en Apache ActiveMQ Classic permite la ejecución remota de código sin autenticación en brokers con conectores WebSocket habilitados.",
+      "whyItMatters": "Apache ActiveMQ es una pieza de middleware de mensajería común en arquitecturas empresariales, que a menudo se integra con aplicaciones Java/Spring Boot. Una vulnerabilidad RCE crítica es de alta prioridad.",
+      "recommendedAction": "Verifica si utilizas Apache ActiveMQ en tus sistemas. Si es así, aplica inmediatamente los parches (5.19.13 y 6.4.1 o posteriores). Asegúrate de que los conectores expuestos sean necesarios y estén debidamente protegidos."
+    },
+    {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Blog",
+      "category": "DevOps",
+      "priority": "medium",
+      "score": 6,
+      "summary": "GitHub detalla el proceso de re-arquitectura de su stack DNS para mejorar la simplicidad y la resiliencia, abordando problemas de diagnóstico y fiabilidad.",
+      "whyItMatters": "Este artículo ofrece una visión sobre la ingeniería de infraestructura a gran escala en una plataforma que utilizas (GitHub). Los principios de diseño de sistemas distribuidos y la gestión de DNS son conocimientos valiosos para cualquier desarrollador senior.",
+      "recommendedAction": "Lee el artículo para comprender los desafíos y soluciones en la gestión de DNS a escala. Reflexiona sobre cómo la infraestructura subyacente puede afectar la fiabilidad de tus aplicaciones y considera las lecciones aplicables a tus propios proyectos."
+    },
+    {
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Una vulnerabilidad crítica en la herramienta de monitoreo de red Cacti permite a atacantes sin credenciales crear cuentas de administrador, especialmente en configuraciones con Nginx y PHP-FPM.",
+      "whyItMatters": "Aunque Cacti no está directamente en tu stack, las vulnerabilidades que permiten la creación de cuentas de administrador sin autenticación son de alta gravedad y un recordatorio de la importancia de la configuración segura del servidor y la validación de archivos.",
+      "recommendedAction": "Si utilizas Cacti o herramientas similares de monitoreo de red, asegúrate de aplicar los parches correspondientes y revisar la configuración de tu servidor web y PHP-FPM. Mantente vigilante ante fallos que permitan escalada de privilegios."
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 5,
+      "summary": "PaperCut ha lanzado parches urgentes para sus softwares de gestión de impresión NG y MF, abordando siete vulnerabilidades, incluyendo dos críticas que permitían ejecución remota de código al ser encadenadas.",
+      "whyItMatters": "Este es un ejemplo de cómo múltiples vulnerabilidades pueden ser combinadas para lograr un impacto mayor. Resalta la importancia de mantener el software actualizado, incluso si no es una tecnología central en tu stack.",
+      "recommendedAction": "Aplica parches de seguridad de manera oportuna para todo el software que utilizas. Considera el riesgo de encadenamiento de vulnerabilidades y la importancia de la gestión de la superficie de ataque."
+    },
+    {
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "source": "The Hacker News",
+      "category": "IA / Seguridad",
+      "priority": "high",
+      "score": 8,
+      "summary": "Google ha implementado salvaguardas en sus modelos Gemini para prevenir su uso en el descifrado de esquemas criptográficos, uniéndose a OpenAI y Anthropic en la prohibición de tales usos.",
+      "whyItMatters": "Directamente relevante para tu interés en IA y seguridad. Muestra la creciente preocupación y las acciones tomadas por los principales proveedores de IA para evitar usos maliciosos de sus tecnologías, específicamente en el ámbito de la criptografía.",
+      "recommendedAction": "Mantente al tanto de las políticas de uso y las restricciones éticas de las herramientas de IA que utilizas. Comprende las limitaciones y los riesgos asociados con el uso de IA para tareas sensibles como la criptografía."
+    },
+    {
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
+      "url": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Se propone un marco defensivo para mitigar ataques 'agentic', donde los agentes de IA son utilizados para realizar intrusiones automatizadas y continuas.",
+      "whyItMatters": "Este artículo aborda la evolución de los ataques de seguridad, incorporando IA. Comprender estos nuevos paradigmas de ataque y defensa es crucial para mantener tus sistemas seguros, especialmente a medida que la IA se integra más en las herramientas ofensivas y defensivas.",
+      "recommendedAction": "Familiarízate con el concepto de ataques 'agentic' y los marcos defensivos propuestos. Considera cómo estos ataques podrían afectar tus sistemas y qué medidas de seguridad proactivas podrías implementar."
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Un atacante accedió a Citrix Endpoint Management (CEM), un servicio en la nube para la gestión de dispositivos, y robó datos de clientes. Se recomienda la rotación de credenciales.",
+      "whyItMatters": "Aunque no es directamente de tu stack, las brechas en servicios cloud que manejan datos de clientes y secretos son importantes para la seguridad general. La recomendación de rotar credenciales es una práctica de seguridad fundamental.",
+      "recommendedAction": "Evalúa los servicios en la nube que utilizas y su impacto potencial en la seguridad de tus datos y credenciales. Asegúrate de tener políticas de rotación de credenciales implementadas y seguidas."
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "category": "Seguridad",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Mailcow advierte sobre ataques que explotan una falla en SOGo, el servicio webmail y de calendario, que podría exponer todas las casillas de correo en un servidor.",
+      "whyItMatters": "Este incidente de seguridad en un servicio de correo autoalojado resalta la importancia de la seguridad en la infraestructura de comunicación. Una falla que expone todos los buzones es de alta gravedad.",
+      "recommendedAction": "Si utilizas Mailcow o SOGo, asegúrate de aplicar las actualizaciones de seguridad más recientes. Revisa la configuración de tu servidor de correo y las medidas de seguridad implementadas para proteger los datos de los usuarios."
+    }
+  ]
+}
