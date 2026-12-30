@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-29T15:38:27.227Z",
+  "generatedAt": "2026-12-30T14:54:17.590Z",
   "availableDates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-27",
     "2026-12-25",
@@ -180,20 +181,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 177,
-    "totalArticles": 2114,
-    "highPriority": 1114,
-    "mediumPriority": 770,
-    "lowPriority": 230,
+    "totalReports": 178,
+    "totalArticles": 2129,
+    "highPriority": 1120,
+    "mediumPriority": 777,
+    "lowPriority": 232,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-29",
+    "latestReportDate": "2026-12-30",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 916
+        "count": 927
       },
       {
         "name": "Seguridad",
@@ -201,7 +202,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 164
+        "count": 167
       },
       {
         "name": "IA para Desarrolladores",
@@ -215,19 +216,19 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1599
+        "count": 1611
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 175
+        "count": 177
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 142
       },
       {
         "name": "Spring Blog",
         "count": 142
-      },
-      {
-        "name": "GitHub Blog",
-        "count": 141
       },
       {
         "name": "Krebs on Security",
@@ -236,12 +237,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-20",
-      "high": 12,
-      "medium": 3,
-      "low": 0
-    },
     {
       "date": "2026-12-21",
       "high": 9,
@@ -277,9 +272,88 @@
       "high": 8,
       "medium": 7,
       "low": 0
+    },
+    {
+      "date": "2026-12-30",
+      "high": 6,
+      "medium": 7,
+      "low": 2
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-30",
+      "generatedAt": "2026-12-30T14:54:17.578Z",
+      "totalArticles": 15,
+      "highPriority": 6,
+      "mediumPriority": 7,
+      "lowPriority": 2,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 11
+        },
+        {
+          "name": "AI for Developers",
+          "count": 3
+        },
+        {
+          "name": "Developer Culture",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 12
+        },
+        {
+          "name": "Stack Overflow Blog",
+          "count": 2
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "source": "GitHub Blog",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 10,
+          "summary": "Niels Provos, co-creador de bcrypt, discute la escritura de código criptográfico, la seguridad de los agentes de IA y la ciberseguridad en general.",
+          "whyItMatters": "Ofrece perspectivas valiosas sobre seguridad, criptografía y la evolución de la IA en el desarrollo, con un enfoque en la seguridad de los agentes de IA.",
+          "recommendedAction": "Leer la entrevista para obtener una comprensión más profunda de las mejores prácticas de seguridad y el futuro de la IA en el desarrollo."
+        },
+        {
+          "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+          "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Google confirmó que hackers robaron el código de los modelos de IA Gemini 4 Hydrogen y Carbon de un entorno de pruebas, explotando una vulnerabilidad de credenciales de empleado.",
+          "whyItMatters": "Una brecha de seguridad significativa en un modelo de IA avanzado de Google, resaltando los riesgos asociados con el desarrollo y la protección de modelos de IA de vanguardia.",
+          "recommendedAction": "Estar atento a las implicaciones de seguridad de los modelos de IA y las prácticas de protección de código fuente."
+        },
+        {
+          "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+          "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Una nueva vulnerabilidad en el kernel de Linux, denominada BunkerBuster (CVE-2026-157642), permite a los atacantes eludir las reglas de firewall IPv6 para acceder a servicios que de otro modo estarían bloqueados.",
+          "whyItMatters": "Esta vulnerabilidad de seguridad afecta directamente al kernel de Linux, un componente fundamental en muchos sistemas de servidores y de desarrollo.",
+          "recommendedAction": "Aplicar el parche para CVE-2026-157642 tan pronto como esté disponible y revisar las configuraciones de firewall IPv6."
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "generatedAt": "2026-12-29T15:38:27.217Z",
