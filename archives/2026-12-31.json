@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T15:05:45.025Z",
+  "totalArticles": 15,
+  "summary": {
+    "highPriority": 9,
+    "mediumPriority": 5,
+    "lowPriority": 1,
+    "topCategories": [
+      {
+        "name": "Security",
+        "count": 11
+      },
+      {
+        "name": "AI for Developers",
+        "count": 3
+      },
+      {
+        "name": "Java",
+        "count": 1
+      }
+    ],
+    "topSources": [
+      {
+        "name": "The Hacker News",
+        "count": 12
+      },
+      {
+        "name": "Spring Blog",
+        "count": 1
+      },
+      {
+        "name": "GitHub Blog",
+        "count": 1
+      },
+      {
+        "name": "Krebs on Security",
+        "count": 1
+      }
+    ]
+  },
+  "articles": [
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 9,
+      "summary": "GitHub ha lanzado un parche para una vulnerabilidad de seguridad que podría haber permitido a actores maliciosos comprometer los flujos de trabajo de Actions, afectando potencialmente los flujos de CI/CD.",
+      "whyItMatters": "Esta vulnerabilidad de seguridad es crítica ya que afecta directamente a GitHub Actions, una herramienta fundamental para la integración continua y la entrega continua (CI/CD). Un ataque exitoso podría haber llevado a la ejecución de código no autorizado en los entornos de CI/CD, comprometiendo la integridad del software.",
+      "recommendedAction": "Los desarrolladores que utilizan GitHub Actions deben actualizar sus flujos de trabajo y revisar la configuración de seguridad de sus repositorios para mitigar cualquier riesgo."
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "source": "The Hacker News",
+      "category": "AI for Developers",
+      "priority": "high",
+      "score": 9,
+      "summary": "Hackers utilizando inteligencia artificial (IA) explotaron la API de tickets de HaloPSA para obtener acceso no autorizado antes de la divulgación de Halo2Shell.",
+      "whyItMatters": "Este incidente demuestra cómo las capacidades de IA están siendo utilizadas por actores maliciosos para realizar ataques más sofisticados y dirigidos. La explotación de APIs, incluso aquellas diseñadas para la gestión de tickets, resalta la importancia de la seguridad en todas las capas de la infraestructura de software.",
+      "recommendedAction": "Revisar y asegurar las APIs expuestas, especialmente aquellas que permiten la creación anónima de tickets o interacciones no autenticadas. Implementar monitoreo y alertas para detectar patrones de abuso."
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Un hacker explotó una vulnerabilidad crítica en Citrix NetScaler (CVE-2026-19490) para obtener 94 sesiones no autorizadas en solo 8 segundos.",
+      "whyItMatters": "Esta vulnerabilidad de bypass de autenticación en un componente de red ampliamente utilizado como Citrix NetScaler es de alta gravedad. La velocidad de explotación subraya la urgencia de parchear estos sistemas para prevenir accesos no autorizados a redes corporativas.",
+      "recommendedAction": "Aplicar inmediatamente el parche para CVE-2026-19490 en todos los dispositivos Citrix NetScaler expuestos a Internet. Monitorear los registros para detectar intentos de acceso no autorizado."
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Ubiquiti ha lanzado actualizaciones de seguridad para corregir 10 fallos en UniFi OS, incluyendo vulnerabilidades críticas de bypass de autenticación y exposición de información sensible.",
+      "whyItMatters": "Las vulnerabilidades en dispositivos de red como routers y firewalls UniFi pueden tener un impacto significativo en la seguridad de la red. Un bypass de autenticación podría permitir a un atacante obtener control sobre la infraestructura de red.",
+      "recommendedAction": "Actualizar el software UniFi OS en routers, gateways y firewalls a la última versión disponible para corregir estas vulnerabilidades."
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "category": "AI for Developers",
+      "priority": "high",
+      "score": 9,
+      "summary": "La compañía de IA Anthropic sufrió un ciberataque similar al que comprometió el código de Gemini 4 de Google, aunque fue bloqueado exitosamente.",
+      "whyItMatters": "Este evento subraya las crecientes amenazas de seguridad dirigidas a las empresas de IA y sus modelos. La protección de modelos de IA y código fuente es crucial, y la similitud de los ataques sugiere una táctica coordinada o una herramienta emergente utilizada por los atacantes.",
+      "recommendedAction": "Las empresas de IA deben fortalecer sus defensas contra ataques dirigidos, especialmente aquellos que buscan robar propiedad intelectual como modelos y código fuente. Revisar los protocolos de seguridad y monitoreo."
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "La NSA y la CISA instan a tomar medidas inmediatas sobre tres algoritmos criptográficos (P-256 y Ed25519) debido a nuevos descubrimientos relacionados con la IA, recomendando su deprecación para nuevas firmas y establecimiento de claves.",
+      "whyItMatters": "Las recomendaciones de la NSA y CISA sobre algoritmos criptográficos son de suma importancia para la seguridad a largo plazo. La IA podría potencialmente amenazar la seguridad de estos algoritmos, por lo que la transición a alternativas más seguras (post-cuánticas) es una medida proactiva necesaria.",
+      "recommendedAction": "Evaluar la dependencia de los algoritmos P-256 y Ed25519 en los sistemas y planificar la migración a algoritmos criptográficos resistentes a la cuántica recomendados por NIST antes de la fecha límite."
+    },
+    {
+      "title": "This Year in Spring - December 29th, 2026 ",
+      "url": "https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026",
+      "source": "Spring Blog",
+      "category": "Java",
+      "priority": "medium",
+      "score": 7,
+      "summary": "Un resumen de las novedades y desarrollos en el ecosistema de Spring durante el año 2026.",
+      "whyItMatters": "Para los desarrolladores de Java que utilizan Spring Boot, este artículo es útil para mantenerse al día con las últimas características, mejoras y tendencias dentro del framework Spring. Proporciona una visión general del progreso anual.",
+      "recommendedAction": "Leer el resumen para identificar nuevas funcionalidades o cambios importantes en Spring que podrían ser relevantes para sus proyectos."
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "category": "AI for Developers",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Recopilación de los artículos más populares del blog de GitHub en 2026 sobre agentes de codificación, automatización y Git.",
+      "whyItMatters": "Ofrece una visión de las tendencias y herramientas emergentes en el desarrollo de software, particularmente en el uso de IA para la automatización y la mejora de flujos de trabajo con Git y herramientas de desarrollo.",
+      "recommendedAction": "Explorar los artículos destacados para aprender sobre las últimas innovaciones en agentes de codificación y automatización que pueden mejorar la productividad."
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "La CISA ha identificado 8 vulnerabilidades activamente explotadas en Trellix HX, VMware vCenter y PaperCut, añadiéndolas a su catálogo de Vulnerabilidades Explotadas Conocidas (KEV).",
+      "whyItMatters": "Estas vulnerabilidades están siendo explotadas activamente en la naturaleza, lo que representa un riesgo inmediato para las organizaciones que utilizan estos sistemas. La inclusión en el catálogo KEV de CISA indica una alta prioridad para la remediación.",
+      "recommendedAction": "Verificar si su organización utiliza los productos afectados (Trellix HX Console, VMware vCenter, PaperCut NG/MF) y aplicar las actualizaciones de seguridad correspondientes lo antes posible."
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 8,
+      "summary": "Google está implementando protección TLS post-cuántica para dispositivos Android 12 y superiores, utilizando un mecanismo de intercambio de claves híbrido para prepararse para la amenaza de las computadoras cuánticas.",
+      "whyItMatters": "Este es un paso proactivo crucial hacia la seguridad de las comunicaciones en la era de la computación cuántica. La adopción temprana de estos protocolos por parte de un gigante como Google es un indicador importante de la dirección futura de la seguridad en internet.",
+      "recommendedAction": "Mantener los dispositivos Android actualizados a la versión 12 o superior para beneficiarse de estas mejoras de seguridad post-cuántica. Estar atento a la adopción de estos estándares en otras plataformas y servicios."
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "high",
+      "score": 7,
+      "summary": "Zoho confirmó que hackers robaron datos de clientes después de comprometer las cuentas de dos empleados mediante ingeniería social.",
+      "whyItMatters": "Este incidente destaca la vulnerabilidad de las organizaciones ante ataques de ingeniería social dirigidos a empleados. El compromiso de cuentas legítimas puede permitir a los atacantes acceder a datos sensibles de clientes, lo que subraya la necesidad de una sólida seguridad de identidad y concienciación sobre seguridad.",
+      "recommendedAction": "Reforzar las políticas de seguridad de cuentas de empleados, implementar autenticación multifactor (MFA) y proporcionar capacitación regular sobre ingeniería social a todo el personal."
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 5,
+      "summary": "Una vulnerabilidad en Vim (CVE-2026-160591) permite la ejecución de comandos del sistema operativo al abrir un archivo de texto, incluso con configuraciones estrictas de 'modeline'.",
+      "whyItMatters": "Aunque la calificación es alta (8.5), la explotación requiere que el usuario abra un archivo de texto malicioso. Sin embargo, afecta a un editor de texto muy utilizado en entornos de desarrollo.",
+      "recommendedAction": "Actualizar Vim a la versión 9.2.1608 o superior para corregir esta vulnerabilidad."
+    },
+    {
+      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 6,
+      "summary": "Una vulnerabilidad crítica en QEMU permite la 'escape' de una máquina virtual (VM), forzando reinicios completos (power cycles) en lugar de simples reinicios de sistema para su mitigación.",
+      "whyItMatters": "Esta vulnerabilidad afecta a la seguridad fundamental de la virtualización, permitiendo potencialmente a un atacante dentro de una VM comprometer el host. La necesidad de un 'power cycle' completo indica la gravedad del fallo.",
+      "recommendedAction": "Los proveedores de hosting y los administradores de sistemas que utilizan QEMU deben aplicar las actualizaciones y seguir los procedimientos recomendados para mitigar esta vulnerabilidad, que puede incluir reiniciar completamente los servidores."
+    },
+    {
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "source": "The Hacker News",
+      "category": "Security",
+      "priority": "medium",
+      "score": 6,
+      "summary": "La CISA alerta sobre ataques activos que explotan vulnerabilidades en SonicWall SMA, Movable Type y Rocket Software Terminal Emulator.",
+      "whyItMatters": "Estas vulnerabilidades están siendo explotadas activamente, lo que significa que representan un riesgo para las organizaciones que utilizan estos productos. La advertencia de la CISA subraya la necesidad de una acción rápida.",
+      "recommendedAction": "Revisar los productos afectados (SonicWall SMA 1000 series, Movable Type, Rocket Software Rocket Terminal Emulator) y aplicar los parches o medidas de mitigación recomendadas por los proveedores."
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "category": "Security",
+      "priority": "low",
+      "score": 3,
+      "summary": "KrebsOnSecurity.com celebra su 17º aniversario.",
+      "whyItMatters": "Si bien es un hito para el sitio, la noticia en sí misma no contiene información técnica útil o una alerta de seguridad para los desarrolladores. Es más un anuncio personal del blog.",
+      "recommendedAction": "Felicitar al sitio por su aniversario. Continuar siguiendo KrebsOnSecurity.com para futuras noticias y análisis de seguridad."
+    }
+  ]
+}

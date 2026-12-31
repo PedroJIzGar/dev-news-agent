@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-30T14:54:17.590Z",
+  "generatedAt": "2026-12-31T15:05:45.039Z",
   "availableDates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-27",
@@ -181,20 +182,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 178,
-    "totalArticles": 2129,
-    "highPriority": 1120,
-    "mediumPriority": 777,
-    "lowPriority": 232,
+    "totalReports": 179,
+    "totalArticles": 2144,
+    "highPriority": 1129,
+    "mediumPriority": 782,
+    "lowPriority": 233,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-30",
+    "latestReportDate": "2026-12-31",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 927
+        "count": 938
       },
       {
         "name": "Seguridad",
@@ -202,7 +203,7 @@
       },
       {
         "name": "AI for Developers",
-        "count": 167
+        "count": 170
       },
       {
         "name": "IA para Desarrolladores",
@@ -216,33 +217,27 @@
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1611
+        "count": 1623
       },
       {
         "name": "Stack Overflow Blog",
         "count": 177
       },
       {
-        "name": "GitHub Blog",
-        "count": 142
+        "name": "Spring Blog",
+        "count": 143
       },
       {
-        "name": "Spring Blog",
-        "count": 142
+        "name": "GitHub Blog",
+        "count": 143
       },
       {
         "name": "Krebs on Security",
-        "count": 37
+        "count": 38
       }
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-21",
-      "high": 9,
-      "medium": 6,
-      "low": 0
-    },
     {
       "date": "2026-12-23",
       "high": 8,
@@ -278,9 +273,92 @@
       "high": 6,
       "medium": 7,
       "low": 2
+    },
+    {
+      "date": "2026-12-31",
+      "high": 9,
+      "medium": 5,
+      "low": 1
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-31",
+      "generatedAt": "2026-12-31T15:05:45.025Z",
+      "totalArticles": 15,
+      "highPriority": 9,
+      "mediumPriority": 5,
+      "lowPriority": 1,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 11
+        },
+        {
+          "name": "AI for Developers",
+          "count": 3
+        },
+        {
+          "name": "Java",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 12
+        },
+        {
+          "name": "Spring Blog",
+          "count": 1
+        },
+        {
+          "name": "GitHub Blog",
+          "count": 1
+        },
+        {
+          "name": "Krebs on Security",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+          "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "GitHub ha lanzado un parche para una vulnerabilidad de seguridad que podría haber permitido a actores maliciosos comprometer los flujos de trabajo de Actions, afectando potencialmente los flujos de CI/CD.",
+          "whyItMatters": "Esta vulnerabilidad de seguridad es crítica ya que afecta directamente a GitHub Actions, una herramienta fundamental para la integración continua y la entrega continua (CI/CD). Un ataque exitoso podría haber llevado a la ejecución de código no autorizado en los entornos de CI/CD, comprometiendo la integridad del software.",
+          "recommendedAction": "Los desarrolladores que utilizan GitHub Actions deben actualizar sus flujos de trabajo y revisar la configuración de seguridad de sus repositorios para mitigar cualquier riesgo."
+        },
+        {
+          "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+          "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+          "source": "The Hacker News",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 9,
+          "summary": "Hackers utilizando inteligencia artificial (IA) explotaron la API de tickets de HaloPSA para obtener acceso no autorizado antes de la divulgación de Halo2Shell.",
+          "whyItMatters": "Este incidente demuestra cómo las capacidades de IA están siendo utilizadas por actores maliciosos para realizar ataques más sofisticados y dirigidos. La explotación de APIs, incluso aquellas diseñadas para la gestión de tickets, resalta la importancia de la seguridad en todas las capas de la infraestructura de software.",
+          "recommendedAction": "Revisar y asegurar las APIs expuestas, especialmente aquellas que permiten la creación anónima de tickets o interacciones no autenticadas. Implementar monitoreo y alertas para detectar patrones de abuso."
+        },
+        {
+          "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+          "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+          "source": "The Hacker News",
+          "category": "AI for Developers",
+          "priority": "high",
+          "score": 9,
+          "summary": "La compañía de IA Anthropic sufrió un ciberataque similar al que comprometió el código de Gemini 4 de Google, aunque fue bloqueado exitosamente.",
+          "whyItMatters": "Este evento subraya las crecientes amenazas de seguridad dirigidas a las empresas de IA y sus modelos. La protección de modelos de IA y código fuente es crucial, y la similitud de los ataques sugiere una táctica coordinada o una herramienta emergente utilizada por los atacantes.",
+          "recommendedAction": "Las empresas de IA deben fortalecer sus defensas contra ataques dirigidos, especialmente aquellos que buscan robar propiedad intelectual como modelos y código fuente. Revisar los protocolos de seguridad y monitoreo."
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "generatedAt": "2026-12-30T14:54:17.578Z",
