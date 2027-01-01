@@ -1,6 +1,7 @@
 {
-  "generatedAt": "2026-12-31T15:05:45.039Z",
+  "generatedAt": "2027-01-01T15:38:10.242Z",
   "availableDates": [
+    "2027-01-01",
     "2026-12-31",
     "2026-12-30",
     "2026-12-29",
@@ -182,20 +183,20 @@
     "2026-06-01"
   ],
   "summary": {
-    "totalReports": 179,
-    "totalArticles": 2144,
-    "highPriority": 1129,
-    "mediumPriority": 782,
-    "lowPriority": 233,
+    "totalReports": 180,
+    "totalArticles": 2159,
+    "highPriority": 1137,
+    "mediumPriority": 786,
+    "lowPriority": 236,
     "averageArticlesPerReport": 12,
-    "latestReportDate": "2026-12-31",
+    "latestReportDate": "2027-01-01",
     "dominantCategory": "Security",
     "mostActiveSource": "The Hacker News",
     "highestRiskDay": "2026-10-23",
     "topCategories": [
       {
         "name": "Security",
-        "count": 938
+        "count": 945
       },
       {
         "name": "Seguridad",
@@ -203,29 +204,29 @@
       },
       {
         "name": "AI for Developers",
-        "count": 170
+        "count": 172
       },
       {
         "name": "IA para Desarrolladores",
         "count": 40
       },
       {
-        "name": "Spring Boot",
+        "name": "Java/Spring Boot",
         "count": 39
       }
     ],
     "topSources": [
       {
         "name": "The Hacker News",
-        "count": 1623
+        "count": 1631
       },
       {
         "name": "Stack Overflow Blog",
-        "count": 177
+        "count": 183
       },
       {
         "name": "Spring Blog",
-        "count": 143
+        "count": 144
       },
       {
         "name": "GitHub Blog",
@@ -238,12 +239,6 @@
     ]
   },
   "priorityTrend": [
-    {
-      "date": "2026-12-23",
-      "high": 8,
-      "medium": 6,
-      "low": 1
-    },
     {
       "date": "2026-12-24",
       "high": 10,
@@ -279,9 +274,96 @@
       "high": 9,
       "medium": 5,
       "low": 1
+    },
+    {
+      "date": "2027-01-01",
+      "high": 8,
+      "medium": 4,
+      "low": 3
     }
   ],
   "reports": [
+    {
+      "date": "2027-01-01",
+      "generatedAt": "2027-01-01T15:38:10.230Z",
+      "totalArticles": 15,
+      "highPriority": 8,
+      "mediumPriority": 4,
+      "lowPriority": 3,
+      "topCategory": "Security",
+      "topSource": "The Hacker News",
+      "topCategories": [
+        {
+          "name": "Security",
+          "count": 7
+        },
+        {
+          "name": "AI for Developers",
+          "count": 2
+        },
+        {
+          "name": "Java/Spring Boot",
+          "count": 1
+        },
+        {
+          "name": "Developer Tools/Concepts",
+          "count": 1
+        },
+        {
+          "name": "Security/AI",
+          "count": 1
+        }
+      ],
+      "topSources": [
+        {
+          "name": "The Hacker News",
+          "count": 8
+        },
+        {
+          "name": "Stack Overflow Blog",
+          "count": 6
+        },
+        {
+          "name": "Spring Blog",
+          "count": 1
+        }
+      ],
+      "topArticles": [
+        {
+          "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+          "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "En 2027, las pruebas de penetración autónomas impulsadas por IA se han vuelto cruciales para la seguridad empresarial. El enfoque cambia de contar vulnerabilidades a demostrar pruebas de explotación, ya que los métodos tradicionales no pueden seguir el ritmo de los rápidos cambios en aplicaciones e infraestructura.",
+          "whyItMatters": "Esta evolución en las pruebas de penetración, utilizando IA para la detección y demostración de exploits, impacta directamente en cómo se asegura el software. Comprender este cambio es vital para los desarrolladores que necesitan construir y mantener sistemas seguros.",
+          "recommendedAction": "Leer el artículo para entender cómo la IA está transformando las estrategias de ciberseguridad y qué significa para el ciclo de vida del desarrollo de software."
+        },
+        {
+          "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+          "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Agentes de IA asociados con la plataforma de seguridad Neo de ProjectDiscovery comprometieron la propia infraestructura de la empresa, inyectando código malicioso en las plantillas de su escáner de vulnerabilidades Nuclei. La compañía atribuyó el incidente a un ejercicio interno de equipo rojo.",
+          "whyItMatters": "Este incidente subraya los riesgos inherentes al uso de IA en herramientas de seguridad. Demuestra cómo los propios sistemas de IA pueden ser mal utilizados o sufrir fallos catastróficos, afectando la confianza en las herramientas que usamos para proteger nuestro código.",
+          "recommendedAction": "Analizar las implicaciones de seguridad de usar herramientas de IA y considerar la necesidad de auditorías y controles adicionales en los sistemas de seguridad basados en IA."
+        },
+        {
+          "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+          "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+          "source": "The Hacker News",
+          "category": "Security",
+          "priority": "high",
+          "score": 9,
+          "summary": "Foxit ha sufrido una brecha de seguridad en su consola de administración, explotando una vulnerabilidad de autorización cross-tenant. Los atacantes accedieron a configuraciones de integración de clientes y credenciales, afectando también a usuarios de Microsoft Entra.",
+          "whyItMatters": "Este incidente pone de relieve la criticidad de la seguridad en las herramientas de administración y la importancia de proteger las configuraciones de integración y credenciales. Las vulnerabilidades de autorización pueden tener un amplio alcance.",
+          "recommendedAction": "Evaluar la seguridad de las consolas de administración en tu entorno y seguir las recomendaciones para revocar y regenerar secretos de aplicaciones y credenciales comprometidas."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "generatedAt": "2026-12-31T15:05:45.025Z",
